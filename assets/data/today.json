@@ -8661,12 +8661,8 @@
       "leagueSlug": "fra.1",
       "competition": "ligue1",
       "venue": "Parc des Princes · Paris · France",
-      "channel": "beIN Sports 3",
-      "channelId": "bein-sports-3",
       "commentator": null,
-      "source": "espn",
-      "channelSource": "v2-bein-qualifiers",
-      "channelExpiresAt": "2026-11-28T21:30:00.000Z"
+      "source": "espn"
     },
     {
       "id": "espn-esp.1-401882789",
@@ -8686,12 +8682,8 @@
       "leagueSlug": "esp.1",
       "competition": "laliga",
       "venue": "Santiago Bernabéu · Madrid · Spain",
-      "channel": "beIN Sports 1",
-      "channelId": "bein-sports-1",
       "commentator": null,
-      "source": "espn",
-      "channelSource": "v2-bein-qualifiers",
-      "channelExpiresAt": "2026-11-28T21:45:00.000Z"
+      "source": "espn"
     },
     {
       "id": "espn-eng.1-401879229",
@@ -8967,6 +8959,31 @@
       "source": "espn",
       "channelSource": "v2-bein-qualifiers",
       "channelExpiresAt": "2026-12-01T22:45:00.000Z"
+    },
+    {
+      "id": "espn-esp.1-401882698",
+      "status": "upcoming",
+      "minute": "",
+      "home": "Real Sociedad",
+      "away": "Real Madrid",
+      "homeAbbr": "RSO",
+      "awayAbbr": "RMA",
+      "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
+      "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
+      "score": "VS",
+      "time": "18:00",
+      "kickoffUtc": "2026-12-02T18:00Z",
+      "league": "Spanish LALIGA",
+      "leagueAr": "الدوري الإسباني",
+      "leagueSlug": "esp.1",
+      "competition": "laliga",
+      "venue": "Reale Arena · San Sebastian · Spain",
+      "channel": "beIN Sports 1",
+      "channelId": "bein-sports-1",
+      "commentator": null,
+      "source": "espn",
+      "channelSource": "v2-bein-qualifiers",
+      "channelExpiresAt": "2026-12-02T19:45:00.000Z"
     }
   ],
   "broadcastSource": "espn-ksa.1 + livefootballtv + thmanyah-rights",
