@@ -8703,12 +8703,8 @@
       "leagueSlug": "eng.1",
       "competition": "epl",
       "venue": "Hill Dickinson Stadium · Liverpool · England",
-      "channel": "beIN Sports 1",
-      "channelId": "bein-sports-1",
       "commentator": null,
-      "source": "espn",
-      "channelSource": "v2-bein-qualifiers",
-      "channelExpiresAt": "2026-11-29T13:45:00.000Z"
+      "source": "espn"
     },
     {
       "id": "espn-esp.1-401882787",
@@ -8728,12 +8724,8 @@
       "leagueSlug": "esp.1",
       "competition": "laliga",
       "venue": "Mestalla Stadium · Manises · Spain",
-      "channel": "beIN Sports 3",
-      "channelId": "bein-sports-3",
       "commentator": null,
-      "source": "espn",
-      "channelSource": "v2-bein-qualifiers",
-      "channelExpiresAt": "2026-11-29T14:45:00.000Z"
+      "source": "espn"
     },
     {
       "id": "espn-eng.1-401879231",
@@ -8753,12 +8745,8 @@
       "leagueSlug": "eng.1",
       "competition": "epl",
       "venue": "American Express Stadium · Falmer · England",
-      "channel": "beIN Sports 5",
-      "channelId": "bein-sports-5",
       "commentator": null,
-      "source": "espn",
-      "channelSource": "v2-bein-qualifiers",
-      "channelExpiresAt": "2026-11-29T16:50:00.000Z"
+      "source": "espn"
     },
     {
       "id": "espn-eng.1-401879230",
@@ -8778,12 +8766,8 @@
       "leagueSlug": "eng.1",
       "competition": "epl",
       "venue": "Selhurst Park · London · England",
-      "channel": "beIN Sports 4",
-      "channelId": "bein-sports-4",
       "commentator": null,
-      "source": "espn",
-      "channelSource": "v2-bein-qualifiers",
-      "channelExpiresAt": "2026-11-29T16:50:00.000Z"
+      "source": "espn"
     },
     {
       "id": "espn-eng.1-401879228",
@@ -8803,12 +8787,8 @@
       "leagueSlug": "eng.1",
       "competition": "epl",
       "venue": "Craven Cottage · London · England",
-      "channel": "beIN Sports 6",
-      "channelId": "bein-sports-6",
       "commentator": null,
-      "source": "espn",
-      "channelSource": "v2-bein-qualifiers",
-      "channelExpiresAt": "2026-11-29T16:00:00.000Z"
+      "source": "espn"
     },
     {
       "id": "espn-esp.1-401882794",
@@ -8828,12 +8808,8 @@
       "leagueSlug": "esp.1",
       "competition": "laliga",
       "venue": "Riazor · La Coruña · Spain",
-      "channel": "beIN Sports 2",
-      "channelId": "bein-sports-2",
       "commentator": null,
-      "source": "espn",
-      "channelSource": "v2-bein-qualifiers",
-      "channelExpiresAt": "2026-11-29T17:00:00.000Z"
+      "source": "espn"
     },
     {
       "id": "espn-eng.1-401878753",
@@ -8853,12 +8829,8 @@
       "leagueSlug": "eng.1",
       "competition": "epl",
       "venue": "Emirates Stadium · London · England",
-      "channel": "beIN Sports 1",
-      "channelId": "bein-sports-1",
       "commentator": null,
-      "source": "espn",
-      "channelSource": "v2-bein-qualifiers",
-      "channelExpiresAt": "2026-11-29T18:15:00.000Z"
+      "source": "espn"
     },
     {
       "id": "espn-esp.1-401882795",
@@ -8878,12 +8850,8 @@
       "leagueSlug": "esp.1",
       "competition": "laliga",
       "venue": "Balaidos · Vigo · Spain",
-      "channel": "beIN Sports 6",
-      "channelId": "bein-sports-6",
       "commentator": null,
-      "source": "espn",
-      "channelSource": "v2-bein-qualifiers",
-      "channelExpiresAt": "2026-11-29T18:30:00.000Z"
+      "source": "espn"
     },
     {
       "id": "espn-esp.1-401882788",
