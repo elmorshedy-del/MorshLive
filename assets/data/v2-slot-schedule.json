@@ -1,25 +1,12 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-29T20:54:17.740Z",
+  "generatedAt": "2026-11-30T08:59:16.760Z",
   "capacity": 2,
   "slots": [
     "a",
     "b"
   ],
   "entries": [
-    {
-      "slot": "a",
-      "matchId": "espn-esp.1-401882788",
-      "streamId": "3650",
-      "channelId": "iptv-3650",
-      "startAt": "2026-11-29T18:45:00.000Z",
-      "endAt": "2026-11-29T21:00:00.000Z",
-      "score": 40,
-      "reasons": [
-        "competition:laliga+40"
-      ],
-      "pinned": false
-    },
     {
       "slot": "a",
       "matchId": "espn-esp.1-401882792",
@@ -59,7 +46,109 @@
         "tier1:Real Madrid+30"
       ],
       "pinned": false
+    },
+    {
+      "slot": "b",
+      "matchId": "espn-eng.1-401879217",
+      "streamId": "3644",
+      "channelId": "iptv-3644",
+      "startAt": "2026-12-02T20:00:00.000Z",
+      "endAt": "2026-12-02T22:15:00.000Z",
+      "score": 85,
+      "reasons": [
+        "competition:epl+40",
+        "tier2:Newcastle United+15",
+        "tier1:Manchester United+30"
+      ],
+      "pinned": false
+    },
+    {
+      "slot": "a",
+      "matchId": "espn-esp.1-401882700",
+      "streamId": "3645",
+      "channelId": "iptv-3645",
+      "startAt": "2026-12-02T20:15:00.000Z",
+      "endAt": "2026-12-02T22:30:00.000Z",
+      "score": 125,
+      "reasons": [
+        "competition:laliga+40",
+        "tier1:Barcelona+30",
+        "tier2:Atlético Madrid+15",
+        "rivalry+40"
+      ],
+      "pinned": false
     }
   ],
-  "unassigned": []
+  "unassigned": [
+    {
+      "matchId": "espn-eng.1-401879218",
+      "streamId": "3650",
+      "score": 70,
+      "reason": "outranked",
+      "by": [
+        "espn-eng.1-401879217",
+        "espn-esp.1-401882700"
+      ]
+    },
+    {
+      "matchId": "espn-eng.1-401879219",
+      "streamId": "3652",
+      "score": 70,
+      "reason": "outranked",
+      "by": [
+        "espn-eng.1-401879217",
+        "espn-esp.1-401882700"
+      ]
+    },
+    {
+      "matchId": "espn-eng.1-401879220",
+      "streamId": "3647",
+      "score": 40,
+      "reason": "outranked",
+      "by": [
+        "espn-eng.1-401879217",
+        "espn-esp.1-401882700"
+      ]
+    },
+    {
+      "matchId": "espn-eng.1-401879222",
+      "streamId": "3651",
+      "score": 70,
+      "reason": "outranked",
+      "by": [
+        "espn-eng.1-401879217",
+        "espn-esp.1-401882700"
+      ]
+    },
+    {
+      "matchId": "espn-eng.1-401878750",
+      "streamId": "3653",
+      "score": 70,
+      "reason": "outranked",
+      "by": [
+        "espn-eng.1-401879217",
+        "espn-esp.1-401882700"
+      ]
+    },
+    {
+      "matchId": "espn-eng.1-401878751",
+      "streamId": "3648",
+      "score": 55,
+      "reason": "outranked",
+      "by": [
+        "espn-eng.1-401879217",
+        "espn-esp.1-401882700"
+      ]
+    },
+    {
+      "matchId": "espn-eng.1-401879223",
+      "streamId": "3649",
+      "score": 40,
+      "reason": "outranked",
+      "by": [
+        "espn-eng.1-401879217",
+        "espn-esp.1-401882700"
+      ]
+    }
+  ]
 }
