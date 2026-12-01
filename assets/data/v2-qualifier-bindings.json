@@ -1,29 +1,13 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-30T08:59:16.748Z",
+  "generatedAt": "2026-12-01T03:10:13.963Z",
   "window": {
-    "start": "2026-11-30",
-    "end": "2026-12-03"
+    "start": "2026-12-01",
+    "end": "2026-12-04"
   },
   "source": "filgoal+goal-fallback",
   "variant": "Vega",
   "bindings": [
-    {
-      "matchId": "espn-esp.1-401882792",
-      "home": "Espanyol",
-      "away": "Getafe",
-      "kickoffUtc": "2026-11-30T20:00Z",
-      "competition": "laliga",
-      "broadcastChannelId": "bein-sports-2",
-      "channel": "beIN Sports 2",
-      "playbackChannelId": "v2-bein-sports-2",
-      "streamId": "3644",
-      "observedLabel": "beIN SPORTS 2 HD",
-      "sourceHref": "/matches/375514/مباراة-إسبانيول-خيتافي-في-الدوري-الإسباني",
-      "expiresAt": "2026-11-30T21:45:00.000Z",
-      "broadcastKickoffUtc": "2026-11-30T19:00:00.000Z",
-      "kickoffDifferenceMinutes": -60
-    },
     {
       "matchId": "espn-eng.1-401879221",
       "home": "Coventry City",
@@ -179,6 +163,20 @@
       "observedLabel": "beIN SPORTS 1",
       "sourceHref": "https://www.goal.com/ar-sa/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9/x/QdqslWobwdQbBfK71Chyo",
       "expiresAt": "2026-12-02T23:15:00.000Z"
+    },
+    {
+      "matchId": "espn-eng.1-401878749",
+      "home": "Tottenham Hotspur",
+      "away": "Fulham",
+      "kickoffUtc": "2026-12-03T20:00Z",
+      "competition": "epl",
+      "broadcastChannelId": "bein-sports-1",
+      "channel": "beIN Sports 1",
+      "playbackChannelId": "v2-bein-sports-1",
+      "streamId": "3645",
+      "observedLabel": "beIN SPORTS 1",
+      "sourceHref": "https://www.goal.com/ar-sa/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9/x/MUfJs3DoB5HAPo_DdBcrV",
+      "expiresAt": "2026-12-03T22:45:00.000Z"
     }
   ]
 }
