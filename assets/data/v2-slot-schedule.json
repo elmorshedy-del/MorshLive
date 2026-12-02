@@ -1,25 +1,12 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-01T03:10:13.972Z",
+  "generatedAt": "2026-12-02T03:33:45.341Z",
   "capacity": 2,
   "slots": [
     "a",
     "b"
   ],
   "entries": [
-    {
-      "slot": "a",
-      "matchId": "espn-eng.1-401879221",
-      "streamId": "3645",
-      "channelId": "iptv-3645",
-      "startAt": "2026-12-01T19:45:00.000Z",
-      "endAt": "2026-12-01T22:00:00.000Z",
-      "score": 40,
-      "reasons": [
-        "competition:epl+40"
-      ],
-      "pinned": false
-    },
     {
       "slot": "a",
       "matchId": "espn-esp.1-401882698",
@@ -76,6 +63,33 @@
       "reasons": [
         "competition:epl+40",
         "tier2:Tottenham Hotspur+15"
+      ],
+      "pinned": false
+    },
+    {
+      "slot": "a",
+      "matchId": "espn-fra.1-401876378",
+      "streamId": "3644",
+      "channelId": "iptv-3644",
+      "startAt": "2026-12-04T19:30:00.000Z",
+      "endAt": "2026-12-04T21:45:00.000Z",
+      "score": 50,
+      "reasons": [
+        "competition:ligue1+20",
+        "tier1:Paris Saint-Germain+30"
+      ],
+      "pinned": false
+    },
+    {
+      "slot": "b",
+      "matchId": "espn-esp.1-401882786",
+      "streamId": "3653",
+      "channelId": "iptv-3653",
+      "startAt": "2026-12-04T19:45:00.000Z",
+      "endAt": "2026-12-04T22:00:00.000Z",
+      "score": 40,
+      "reasons": [
+        "competition:laliga+40"
       ],
       "pinned": false
     }

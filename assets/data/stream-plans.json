@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T03:10:13.963Z",
+  "updatedAt": "2026-12-02T03:33:45.331Z",
   "plans": [
     {
       "matchId": "espn-eng.1-401879298",
@@ -1200,44 +1200,6 @@
       "verifiedAt": "2026-11-13T14:32:13.578Z"
     },
     {
-      "matchId": "espn-eng.1-401879221",
-      "teams": [
-        [
-          "Coventry City"
-        ],
-        [
-          "Ipswich Town"
-        ]
-      ],
-      "contentKey": "match:espn-eng.1-401879221",
-      "kickoffUtc": "2026-12-01T20:00Z",
-      "status": "operator",
-      "verifiedAt": "2026-11-28T20:34:29.067Z",
-      "expiresAt": "2026-12-01T22:45:00.000Z",
-      "generatedBy": "v2-bein-qualifiers",
-      "policy": {
-        "sameContentOnly": true,
-        "allowAutoHeal": false,
-        "allowUnverifiedFallback": false,
-        "allowLegacy": false
-      },
-      "sources": [
-        {
-          "id": "v2-bein-3645",
-          "role": "primary",
-          "kind": "hls",
-          "profile": "hls-direct-v1",
-          "url": "https://mist-v2.korazero.com/hls/iptv-3645/index.m3u8",
-          "contentKey": "match:espn-eng.1-401879221",
-          "status": "operator",
-          "verifiedAt": "2026-11-28T20:34:29.067Z",
-          "expiresAt": "2026-12-01T22:45:00.000Z",
-          "label": "beIN Sports 1 · V2 Vega",
-          "note": "Published broadcaster binding: beIN SPORTS 1"
-        }
-      ]
-    },
-    {
       "matchId": "espn-esp.1-401882698",
       "teams": [
         [
@@ -1656,29 +1618,6 @@
       ]
     },
     {
-      "matchId": "espn-esp.1-401882786",
-      "teams": [
-        [
-          "Alavés"
-        ],
-        [
-          "Espanyol"
-        ]
-      ],
-      "contentKey": "match:espn-esp.1-401882786",
-      "kickoffUtc": "2026-12-04T20:00Z",
-      "expiresAt": "2026-12-04T22:45:00.000Z",
-      "generatedBy": "v2-bein-qualifiers",
-      "status": "pending",
-      "policy": {
-        "sameContentOnly": true,
-        "allowAutoHeal": false,
-        "allowUnverifiedFallback": false,
-        "allowLegacy": false
-      },
-      "sources": []
-    },
-    {
       "matchId": "espn-fra.1-401876378",
       "teams": [
         [
@@ -1690,7 +1629,313 @@
       ],
       "contentKey": "match:espn-fra.1-401876378",
       "kickoffUtc": "2026-12-04T19:45Z",
+      "status": "operator",
+      "verifiedAt": "2026-12-02T03:33:45.331Z",
       "expiresAt": "2026-12-04T22:30:00.000Z",
+      "generatedBy": "v2-bein-qualifiers",
+      "policy": {
+        "sameContentOnly": true,
+        "allowAutoHeal": false,
+        "allowUnverifiedFallback": false,
+        "allowLegacy": false
+      },
+      "sources": [
+        {
+          "id": "v2-bein-3644",
+          "role": "primary",
+          "kind": "hls",
+          "profile": "hls-direct-v1",
+          "url": "https://mist-v2.korazero.com/hls/iptv-3644/index.m3u8",
+          "contentKey": "match:espn-fra.1-401876378",
+          "status": "operator",
+          "verifiedAt": "2026-12-02T03:33:45.331Z",
+          "expiresAt": "2026-12-04T22:30:00.000Z",
+          "label": "beIN Sports 2 · V2 Vega",
+          "note": "Published broadcaster binding: beIN SPORTS 2"
+        }
+      ]
+    },
+    {
+      "matchId": "espn-esp.1-401882786",
+      "teams": [
+        [
+          "Alavés"
+        ],
+        [
+          "Espanyol"
+        ]
+      ],
+      "contentKey": "match:espn-esp.1-401882786",
+      "kickoffUtc": "2026-12-04T20:00Z",
+      "status": "operator",
+      "verifiedAt": "2026-12-02T03:33:45.331Z",
+      "expiresAt": "2026-12-04T22:45:00.000Z",
+      "generatedBy": "v2-bein-qualifiers",
+      "policy": {
+        "sameContentOnly": true,
+        "allowAutoHeal": false,
+        "allowUnverifiedFallback": false,
+        "allowLegacy": false
+      },
+      "sources": [
+        {
+          "id": "v2-bein-3653",
+          "role": "primary",
+          "kind": "hls",
+          "profile": "hls-direct-v1",
+          "url": "https://mist-v2.korazero.com/hls/iptv-3653/index.m3u8",
+          "contentKey": "match:espn-esp.1-401882786",
+          "status": "operator",
+          "verifiedAt": "2026-12-02T03:33:45.331Z",
+          "expiresAt": "2026-12-04T22:45:00.000Z",
+          "label": "beIN Sports 3 · V2 Vega",
+          "note": "Published broadcaster binding: beIN SPORTS 3"
+        }
+      ]
+    },
+    {
+      "matchId": "espn-eng.1-401879213",
+      "teams": [
+        [
+          "Chelsea"
+        ],
+        [
+          "Liverpool"
+        ]
+      ],
+      "contentKey": "match:espn-eng.1-401879213",
+      "kickoffUtc": "2026-12-05T12:30Z",
+      "expiresAt": "2026-12-05T15:15:00.000Z",
+      "generatedBy": "v2-bein-qualifiers",
+      "status": "pending",
+      "policy": {
+        "sameContentOnly": true,
+        "allowAutoHeal": false,
+        "allowUnverifiedFallback": false,
+        "allowLegacy": false
+      },
+      "sources": []
+    },
+    {
+      "matchId": "espn-eng.1-401879216",
+      "teams": [
+        [
+          "AFC Bournemouth"
+        ],
+        [
+          "Hull City"
+        ]
+      ],
+      "contentKey": "match:espn-eng.1-401879216",
+      "kickoffUtc": "2026-12-05T15:00Z",
+      "expiresAt": "2026-12-05T17:45:00.000Z",
+      "generatedBy": "v2-bein-qualifiers",
+      "status": "pending",
+      "policy": {
+        "sameContentOnly": true,
+        "allowAutoHeal": false,
+        "allowUnverifiedFallback": false,
+        "allowLegacy": false
+      },
+      "sources": []
+    },
+    {
+      "matchId": "espn-eng.1-401879215",
+      "teams": [
+        [
+          "Aston Villa"
+        ],
+        [
+          "Crystal Palace"
+        ]
+      ],
+      "contentKey": "match:espn-eng.1-401879215",
+      "kickoffUtc": "2026-12-05T15:00Z",
+      "expiresAt": "2026-12-05T17:45:00.000Z",
+      "generatedBy": "v2-bein-qualifiers",
+      "status": "pending",
+      "policy": {
+        "sameContentOnly": true,
+        "allowAutoHeal": false,
+        "allowUnverifiedFallback": false,
+        "allowLegacy": false
+      },
+      "sources": []
+    },
+    {
+      "matchId": "espn-eng.1-401879211",
+      "teams": [
+        [
+          "Leeds United"
+        ],
+        [
+          "Ipswich Town"
+        ]
+      ],
+      "contentKey": "match:espn-eng.1-401879211",
+      "kickoffUtc": "2026-12-05T15:00Z",
+      "expiresAt": "2026-12-05T17:45:00.000Z",
+      "generatedBy": "v2-bein-qualifiers",
+      "status": "pending",
+      "policy": {
+        "sameContentOnly": true,
+        "allowAutoHeal": false,
+        "allowUnverifiedFallback": false,
+        "allowLegacy": false
+      },
+      "sources": []
+    },
+    {
+      "matchId": "espn-eng.1-401879210",
+      "teams": [
+        [
+          "Manchester United"
+        ],
+        [
+          "Coventry City"
+        ]
+      ],
+      "contentKey": "match:espn-eng.1-401879210",
+      "kickoffUtc": "2026-12-05T15:00Z",
+      "expiresAt": "2026-12-05T17:45:00.000Z",
+      "generatedBy": "v2-bein-qualifiers",
+      "status": "pending",
+      "policy": {
+        "sameContentOnly": true,
+        "allowAutoHeal": false,
+        "allowUnverifiedFallback": false,
+        "allowLegacy": false
+      },
+      "sources": []
+    },
+    {
+      "matchId": "espn-eng.1-401878747",
+      "teams": [
+        [
+          "Nottingham Forest"
+        ],
+        [
+          "Brighton & Hove Albion"
+        ]
+      ],
+      "contentKey": "match:espn-eng.1-401878747",
+      "kickoffUtc": "2026-12-05T17:30Z",
+      "expiresAt": "2026-12-05T20:15:00.000Z",
+      "generatedBy": "v2-bein-qualifiers",
+      "status": "pending",
+      "policy": {
+        "sameContentOnly": true,
+        "allowAutoHeal": false,
+        "allowUnverifiedFallback": false,
+        "allowLegacy": false
+      },
+      "sources": []
+    },
+    {
+      "matchId": "espn-eng.1-401879214",
+      "teams": [
+        [
+          "Brentford"
+        ],
+        [
+          "Manchester City"
+        ]
+      ],
+      "contentKey": "match:espn-eng.1-401879214",
+      "kickoffUtc": "2026-12-05T20:00Z",
+      "expiresAt": "2026-12-05T22:45:00.000Z",
+      "generatedBy": "v2-bein-qualifiers",
+      "status": "pending",
+      "policy": {
+        "sameContentOnly": true,
+        "allowAutoHeal": false,
+        "allowUnverifiedFallback": false,
+        "allowLegacy": false
+      },
+      "sources": []
+    },
+    {
+      "matchId": "espn-esp.1-401882780",
+      "teams": [
+        [
+          "Racing Santander"
+        ],
+        [
+          "Deportivo"
+        ]
+      ],
+      "contentKey": "match:espn-esp.1-401882780",
+      "kickoffUtc": "2026-12-05T13:00Z",
+      "expiresAt": "2026-12-05T15:45:00.000Z",
+      "generatedBy": "v2-bein-qualifiers",
+      "status": "pending",
+      "policy": {
+        "sameContentOnly": true,
+        "allowAutoHeal": false,
+        "allowUnverifiedFallback": false,
+        "allowLegacy": false
+      },
+      "sources": []
+    },
+    {
+      "matchId": "espn-esp.1-401882779",
+      "teams": [
+        [
+          "Rayo Vallecano"
+        ],
+        [
+          "Levante"
+        ]
+      ],
+      "contentKey": "match:espn-esp.1-401882779",
+      "kickoffUtc": "2026-12-05T15:15Z",
+      "expiresAt": "2026-12-05T18:00:00.000Z",
+      "generatedBy": "v2-bein-qualifiers",
+      "status": "pending",
+      "policy": {
+        "sameContentOnly": true,
+        "allowAutoHeal": false,
+        "allowUnverifiedFallback": false,
+        "allowLegacy": false
+      },
+      "sources": []
+    },
+    {
+      "matchId": "espn-esp.1-401882777",
+      "teams": [
+        [
+          "Villarreal"
+        ],
+        [
+          "Real Sociedad"
+        ]
+      ],
+      "contentKey": "match:espn-esp.1-401882777",
+      "kickoffUtc": "2026-12-05T17:30Z",
+      "expiresAt": "2026-12-05T20:15:00.000Z",
+      "generatedBy": "v2-bein-qualifiers",
+      "status": "pending",
+      "policy": {
+        "sameContentOnly": true,
+        "allowAutoHeal": false,
+        "allowUnverifiedFallback": false,
+        "allowLegacy": false
+      },
+      "sources": []
+    },
+    {
+      "matchId": "espn-esp.1-401882783",
+      "teams": [
+        [
+          "Barcelona"
+        ],
+        [
+          "Celta Vigo"
+        ]
+      ],
+      "contentKey": "match:espn-esp.1-401882783",
+      "kickoffUtc": "2026-12-05T20:00Z",
+      "expiresAt": "2026-12-05T22:45:00.000Z",
       "generatedBy": "v2-bein-qualifiers",
       "status": "pending",
       "policy": {
