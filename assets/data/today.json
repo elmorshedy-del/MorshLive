@@ -8906,12 +8906,8 @@
       "leagueSlug": "esp.1",
       "competition": "laliga",
       "venue": "Reale Arena · San Sebastian · Spain",
-      "channel": "beIN Sports 1",
-      "channelId": "bein-sports-1",
       "commentator": null,
-      "source": "espn",
-      "channelSource": "v2-bein-qualifiers",
-      "channelExpiresAt": "2026-12-02T19:45:00.000Z"
+      "source": "espn"
     },
     {
       "id": "espn-eng.1-401879222",
@@ -8931,12 +8927,8 @@
       "leagueSlug": "eng.1",
       "competition": "epl",
       "venue": "Stamford Bridge · London · England",
-      "channel": "beIN Sports 5",
-      "channelId": "bein-sports-5",
       "commentator": null,
-      "source": "espn",
-      "channelSource": "v2-bein-qualifiers",
-      "channelExpiresAt": "2026-12-02T22:15:00.000Z"
+      "source": "espn"
     },
     {
       "id": "espn-eng.1-401879220",
@@ -8956,12 +8948,8 @@
       "leagueSlug": "eng.1",
       "competition": "epl",
       "venue": "The MKM Stadium · Hull · England",
-      "channel": "beIN Sports 9",
-      "channelId": "bein-sports-9",
       "commentator": null,
-      "source": "espn",
-      "channelSource": "v2-bein-qualifiers",
-      "channelExpiresAt": "2026-12-02T22:15:00.000Z"
+      "source": "espn"
     },
     {
       "id": "espn-eng.1-401879219",
@@ -8981,12 +8969,8 @@
       "leagueSlug": "eng.1",
       "competition": "epl",
       "venue": "Anfield · Liverpool · England",
-      "channel": "beIN Sports 4",
-      "channelId": "bein-sports-4",
       "commentator": null,
-      "source": "espn",
-      "channelSource": "v2-bein-qualifiers",
-      "channelExpiresAt": "2026-12-02T22:15:00.000Z"
+      "source": "espn"
     },
     {
       "id": "espn-eng.1-401879218",
@@ -9006,12 +8990,8 @@
       "leagueSlug": "eng.1",
       "competition": "epl",
       "venue": "Etihad Stadium · Manchester · England",
-      "channel": "beIN Sports 6",
-      "channelId": "bein-sports-6",
       "commentator": null,
-      "source": "espn",
-      "channelSource": "v2-bein-qualifiers",
-      "channelExpiresAt": "2026-12-02T22:15:00.000Z"
+      "source": "espn"
     },
     {
       "id": "espn-eng.1-401879223",
@@ -9031,12 +9011,8 @@
       "leagueSlug": "eng.1",
       "competition": "epl",
       "venue": "Vitality Stadium · Bournemouth · England",
-      "channel": "beIN Sports 7",
-      "channelId": "bein-sports-7",
       "commentator": null,
-      "source": "espn",
-      "channelSource": "v2-bein-qualifiers",
-      "channelExpiresAt": "2026-12-02T23:00:00.000Z"
+      "source": "espn"
     },
     {
       "id": "espn-eng.1-401878751",
@@ -9056,12 +9032,8 @@
       "leagueSlug": "eng.1",
       "competition": "epl",
       "venue": "Villa Park · Birmingham · England",
-      "channel": "beIN Sports 8",
-      "channelId": "bein-sports-8",
       "commentator": null,
-      "source": "espn",
-      "channelSource": "v2-bein-qualifiers",
-      "channelExpiresAt": "2026-12-02T23:00:00.000Z"
+      "source": "espn"
     },
     {
       "id": "espn-eng.1-401878750",
@@ -9081,12 +9053,8 @@
       "leagueSlug": "eng.1",
       "competition": "epl",
       "venue": "Gtech Community Stadium · Brentford · England",
-      "channel": "beIN Sports 3",
-      "channelId": "bein-sports-3",
       "commentator": null,
-      "source": "espn",
-      "channelSource": "v2-bein-qualifiers",
-      "channelExpiresAt": "2026-12-02T23:00:00.000Z"
+      "source": "espn"
     },
     {
       "id": "espn-eng.1-401879217",
@@ -9106,12 +9074,8 @@
       "leagueSlug": "eng.1",
       "competition": "epl",
       "venue": "St. James' Park · Newcastle-upon-Tyne · England",
-      "channel": "beIN Sports 2",
-      "channelId": "bein-sports-2",
       "commentator": null,
-      "source": "espn",
-      "channelSource": "v2-bein-qualifiers",
-      "channelExpiresAt": "2026-12-02T23:00:00.000Z"
+      "source": "espn"
     },
     {
       "id": "espn-esp.1-401882700",
@@ -9131,12 +9095,8 @@
       "leagueSlug": "esp.1",
       "competition": "laliga",
       "venue": "Spotify Camp Nou · Barcelona · Spain",
-      "channel": "beIN Sports 1",
-      "channelId": "bein-sports-1",
       "commentator": null,
-      "source": "espn",
-      "channelSource": "v2-bein-qualifiers",
-      "channelExpiresAt": "2026-12-02T23:15:00.000Z"
+      "source": "espn"
     },
     {
       "id": "espn-eng.1-401878749",
