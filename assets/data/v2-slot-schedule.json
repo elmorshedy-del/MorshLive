@@ -1,39 +1,12 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-04T08:08:59.254Z",
+  "generatedAt": "2026-12-04T21:11:58.336Z",
   "capacity": 2,
   "slots": [
     "a",
     "b"
   ],
   "entries": [
-    {
-      "slot": "a",
-      "matchId": "espn-fra.1-401876378",
-      "streamId": "3644",
-      "channelId": "iptv-3644",
-      "startAt": "2026-12-04T18:30:00.000Z",
-      "endAt": "2026-12-04T20:45:00.000Z",
-      "score": 50,
-      "reasons": [
-        "competition:ligue1+20",
-        "tier1:Paris Saint-Germain+30"
-      ],
-      "pinned": false
-    },
-    {
-      "slot": "b",
-      "matchId": "espn-esp.1-401882786",
-      "streamId": "3653",
-      "channelId": "iptv-3653",
-      "startAt": "2026-12-04T18:45:00.000Z",
-      "endAt": "2026-12-04T21:00:00.000Z",
-      "score": 40,
-      "reasons": [
-        "competition:laliga+40"
-      ],
-      "pinned": false
-    },
     {
       "slot": "a",
       "matchId": "espn-eng.1-401879213",

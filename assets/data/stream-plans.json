@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04T08:08:59.243Z",
+  "updatedAt": "2026-12-04T21:11:58.327Z",
   "plans": [
     {
       "matchId": "espn-eng.1-401879298",
@@ -1200,82 +1200,6 @@
       "verifiedAt": "2026-11-13T14:32:13.578Z"
     },
     {
-      "matchId": "espn-fra.1-401876378",
-      "teams": [
-        [
-          "Toulouse"
-        ],
-        [
-          "Paris Saint-Germain"
-        ]
-      ],
-      "contentKey": "match:espn-fra.1-401876378",
-      "kickoffUtc": "2026-12-04T18:45:00.000Z",
-      "status": "operator",
-      "verifiedAt": "2026-12-04T08:08:59.243Z",
-      "expiresAt": "2026-12-04T21:30:00.000Z",
-      "generatedBy": "v2-bein-qualifiers",
-      "policy": {
-        "sameContentOnly": true,
-        "allowAutoHeal": false,
-        "allowUnverifiedFallback": false,
-        "allowLegacy": false
-      },
-      "sources": [
-        {
-          "id": "v2-bein-3644",
-          "role": "primary",
-          "kind": "hls",
-          "profile": "hls-direct-v1",
-          "url": "https://mist-v2.korazero.com/hls/iptv-3644/index.m3u8",
-          "contentKey": "match:espn-fra.1-401876378",
-          "status": "operator",
-          "verifiedAt": "2026-12-04T08:08:59.243Z",
-          "expiresAt": "2026-12-04T21:30:00.000Z",
-          "label": "beIN Sports 2 · V2 Vega",
-          "note": "Published broadcaster binding: beIN SPORTS 2 HD"
-        }
-      ]
-    },
-    {
-      "matchId": "espn-esp.1-401882786",
-      "teams": [
-        [
-          "Alavés"
-        ],
-        [
-          "Espanyol"
-        ]
-      ],
-      "contentKey": "match:espn-esp.1-401882786",
-      "kickoffUtc": "2026-12-04T19:00:00.000Z",
-      "status": "operator",
-      "verifiedAt": "2026-12-04T08:08:59.243Z",
-      "expiresAt": "2026-12-04T21:45:00.000Z",
-      "generatedBy": "v2-bein-qualifiers",
-      "policy": {
-        "sameContentOnly": true,
-        "allowAutoHeal": false,
-        "allowUnverifiedFallback": false,
-        "allowLegacy": false
-      },
-      "sources": [
-        {
-          "id": "v2-bein-3653",
-          "role": "primary",
-          "kind": "hls",
-          "profile": "hls-direct-v1",
-          "url": "https://mist-v2.korazero.com/hls/iptv-3653/index.m3u8",
-          "contentKey": "match:espn-esp.1-401882786",
-          "status": "operator",
-          "verifiedAt": "2026-12-04T08:08:59.243Z",
-          "expiresAt": "2026-12-04T21:45:00.000Z",
-          "label": "beIN Sports 3 · V2 Vega",
-          "note": "Published broadcaster binding: beIN SPORTS 3 HD"
-        }
-      ]
-    },
-    {
       "matchId": "espn-eng.1-401879213",
       "teams": [
         [
@@ -1867,6 +1791,213 @@
       "contentKey": "match:espn-esp.1-401882778",
       "kickoffUtc": "2026-12-07T20:00Z",
       "expiresAt": "2026-12-07T22:45:00.000Z",
+      "generatedBy": "v2-bein-qualifiers",
+      "status": "pending",
+      "policy": {
+        "sameContentOnly": true,
+        "allowAutoHeal": false,
+        "allowUnverifiedFallback": false,
+        "allowLegacy": false
+      },
+      "sources": []
+    },
+    {
+      "matchId": "espn-uefa.champions-401915290",
+      "teams": [
+        [
+          "Viking FK"
+        ],
+        [
+          "Feyenoord Rotterdam"
+        ]
+      ],
+      "contentKey": "match:espn-uefa.champions-401915290",
+      "kickoffUtc": "2026-12-08T17:45Z",
+      "expiresAt": "2026-12-08T20:30:00.000Z",
+      "generatedBy": "v2-bein-qualifiers",
+      "status": "pending",
+      "policy": {
+        "sameContentOnly": true,
+        "allowAutoHeal": false,
+        "allowUnverifiedFallback": false,
+        "allowLegacy": false
+      },
+      "sources": []
+    },
+    {
+      "matchId": "espn-uefa.champions-401915372",
+      "teams": [
+        [
+          "Villarreal"
+        ],
+        [
+          "Sabah FK"
+        ]
+      ],
+      "contentKey": "match:espn-uefa.champions-401915372",
+      "kickoffUtc": "2026-12-08T17:45Z",
+      "expiresAt": "2026-12-08T20:30:00.000Z",
+      "generatedBy": "v2-bein-qualifiers",
+      "status": "pending",
+      "policy": {
+        "sameContentOnly": true,
+        "allowAutoHeal": false,
+        "allowUnverifiedFallback": false,
+        "allowLegacy": false
+      },
+      "sources": []
+    },
+    {
+      "matchId": "espn-uefa.champions-401915289",
+      "teams": [
+        [
+          "AEK Athens"
+        ],
+        [
+          "Galatasaray"
+        ]
+      ],
+      "contentKey": "match:espn-uefa.champions-401915289",
+      "kickoffUtc": "2026-12-08T20:00Z",
+      "expiresAt": "2026-12-08T22:45:00.000Z",
+      "generatedBy": "v2-bein-qualifiers",
+      "status": "pending",
+      "policy": {
+        "sameContentOnly": true,
+        "allowAutoHeal": false,
+        "allowUnverifiedFallback": false,
+        "allowLegacy": false
+      },
+      "sources": []
+    },
+    {
+      "matchId": "espn-uefa.champions-401915288",
+      "teams": [
+        [
+          "AS Roma"
+        ],
+        [
+          "Sporting CP"
+        ]
+      ],
+      "contentKey": "match:espn-uefa.champions-401915288",
+      "kickoffUtc": "2026-12-08T20:00Z",
+      "expiresAt": "2026-12-08T22:45:00.000Z",
+      "generatedBy": "v2-bein-qualifiers",
+      "status": "pending",
+      "policy": {
+        "sameContentOnly": true,
+        "allowAutoHeal": false,
+        "allowUnverifiedFallback": false,
+        "allowLegacy": false
+      },
+      "sources": []
+    },
+    {
+      "matchId": "espn-uefa.champions-401915286",
+      "teams": [
+        [
+          "Aston Villa"
+        ],
+        [
+          "Paris Saint-Germain"
+        ]
+      ],
+      "contentKey": "match:espn-uefa.champions-401915286",
+      "kickoffUtc": "2026-12-08T20:00Z",
+      "expiresAt": "2026-12-08T22:45:00.000Z",
+      "generatedBy": "v2-bein-qualifiers",
+      "status": "pending",
+      "policy": {
+        "sameContentOnly": true,
+        "allowAutoHeal": false,
+        "allowUnverifiedFallback": false,
+        "allowLegacy": false
+      },
+      "sources": []
+    },
+    {
+      "matchId": "espn-uefa.champions-401915285",
+      "teams": [
+        [
+          "Barcelona"
+        ],
+        [
+          "Manchester City"
+        ]
+      ],
+      "contentKey": "match:espn-uefa.champions-401915285",
+      "kickoffUtc": "2026-12-08T20:00Z",
+      "expiresAt": "2026-12-08T22:45:00.000Z",
+      "generatedBy": "v2-bein-qualifiers",
+      "status": "pending",
+      "policy": {
+        "sameContentOnly": true,
+        "allowAutoHeal": false,
+        "allowUnverifiedFallback": false,
+        "allowLegacy": false
+      },
+      "sources": []
+    },
+    {
+      "matchId": "espn-uefa.champions-401915284",
+      "teams": [
+        [
+          "Bayern Munich"
+        ],
+        [
+          "Slavia Prague"
+        ]
+      ],
+      "contentKey": "match:espn-uefa.champions-401915284",
+      "kickoffUtc": "2026-12-08T20:00Z",
+      "expiresAt": "2026-12-08T22:45:00.000Z",
+      "generatedBy": "v2-bein-qualifiers",
+      "status": "pending",
+      "policy": {
+        "sameContentOnly": true,
+        "allowAutoHeal": false,
+        "allowUnverifiedFallback": false,
+        "allowLegacy": false
+      },
+      "sources": []
+    },
+    {
+      "matchId": "espn-uefa.champions-401915371",
+      "teams": [
+        [
+          "Manchester United"
+        ],
+        [
+          "RB Leipzig"
+        ]
+      ],
+      "contentKey": "match:espn-uefa.champions-401915371",
+      "kickoffUtc": "2026-12-08T20:00Z",
+      "expiresAt": "2026-12-08T22:45:00.000Z",
+      "generatedBy": "v2-bein-qualifiers",
+      "status": "pending",
+      "policy": {
+        "sameContentOnly": true,
+        "allowAutoHeal": false,
+        "allowUnverifiedFallback": false,
+        "allowLegacy": false
+      },
+      "sources": []
+    },
+    {
+      "matchId": "espn-uefa.champions-401915287",
+      "teams": [
+        [
+          "Napoli"
+        ],
+        [
+          "Club Brugge"
+        ]
+      ],
+      "contentKey": "match:espn-uefa.champions-401915287",
+      "kickoffUtc": "2026-12-08T20:00Z",
+      "expiresAt": "2026-12-08T22:45:00.000Z",
       "generatedBy": "v2-bein-qualifiers",
       "status": "pending",
       "policy": {
