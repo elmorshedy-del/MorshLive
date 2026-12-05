@@ -9263,12 +9263,8 @@
       "leagueSlug": "eng.1",
       "competition": "epl",
       "venue": "Stamford Bridge · London · England",
-      "channel": "beIN Sports 1",
-      "channelId": "bein-sports-1",
       "commentator": null,
-      "source": "espn",
-      "channelSource": "v2-bein-qualifiers",
-      "channelExpiresAt": "2026-12-05T13:30:00.000Z"
+      "source": "espn"
     },
     {
       "id": "espn-esp.1-401882780",
@@ -9288,12 +9284,8 @@
       "leagueSlug": "esp.1",
       "competition": "laliga",
       "venue": "El Sardineros · Santander · Spain",
-      "channel": "beIN Sports 4",
-      "channelId": "bein-sports-4",
       "commentator": null,
-      "source": "espn",
-      "channelSource": "v2-bein-qualifiers",
-      "channelExpiresAt": "2026-12-05T15:45:00.000Z"
+      "source": "espn"
     },
     {
       "id": "espn-eng.1-401879216",
@@ -9313,12 +9305,8 @@
       "leagueSlug": "eng.1",
       "competition": "epl",
       "venue": "Vitality Stadium · Bournemouth · England",
-      "channel": "beIN Sports 6",
-      "channelId": "bein-sports-6",
       "commentator": null,
-      "source": "espn",
-      "channelSource": "v2-bein-qualifiers",
-      "channelExpiresAt": "2026-12-05T16:45:00.000Z"
+      "source": "espn"
     },
     {
       "id": "espn-eng.1-401879215",
@@ -9338,12 +9326,8 @@
       "leagueSlug": "eng.1",
       "competition": "epl",
       "venue": "Villa Park · Birmingham · England",
-      "channel": "beIN Sports 3",
-      "channelId": "bein-sports-3",
       "commentator": null,
-      "source": "espn",
-      "channelSource": "v2-bein-qualifiers",
-      "channelExpiresAt": "2026-12-05T16:45:00.000Z"
+      "source": "espn"
     },
     {
       "id": "espn-eng.1-401879211",
@@ -9384,12 +9368,8 @@
       "leagueSlug": "eng.1",
       "competition": "epl",
       "venue": "Old Trafford · Manchester · England",
-      "channel": "beIN Sports 1",
-      "channelId": "bein-sports-1",
       "commentator": null,
-      "source": "espn",
-      "channelSource": "v2-bein-qualifiers",
-      "channelExpiresAt": "2026-12-05T16:45:00.000Z"
+      "source": "espn"
     },
     {
       "id": "espn-esp.1-401882779",
@@ -9409,12 +9389,8 @@
       "leagueSlug": "esp.1",
       "competition": "laliga",
       "venue": "Estadio de Vallecas · Madrid · Spain",
-      "channel": "beIN Sports Xtra 1",
-      "channelId": "bein-xtra-1",
       "commentator": null,
-      "source": "espn",
-      "channelSource": "v2-bein-qualifiers",
-      "channelExpiresAt": "2026-12-05T17:00:00.000Z"
+      "source": "espn"
     },
     {
       "id": "espn-eng.1-401878747",
@@ -9455,12 +9431,8 @@
       "leagueSlug": "esp.1",
       "competition": "laliga",
       "venue": "Estadio de la Cerámica · Villarreal · Spain",
-      "channel": "beIN Sports 5",
-      "channelId": "bein-sports-5",
       "commentator": null,
-      "source": "espn",
-      "channelSource": "v2-bein-qualifiers",
-      "channelExpiresAt": "2026-12-05T19:15:00.000Z"
+      "source": "espn"
     },
     {
       "id": "espn-eng.1-401879214",
@@ -9510,7 +9482,7 @@
       "commentator": null,
       "source": "espn",
       "channelSource": "v2-bein-qualifiers",
-      "channelExpiresAt": "2026-12-05T22:45:00.000Z"
+      "channelExpiresAt": "2026-12-05T21:45:00.000Z"
     },
     {
       "id": "espn-esp.1-401882781",
@@ -9686,6 +9658,31 @@
       "source": "espn",
       "channelSource": "v2-bein-qualifiers",
       "channelExpiresAt": "2026-12-06T22:45:00.000Z"
+    },
+    {
+      "id": "espn-esp.1-401882778",
+      "status": "upcoming",
+      "minute": "",
+      "home": "Sevilla",
+      "away": "Málaga",
+      "homeAbbr": "SEV",
+      "awayAbbr": "MCF",
+      "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
+      "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/99.png",
+      "score": "VS",
+      "time": "20:00",
+      "kickoffUtc": "2026-12-07T20:00Z",
+      "league": "Spanish LALIGA",
+      "leagueAr": "الدوري الإسباني",
+      "leagueSlug": "esp.1",
+      "competition": "laliga",
+      "venue": "Ramón Sánchez Pizjuán Stadium · Sevilla · Spain",
+      "channel": "beIN Sports 4",
+      "channelId": "bein-sports-4",
+      "commentator": null,
+      "source": "espn",
+      "channelSource": "v2-bein-qualifiers",
+      "channelExpiresAt": "2026-12-07T22:45:00.000Z"
     }
   ],
   "broadcastSource": "espn-ksa.1 + livefootballtv + thmanyah-rights",
