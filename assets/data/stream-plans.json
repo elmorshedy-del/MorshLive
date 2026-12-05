@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04T21:11:58.327Z",
+  "updatedAt": "2026-12-05T08:26:35.610Z",
   "plans": [
     {
       "matchId": "espn-eng.1-401879298",
@@ -1210,10 +1210,10 @@
         ]
       ],
       "contentKey": "match:espn-eng.1-401879213",
-      "kickoffUtc": "2026-12-05T12:30Z",
+      "kickoffUtc": "2026-12-05T11:30:00.000Z",
       "status": "operator",
-      "verifiedAt": "2026-12-04T08:08:59.243Z",
-      "expiresAt": "2026-12-05T14:30:00.000Z",
+      "verifiedAt": "2026-12-05T08:26:35.610Z",
+      "expiresAt": "2026-12-05T13:30:00.000Z",
       "generatedBy": "v2-bein-qualifiers",
       "policy": {
         "sameContentOnly": true,
@@ -1230,10 +1230,10 @@
           "url": "https://mist-v2.korazero.com/hls/iptv-3645/index.m3u8",
           "contentKey": "match:espn-eng.1-401879213",
           "status": "operator",
-          "verifiedAt": "2026-12-04T08:08:59.243Z",
-          "expiresAt": "2026-12-05T14:30:00.000Z",
+          "verifiedAt": "2026-12-05T08:26:35.610Z",
+          "expiresAt": "2026-12-05T13:30:00.000Z",
           "label": "beIN Sports 1 · V2 Vega",
-          "note": "Published broadcaster binding: beIN SPORTS 1"
+          "note": "Published broadcaster binding: beIN SPORTS 1 HD"
         }
       ]
     },
@@ -1286,10 +1286,10 @@
         ]
       ],
       "contentKey": "match:espn-eng.1-401879216",
-      "kickoffUtc": "2026-12-05T15:00Z",
+      "kickoffUtc": "2026-12-05T14:00:00.000Z",
       "status": "operator",
-      "verifiedAt": "2026-12-04T08:08:59.243Z",
-      "expiresAt": "2026-12-05T17:45:00.000Z",
+      "verifiedAt": "2026-12-05T08:26:35.610Z",
+      "expiresAt": "2026-12-05T16:45:00.000Z",
       "generatedBy": "v2-bein-qualifiers",
       "policy": {
         "sameContentOnly": true,
@@ -1306,10 +1306,10 @@
           "url": "https://mist-v2.korazero.com/hls/iptv-3650/index.m3u8",
           "contentKey": "match:espn-eng.1-401879216",
           "status": "operator",
-          "verifiedAt": "2026-12-04T08:08:59.243Z",
-          "expiresAt": "2026-12-05T17:45:00.000Z",
+          "verifiedAt": "2026-12-05T08:26:35.610Z",
+          "expiresAt": "2026-12-05T16:45:00.000Z",
           "label": "beIN Sports 6 · V2 Vega",
-          "note": "Published broadcaster binding: beIN SPORTS 6"
+          "note": "Published broadcaster binding: beIN SPORTS 6 HD"
         }
       ]
     },
@@ -1324,10 +1324,10 @@
         ]
       ],
       "contentKey": "match:espn-eng.1-401879215",
-      "kickoffUtc": "2026-12-05T15:00Z",
+      "kickoffUtc": "2026-12-05T14:00:00.000Z",
       "status": "operator",
-      "verifiedAt": "2026-12-04T08:08:59.243Z",
-      "expiresAt": "2026-12-05T17:00:00.000Z",
+      "verifiedAt": "2026-12-05T08:26:35.610Z",
+      "expiresAt": "2026-12-05T16:45:00.000Z",
       "generatedBy": "v2-bein-qualifiers",
       "policy": {
         "sameContentOnly": true,
@@ -1344,48 +1344,10 @@
           "url": "https://mist-v2.korazero.com/hls/iptv-3653/index.m3u8",
           "contentKey": "match:espn-eng.1-401879215",
           "status": "operator",
-          "verifiedAt": "2026-12-04T08:08:59.243Z",
-          "expiresAt": "2026-12-05T17:00:00.000Z",
+          "verifiedAt": "2026-12-05T08:26:35.610Z",
+          "expiresAt": "2026-12-05T16:45:00.000Z",
           "label": "beIN Sports 3 · V2 Vega",
-          "note": "Published broadcaster binding: beIN SPORTS 3"
-        }
-      ]
-    },
-    {
-      "matchId": "espn-eng.1-401879211",
-      "teams": [
-        [
-          "Leeds United"
-        ],
-        [
-          "Ipswich Town"
-        ]
-      ],
-      "contentKey": "match:espn-eng.1-401879211",
-      "kickoffUtc": "2026-12-05T15:00Z",
-      "status": "operator",
-      "verifiedAt": "2026-12-04T08:08:59.243Z",
-      "expiresAt": "2026-12-05T17:45:00.000Z",
-      "generatedBy": "v2-bein-qualifiers",
-      "policy": {
-        "sameContentOnly": true,
-        "allowAutoHeal": false,
-        "allowUnverifiedFallback": false,
-        "allowLegacy": false
-      },
-      "sources": [
-        {
-          "id": "v2-bein-3651",
-          "role": "primary",
-          "kind": "hls",
-          "profile": "hls-direct-v1",
-          "url": "https://mist-v2.korazero.com/hls/iptv-3651/index.m3u8",
-          "contentKey": "match:espn-eng.1-401879211",
-          "status": "operator",
-          "verifiedAt": "2026-12-04T08:08:59.243Z",
-          "expiresAt": "2026-12-05T17:45:00.000Z",
-          "label": "beIN Sports 5 · V2 Vega",
-          "note": "Published broadcaster binding: beIN SPORTS 5"
+          "note": "Published broadcaster binding: beIN SPORTS 3 HD"
         }
       ]
     },
@@ -1400,10 +1362,10 @@
         ]
       ],
       "contentKey": "match:espn-eng.1-401879210",
-      "kickoffUtc": "2026-12-05T15:00Z",
+      "kickoffUtc": "2026-12-05T14:00:00.000Z",
       "status": "operator",
-      "verifiedAt": "2026-12-04T08:08:59.243Z",
-      "expiresAt": "2026-12-05T17:00:00.000Z",
+      "verifiedAt": "2026-12-05T08:26:35.610Z",
+      "expiresAt": "2026-12-05T16:45:00.000Z",
       "generatedBy": "v2-bein-qualifiers",
       "policy": {
         "sameContentOnly": true,
@@ -1420,10 +1382,10 @@
           "url": "https://mist-v2.korazero.com/hls/iptv-3645/index.m3u8",
           "contentKey": "match:espn-eng.1-401879210",
           "status": "operator",
-          "verifiedAt": "2026-12-04T08:08:59.243Z",
-          "expiresAt": "2026-12-05T17:00:00.000Z",
+          "verifiedAt": "2026-12-05T08:26:35.610Z",
+          "expiresAt": "2026-12-05T16:45:00.000Z",
           "label": "beIN Sports 1 · V2 Vega",
-          "note": "Published broadcaster binding: beIN SPORTS 1"
+          "note": "Published broadcaster binding: beIN SPORTS 1 HD"
         }
       ]
     },
@@ -1438,10 +1400,10 @@
         ]
       ],
       "contentKey": "match:espn-esp.1-401882779",
-      "kickoffUtc": "2026-12-05T15:15Z",
+      "kickoffUtc": "2026-12-05T14:15:00.000Z",
       "status": "operator",
-      "verifiedAt": "2026-12-04T08:08:59.243Z",
-      "expiresAt": "2026-12-05T18:00:00.000Z",
+      "verifiedAt": "2026-12-05T08:26:35.610Z",
+      "expiresAt": "2026-12-05T17:00:00.000Z",
       "generatedBy": "v2-bein-qualifiers",
       "policy": {
         "sameContentOnly": true,
@@ -1458,48 +1420,10 @@
           "url": "https://mist-v2.korazero.com/hls/iptv-3844/index.m3u8",
           "contentKey": "match:espn-esp.1-401882779",
           "status": "operator",
-          "verifiedAt": "2026-12-04T08:08:59.243Z",
-          "expiresAt": "2026-12-05T18:00:00.000Z",
+          "verifiedAt": "2026-12-05T08:26:35.610Z",
+          "expiresAt": "2026-12-05T17:00:00.000Z",
           "label": "beIN Sports Xtra 1 · V2 Vega",
           "note": "Published broadcaster binding: beIN SPORTS XTRA 1"
-        }
-      ]
-    },
-    {
-      "matchId": "espn-eng.1-401878747",
-      "teams": [
-        [
-          "Nottingham Forest"
-        ],
-        [
-          "Brighton & Hove Albion"
-        ]
-      ],
-      "contentKey": "match:espn-eng.1-401878747",
-      "kickoffUtc": "2026-12-05T17:30Z",
-      "status": "operator",
-      "verifiedAt": "2026-12-04T08:08:59.243Z",
-      "expiresAt": "2026-12-05T19:30:00.000Z",
-      "generatedBy": "v2-bein-qualifiers",
-      "policy": {
-        "sameContentOnly": true,
-        "allowAutoHeal": false,
-        "allowUnverifiedFallback": false,
-        "allowLegacy": false
-      },
-      "sources": [
-        {
-          "id": "v2-bein-3645",
-          "role": "primary",
-          "kind": "hls",
-          "profile": "hls-direct-v1",
-          "url": "https://mist-v2.korazero.com/hls/iptv-3645/index.m3u8",
-          "contentKey": "match:espn-eng.1-401878747",
-          "status": "operator",
-          "verifiedAt": "2026-12-04T08:08:59.243Z",
-          "expiresAt": "2026-12-05T19:30:00.000Z",
-          "label": "beIN Sports 1 · V2 Vega",
-          "note": "Published broadcaster binding: beIN SPORTS 1"
         }
       ]
     },
@@ -1514,10 +1438,10 @@
         ]
       ],
       "contentKey": "match:espn-esp.1-401882777",
-      "kickoffUtc": "2026-12-05T17:30Z",
+      "kickoffUtc": "2026-12-05T16:30:00.000Z",
       "status": "operator",
-      "verifiedAt": "2026-12-04T08:08:59.243Z",
-      "expiresAt": "2026-12-05T19:30:00.000Z",
+      "verifiedAt": "2026-12-05T08:26:35.610Z",
+      "expiresAt": "2026-12-05T19:15:00.000Z",
       "generatedBy": "v2-bein-qualifiers",
       "policy": {
         "sameContentOnly": true,
@@ -1527,17 +1451,17 @@
       },
       "sources": [
         {
-          "id": "v2-bein-3653",
+          "id": "v2-bein-3651",
           "role": "primary",
           "kind": "hls",
           "profile": "hls-direct-v1",
-          "url": "https://mist-v2.korazero.com/hls/iptv-3653/index.m3u8",
+          "url": "https://mist-v2.korazero.com/hls/iptv-3651/index.m3u8",
           "contentKey": "match:espn-esp.1-401882777",
           "status": "operator",
-          "verifiedAt": "2026-12-04T08:08:59.243Z",
-          "expiresAt": "2026-12-05T19:30:00.000Z",
-          "label": "beIN Sports 3 · V2 Vega",
-          "note": "Published broadcaster binding: beIN SPORTS 3"
+          "verifiedAt": "2026-12-05T08:26:35.610Z",
+          "expiresAt": "2026-12-05T19:15:00.000Z",
+          "label": "beIN Sports 5 · V2 Vega",
+          "note": "Published broadcaster binding: beIN SPORTS 5 HD"
         }
       ]
     },
@@ -1552,10 +1476,10 @@
         ]
       ],
       "contentKey": "match:espn-eng.1-401879214",
-      "kickoffUtc": "2026-12-05T20:00Z",
+      "kickoffUtc": "2026-12-05T19:00:00.000Z",
       "status": "operator",
-      "verifiedAt": "2026-12-04T08:08:59.243Z",
-      "expiresAt": "2026-12-05T22:45:00.000Z",
+      "verifiedAt": "2026-12-05T08:26:35.610Z",
+      "expiresAt": "2026-12-05T21:45:00.000Z",
       "generatedBy": "v2-bein-qualifiers",
       "policy": {
         "sameContentOnly": true,
@@ -1572,10 +1496,10 @@
           "url": "https://mist-v2.korazero.com/hls/iptv-3645/index.m3u8",
           "contentKey": "match:espn-eng.1-401879214",
           "status": "operator",
-          "verifiedAt": "2026-12-04T08:08:59.243Z",
-          "expiresAt": "2026-12-05T22:45:00.000Z",
+          "verifiedAt": "2026-12-05T08:26:35.610Z",
+          "expiresAt": "2026-12-05T21:45:00.000Z",
           "label": "beIN Sports 1 · V2 Vega",
-          "note": "Published broadcaster binding: beIN SPORTS 1"
+          "note": "Published broadcaster binding: beIN SPORTS 1 HD"
         }
       ]
     },
@@ -1618,6 +1542,44 @@
       ]
     },
     {
+      "matchId": "espn-esp.1-401882781",
+      "teams": [
+        [
+          "Osasuna"
+        ],
+        [
+          "Elche"
+        ]
+      ],
+      "contentKey": "match:espn-esp.1-401882781",
+      "kickoffUtc": "2026-12-06T13:00Z",
+      "status": "operator",
+      "verifiedAt": "2026-12-05T08:26:35.610Z",
+      "expiresAt": "2026-12-06T15:45:00.000Z",
+      "generatedBy": "v2-bein-qualifiers",
+      "policy": {
+        "sameContentOnly": true,
+        "allowAutoHeal": false,
+        "allowUnverifiedFallback": false,
+        "allowLegacy": false
+      },
+      "sources": [
+        {
+          "id": "v2-bein-3652",
+          "role": "primary",
+          "kind": "hls",
+          "profile": "hls-direct-v1",
+          "url": "https://mist-v2.korazero.com/hls/iptv-3652/index.m3u8",
+          "contentKey": "match:espn-esp.1-401882781",
+          "status": "operator",
+          "verifiedAt": "2026-12-05T08:26:35.610Z",
+          "expiresAt": "2026-12-06T15:45:00.000Z",
+          "label": "beIN Sports 4 · V2 Vega",
+          "note": "Published broadcaster binding: beIN SPORTS 4"
+        }
+      ]
+    },
+    {
       "matchId": "espn-eng.1-401879212",
       "teams": [
         [
@@ -1629,16 +1591,31 @@
       ],
       "contentKey": "match:espn-eng.1-401879212",
       "kickoffUtc": "2026-12-06T14:00Z",
+      "status": "operator",
+      "verifiedAt": "2026-12-05T08:26:35.610Z",
       "expiresAt": "2026-12-06T16:45:00.000Z",
       "generatedBy": "v2-bein-qualifiers",
-      "status": "pending",
       "policy": {
         "sameContentOnly": true,
         "allowAutoHeal": false,
         "allowUnverifiedFallback": false,
         "allowLegacy": false
       },
-      "sources": []
+      "sources": [
+        {
+          "id": "v2-bein-3651",
+          "role": "primary",
+          "kind": "hls",
+          "profile": "hls-direct-v1",
+          "url": "https://mist-v2.korazero.com/hls/iptv-3651/index.m3u8",
+          "contentKey": "match:espn-eng.1-401879212",
+          "status": "operator",
+          "verifiedAt": "2026-12-05T08:26:35.610Z",
+          "expiresAt": "2026-12-06T16:45:00.000Z",
+          "label": "beIN Sports 5 · V2 Vega",
+          "note": "Published broadcaster binding: beIN SPORTS 5"
+        }
+      ]
     },
     {
       "matchId": "espn-eng.1-401878748",
@@ -1652,62 +1629,31 @@
       ],
       "contentKey": "match:espn-eng.1-401878748",
       "kickoffUtc": "2026-12-06T14:00Z",
-      "expiresAt": "2026-12-06T16:45:00.000Z",
+      "status": "operator",
+      "verifiedAt": "2026-12-05T08:26:35.610Z",
+      "expiresAt": "2026-12-06T16:00:00.000Z",
       "generatedBy": "v2-bein-qualifiers",
-      "status": "pending",
       "policy": {
         "sameContentOnly": true,
         "allowAutoHeal": false,
         "allowUnverifiedFallback": false,
         "allowLegacy": false
       },
-      "sources": []
-    },
-    {
-      "matchId": "espn-eng.1-401879209",
-      "teams": [
-        [
-          "Tottenham Hotspur"
-        ],
-        [
-          "Arsenal"
-        ]
-      ],
-      "contentKey": "match:espn-eng.1-401879209",
-      "kickoffUtc": "2026-12-06T16:30Z",
-      "expiresAt": "2026-12-06T19:15:00.000Z",
-      "generatedBy": "v2-bein-qualifiers",
-      "status": "pending",
-      "policy": {
-        "sameContentOnly": true,
-        "allowAutoHeal": false,
-        "allowUnverifiedFallback": false,
-        "allowLegacy": false
-      },
-      "sources": []
-    },
-    {
-      "matchId": "espn-esp.1-401882781",
-      "teams": [
-        [
-          "Osasuna"
-        ],
-        [
-          "Elche"
-        ]
-      ],
-      "contentKey": "match:espn-esp.1-401882781",
-      "kickoffUtc": "2026-12-06T13:00Z",
-      "expiresAt": "2026-12-06T15:45:00.000Z",
-      "generatedBy": "v2-bein-qualifiers",
-      "status": "pending",
-      "policy": {
-        "sameContentOnly": true,
-        "allowAutoHeal": false,
-        "allowUnverifiedFallback": false,
-        "allowLegacy": false
-      },
-      "sources": []
+      "sources": [
+        {
+          "id": "v2-bein-3645",
+          "role": "primary",
+          "kind": "hls",
+          "profile": "hls-direct-v1",
+          "url": "https://mist-v2.korazero.com/hls/iptv-3645/index.m3u8",
+          "contentKey": "match:espn-eng.1-401878748",
+          "status": "operator",
+          "verifiedAt": "2026-12-05T08:26:35.610Z",
+          "expiresAt": "2026-12-06T16:00:00.000Z",
+          "label": "beIN Sports 1 · V2 Vega",
+          "note": "Published broadcaster binding: beIN SPORTS 1"
+        }
+      ]
     },
     {
       "matchId": "espn-esp.1-401882785",
@@ -1721,16 +1667,69 @@
       ],
       "contentKey": "match:espn-esp.1-401882785",
       "kickoffUtc": "2026-12-06T15:15Z",
+      "status": "operator",
+      "verifiedAt": "2026-12-05T08:26:35.610Z",
       "expiresAt": "2026-12-06T18:00:00.000Z",
       "generatedBy": "v2-bein-qualifiers",
-      "status": "pending",
       "policy": {
         "sameContentOnly": true,
         "allowAutoHeal": false,
         "allowUnverifiedFallback": false,
         "allowLegacy": false
       },
-      "sources": []
+      "sources": [
+        {
+          "id": "v2-bein-3653",
+          "role": "primary",
+          "kind": "hls",
+          "profile": "hls-direct-v1",
+          "url": "https://mist-v2.korazero.com/hls/iptv-3653/index.m3u8",
+          "contentKey": "match:espn-esp.1-401882785",
+          "status": "operator",
+          "verifiedAt": "2026-12-05T08:26:35.610Z",
+          "expiresAt": "2026-12-06T18:00:00.000Z",
+          "label": "beIN Sports 3 · V2 Vega",
+          "note": "Published broadcaster binding: beIN SPORTS 3"
+        }
+      ]
+    },
+    {
+      "matchId": "espn-eng.1-401879209",
+      "teams": [
+        [
+          "Tottenham Hotspur"
+        ],
+        [
+          "Arsenal"
+        ]
+      ],
+      "contentKey": "match:espn-eng.1-401879209",
+      "kickoffUtc": "2026-12-06T16:30Z",
+      "status": "operator",
+      "verifiedAt": "2026-12-05T08:26:35.610Z",
+      "expiresAt": "2026-12-06T19:15:00.000Z",
+      "generatedBy": "v2-bein-qualifiers",
+      "policy": {
+        "sameContentOnly": true,
+        "allowAutoHeal": false,
+        "allowUnverifiedFallback": false,
+        "allowLegacy": false
+      },
+      "sources": [
+        {
+          "id": "v2-bein-3645",
+          "role": "primary",
+          "kind": "hls",
+          "profile": "hls-direct-v1",
+          "url": "https://mist-v2.korazero.com/hls/iptv-3645/index.m3u8",
+          "contentKey": "match:espn-eng.1-401879209",
+          "status": "operator",
+          "verifiedAt": "2026-12-05T08:26:35.610Z",
+          "expiresAt": "2026-12-06T19:15:00.000Z",
+          "label": "beIN Sports 1 · V2 Vega",
+          "note": "Published broadcaster binding: beIN SPORTS 1"
+        }
+      ]
     },
     {
       "matchId": "espn-esp.1-401882782",
@@ -1744,16 +1743,31 @@
       ],
       "contentKey": "match:espn-esp.1-401882782",
       "kickoffUtc": "2026-12-06T17:30Z",
+      "status": "operator",
+      "verifiedAt": "2026-12-05T08:26:35.610Z",
       "expiresAt": "2026-12-06T20:15:00.000Z",
       "generatedBy": "v2-bein-qualifiers",
-      "status": "pending",
       "policy": {
         "sameContentOnly": true,
         "allowAutoHeal": false,
         "allowUnverifiedFallback": false,
         "allowLegacy": false
       },
-      "sources": []
+      "sources": [
+        {
+          "id": "v2-bein-3652",
+          "role": "primary",
+          "kind": "hls",
+          "profile": "hls-direct-v1",
+          "url": "https://mist-v2.korazero.com/hls/iptv-3652/index.m3u8",
+          "contentKey": "match:espn-esp.1-401882782",
+          "status": "operator",
+          "verifiedAt": "2026-12-05T08:26:35.610Z",
+          "expiresAt": "2026-12-06T20:15:00.000Z",
+          "label": "beIN Sports 4 · V2 Vega",
+          "note": "Published broadcaster binding: beIN SPORTS 4"
+        }
+      ]
     },
     {
       "matchId": "espn-esp.1-401882784",
@@ -1767,7 +1781,68 @@
       ],
       "contentKey": "match:espn-esp.1-401882784",
       "kickoffUtc": "2026-12-06T20:00Z",
+      "status": "operator",
+      "verifiedAt": "2026-12-05T08:26:35.610Z",
       "expiresAt": "2026-12-06T22:45:00.000Z",
+      "generatedBy": "v2-bein-qualifiers",
+      "policy": {
+        "sameContentOnly": true,
+        "allowAutoHeal": false,
+        "allowUnverifiedFallback": false,
+        "allowLegacy": false
+      },
+      "sources": [
+        {
+          "id": "v2-bein-3645",
+          "role": "primary",
+          "kind": "hls",
+          "profile": "hls-direct-v1",
+          "url": "https://mist-v2.korazero.com/hls/iptv-3645/index.m3u8",
+          "contentKey": "match:espn-esp.1-401882784",
+          "status": "operator",
+          "verifiedAt": "2026-12-05T08:26:35.610Z",
+          "expiresAt": "2026-12-06T22:45:00.000Z",
+          "label": "beIN Sports 1 · V2 Vega",
+          "note": "Published broadcaster binding: beIN SPORTS 1"
+        }
+      ]
+    },
+    {
+      "matchId": "espn-eng.1-401879211",
+      "teams": [
+        [
+          "Leeds United"
+        ],
+        [
+          "Ipswich Town"
+        ]
+      ],
+      "contentKey": "match:espn-eng.1-401879211",
+      "kickoffUtc": "2026-12-05T15:00Z",
+      "expiresAt": "2026-12-05T17:45:00.000Z",
+      "generatedBy": "v2-bein-qualifiers",
+      "status": "pending",
+      "policy": {
+        "sameContentOnly": true,
+        "allowAutoHeal": false,
+        "allowUnverifiedFallback": false,
+        "allowLegacy": false
+      },
+      "sources": []
+    },
+    {
+      "matchId": "espn-eng.1-401878747",
+      "teams": [
+        [
+          "Nottingham Forest"
+        ],
+        [
+          "Brighton & Hove Albion"
+        ]
+      ],
+      "contentKey": "match:espn-eng.1-401878747",
+      "kickoffUtc": "2026-12-05T17:30Z",
+      "expiresAt": "2026-12-05T20:15:00.000Z",
       "generatedBy": "v2-bein-qualifiers",
       "status": "pending",
       "policy": {

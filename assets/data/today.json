@@ -9221,12 +9221,8 @@
       "leagueSlug": "fra.1",
       "competition": "ligue1",
       "venue": "Stadium Municipal de Toulouse · Toulouse · France",
-      "channel": "beIN Sports 2",
-      "channelId": "bein-sports-2",
       "commentator": null,
-      "source": "espn",
-      "channelSource": "v2-bein-qualifiers",
-      "channelExpiresAt": "2026-12-04T21:30:00.000Z"
+      "source": "espn"
     },
     {
       "id": "espn-esp.1-401882786",
@@ -9246,12 +9242,8 @@
       "leagueSlug": "esp.1",
       "competition": "laliga",
       "venue": "Mendizorrotza · Vitoria-Gasteiz · Spain",
-      "channel": "beIN Sports 3",
-      "channelId": "bein-sports-3",
       "commentator": null,
-      "source": "espn",
-      "channelSource": "v2-bein-qualifiers",
-      "channelExpiresAt": "2026-12-04T21:45:00.000Z"
+      "source": "espn"
     },
     {
       "id": "espn-eng.1-401879213",
@@ -9276,7 +9268,7 @@
       "commentator": null,
       "source": "espn",
       "channelSource": "v2-bein-qualifiers",
-      "channelExpiresAt": "2026-12-05T14:30:00.000Z"
+      "channelExpiresAt": "2026-12-05T13:30:00.000Z"
     },
     {
       "id": "espn-esp.1-401882780",
@@ -9326,7 +9318,7 @@
       "commentator": null,
       "source": "espn",
       "channelSource": "v2-bein-qualifiers",
-      "channelExpiresAt": "2026-12-05T17:45:00.000Z"
+      "channelExpiresAt": "2026-12-05T16:45:00.000Z"
     },
     {
       "id": "espn-eng.1-401879215",
@@ -9351,7 +9343,7 @@
       "commentator": null,
       "source": "espn",
       "channelSource": "v2-bein-qualifiers",
-      "channelExpiresAt": "2026-12-05T17:00:00.000Z"
+      "channelExpiresAt": "2026-12-05T16:45:00.000Z"
     },
     {
       "id": "espn-eng.1-401879211",
@@ -9371,12 +9363,8 @@
       "leagueSlug": "eng.1",
       "competition": "epl",
       "venue": "Elland Road · Leeds · England",
-      "channel": "beIN Sports 5",
-      "channelId": "bein-sports-5",
       "commentator": null,
-      "source": "espn",
-      "channelSource": "v2-bein-qualifiers",
-      "channelExpiresAt": "2026-12-05T17:45:00.000Z"
+      "source": "espn"
     },
     {
       "id": "espn-eng.1-401879210",
@@ -9401,7 +9389,7 @@
       "commentator": null,
       "source": "espn",
       "channelSource": "v2-bein-qualifiers",
-      "channelExpiresAt": "2026-12-05T17:00:00.000Z"
+      "channelExpiresAt": "2026-12-05T16:45:00.000Z"
     },
     {
       "id": "espn-esp.1-401882779",
@@ -9426,7 +9414,7 @@
       "commentator": null,
       "source": "espn",
       "channelSource": "v2-bein-qualifiers",
-      "channelExpiresAt": "2026-12-05T18:00:00.000Z"
+      "channelExpiresAt": "2026-12-05T17:00:00.000Z"
     },
     {
       "id": "espn-eng.1-401878747",
@@ -9446,12 +9434,8 @@
       "leagueSlug": "eng.1",
       "competition": "epl",
       "venue": "The City Ground · Nottingham · England",
-      "channel": "beIN Sports 1",
-      "channelId": "bein-sports-1",
       "commentator": null,
-      "source": "espn",
-      "channelSource": "v2-bein-qualifiers",
-      "channelExpiresAt": "2026-12-05T19:30:00.000Z"
+      "source": "espn"
     },
     {
       "id": "espn-esp.1-401882777",
@@ -9471,12 +9455,12 @@
       "leagueSlug": "esp.1",
       "competition": "laliga",
       "venue": "Estadio de la Cerámica · Villarreal · Spain",
-      "channel": "beIN Sports 3",
-      "channelId": "bein-sports-3",
+      "channel": "beIN Sports 5",
+      "channelId": "bein-sports-5",
       "commentator": null,
       "source": "espn",
       "channelSource": "v2-bein-qualifiers",
-      "channelExpiresAt": "2026-12-05T19:30:00.000Z"
+      "channelExpiresAt": "2026-12-05T19:15:00.000Z"
     },
     {
       "id": "espn-eng.1-401879214",
@@ -9501,7 +9485,7 @@
       "commentator": null,
       "source": "espn",
       "channelSource": "v2-bein-qualifiers",
-      "channelExpiresAt": "2026-12-05T22:45:00.000Z"
+      "channelExpiresAt": "2026-12-05T21:45:00.000Z"
     },
     {
       "id": "espn-esp.1-401882783",
@@ -9527,6 +9511,181 @@
       "source": "espn",
       "channelSource": "v2-bein-qualifiers",
       "channelExpiresAt": "2026-12-05T22:45:00.000Z"
+    },
+    {
+      "id": "espn-esp.1-401882781",
+      "status": "upcoming",
+      "minute": "",
+      "home": "Osasuna",
+      "away": "Elche",
+      "homeAbbr": "OSA",
+      "awayAbbr": "ELC",
+      "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
+      "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png",
+      "score": "VS",
+      "time": "13:00",
+      "kickoffUtc": "2026-12-06T13:00Z",
+      "league": "Spanish LALIGA",
+      "leagueAr": "الدوري الإسباني",
+      "leagueSlug": "esp.1",
+      "competition": "laliga",
+      "venue": "El Sadar · Pamplona · Spain",
+      "channel": "beIN Sports 4",
+      "channelId": "bein-sports-4",
+      "commentator": null,
+      "source": "espn",
+      "channelSource": "v2-bein-qualifiers",
+      "channelExpiresAt": "2026-12-06T15:45:00.000Z"
+    },
+    {
+      "id": "espn-eng.1-401879212",
+      "status": "upcoming",
+      "minute": "",
+      "home": "Everton",
+      "away": "Fulham",
+      "homeAbbr": "EVE",
+      "awayAbbr": "FUL",
+      "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
+      "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
+      "score": "VS",
+      "time": "14:00",
+      "kickoffUtc": "2026-12-06T14:00Z",
+      "league": "English Premier League",
+      "leagueAr": "الدوري الإنجليزي الممتاز",
+      "leagueSlug": "eng.1",
+      "competition": "epl",
+      "venue": "Hill Dickinson Stadium · Liverpool · England",
+      "channel": "beIN Sports 5",
+      "channelId": "bein-sports-5",
+      "commentator": null,
+      "source": "espn",
+      "channelSource": "v2-bein-qualifiers",
+      "channelExpiresAt": "2026-12-06T16:45:00.000Z"
+    },
+    {
+      "id": "espn-eng.1-401878748",
+      "status": "upcoming",
+      "minute": "",
+      "home": "Newcastle United",
+      "away": "Sunderland",
+      "homeAbbr": "NEW",
+      "awayAbbr": "SUN",
+      "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
+      "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
+      "score": "VS",
+      "time": "14:00",
+      "kickoffUtc": "2026-12-06T14:00Z",
+      "league": "English Premier League",
+      "leagueAr": "الدوري الإنجليزي الممتاز",
+      "leagueSlug": "eng.1",
+      "competition": "epl",
+      "venue": "St. James' Park · Newcastle-upon-Tyne · England",
+      "channel": "beIN Sports 1",
+      "channelId": "bein-sports-1",
+      "commentator": null,
+      "source": "espn",
+      "channelSource": "v2-bein-qualifiers",
+      "channelExpiresAt": "2026-12-06T16:00:00.000Z"
+    },
+    {
+      "id": "espn-esp.1-401882785",
+      "status": "upcoming",
+      "minute": "",
+      "home": "Athletic Club",
+      "away": "Real Madrid",
+      "homeAbbr": "ATH",
+      "awayAbbr": "RMA",
+      "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
+      "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
+      "score": "VS",
+      "time": "15:15",
+      "kickoffUtc": "2026-12-06T15:15Z",
+      "league": "Spanish LALIGA",
+      "leagueAr": "الدوري الإسباني",
+      "leagueSlug": "esp.1",
+      "competition": "laliga",
+      "venue": "San Mamés · Bilbao · Spain",
+      "channel": "beIN Sports 3",
+      "channelId": "bein-sports-3",
+      "commentator": null,
+      "source": "espn",
+      "channelSource": "v2-bein-qualifiers",
+      "channelExpiresAt": "2026-12-06T18:00:00.000Z"
+    },
+    {
+      "id": "espn-eng.1-401879209",
+      "status": "upcoming",
+      "minute": "",
+      "home": "Tottenham Hotspur",
+      "away": "Arsenal",
+      "homeAbbr": "TOT",
+      "awayAbbr": "ARS",
+      "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
+      "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
+      "score": "VS",
+      "time": "16:30",
+      "kickoffUtc": "2026-12-06T16:30Z",
+      "league": "English Premier League",
+      "leagueAr": "الدوري الإنجليزي الممتاز",
+      "leagueSlug": "eng.1",
+      "competition": "epl",
+      "venue": "Tottenham Hotspur Stadium · London · England",
+      "channel": "beIN Sports 1",
+      "channelId": "bein-sports-1",
+      "commentator": null,
+      "source": "espn",
+      "channelSource": "v2-bein-qualifiers",
+      "channelExpiresAt": "2026-12-06T19:15:00.000Z"
+    },
+    {
+      "id": "espn-esp.1-401882782",
+      "status": "upcoming",
+      "minute": "",
+      "home": "Getafe",
+      "away": "Valencia",
+      "homeAbbr": "GET",
+      "awayAbbr": "VAL",
+      "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
+      "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
+      "score": "VS",
+      "time": "17:30",
+      "kickoffUtc": "2026-12-06T17:30Z",
+      "league": "Spanish LALIGA",
+      "leagueAr": "الدوري الإسباني",
+      "leagueSlug": "esp.1",
+      "competition": "laliga",
+      "venue": "Estadio Coliseum · Getafe · Spain",
+      "channel": "beIN Sports 4",
+      "channelId": "bein-sports-4",
+      "commentator": null,
+      "source": "espn",
+      "channelSource": "v2-bein-qualifiers",
+      "channelExpiresAt": "2026-12-06T20:15:00.000Z"
+    },
+    {
+      "id": "espn-esp.1-401882784",
+      "status": "upcoming",
+      "minute": "",
+      "home": "Atlético Madrid",
+      "away": "Real Betis",
+      "homeAbbr": "ATM",
+      "awayAbbr": "BET",
+      "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
+      "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
+      "score": "VS",
+      "time": "20:00",
+      "kickoffUtc": "2026-12-06T20:00Z",
+      "league": "Spanish LALIGA",
+      "leagueAr": "الدوري الإسباني",
+      "leagueSlug": "esp.1",
+      "competition": "laliga",
+      "venue": "Riyadh Air Metropolitano · Madrid · Spain",
+      "channel": "beIN Sports 1",
+      "channelId": "bein-sports-1",
+      "commentator": null,
+      "source": "espn",
+      "channelSource": "v2-bein-qualifiers",
+      "channelExpiresAt": "2026-12-06T22:45:00.000Z"
     }
   ],
   "broadcastSource": "espn-ksa.1 + livefootballtv + thmanyah-rights",
