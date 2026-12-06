@@ -9438,12 +9438,8 @@
       "leagueSlug": "esp.1",
       "competition": "laliga",
       "venue": "El Sadar · Pamplona · Spain",
-      "channel": "beIN Sports 4",
-      "channelId": "bein-sports-4",
       "commentator": null,
-      "source": "espn",
-      "channelSource": "v2-bein-qualifiers",
-      "channelExpiresAt": "2026-12-06T15:45:00.000Z"
+      "source": "espn"
     },
     {
       "id": "espn-eng.1-401879212",
@@ -9463,12 +9459,8 @@
       "leagueSlug": "eng.1",
       "competition": "epl",
       "venue": "Hill Dickinson Stadium · Liverpool · England",
-      "channel": "beIN Sports 5",
-      "channelId": "bein-sports-5",
       "commentator": null,
-      "source": "espn",
-      "channelSource": "v2-bein-qualifiers",
-      "channelExpiresAt": "2026-12-06T16:45:00.000Z"
+      "source": "espn"
     },
     {
       "id": "espn-eng.1-401878748",
@@ -9488,12 +9480,8 @@
       "leagueSlug": "eng.1",
       "competition": "epl",
       "venue": "St. James' Park · Newcastle-upon-Tyne · England",
-      "channel": "beIN Sports 1",
-      "channelId": "bein-sports-1",
       "commentator": null,
-      "source": "espn",
-      "channelSource": "v2-bein-qualifiers",
-      "channelExpiresAt": "2026-12-06T15:45:00.000Z"
+      "source": "espn"
     },
     {
       "id": "espn-esp.1-401882785",
@@ -9513,12 +9501,8 @@
       "leagueSlug": "esp.1",
       "competition": "laliga",
       "venue": "San Mamés · Bilbao · Spain",
-      "channel": "beIN Sports 3",
-      "channelId": "bein-sports-3",
       "commentator": null,
-      "source": "espn",
-      "channelSource": "v2-bein-qualifiers",
-      "channelExpiresAt": "2026-12-06T17:00:00.000Z"
+      "source": "espn"
     },
     {
       "id": "espn-eng.1-401879209",
@@ -9538,12 +9522,8 @@
       "leagueSlug": "eng.1",
       "competition": "epl",
       "venue": "Tottenham Hotspur Stadium · London · England",
-      "channel": "beIN Sports 1",
-      "channelId": "bein-sports-1",
       "commentator": null,
-      "source": "espn",
-      "channelSource": "v2-bein-qualifiers",
-      "channelExpiresAt": "2026-12-06T18:30:00.000Z"
+      "source": "espn"
     },
     {
       "id": "espn-esp.1-401882782",
@@ -9563,12 +9543,8 @@
       "leagueSlug": "esp.1",
       "competition": "laliga",
       "venue": "Estadio Coliseum · Getafe · Spain",
-      "channel": "beIN Sports 4",
-      "channelId": "bein-sports-4",
       "commentator": null,
-      "source": "espn",
-      "channelSource": "v2-bein-qualifiers",
-      "channelExpiresAt": "2026-12-06T19:15:00.000Z"
+      "source": "espn"
     },
     {
       "id": "espn-esp.1-401882784",
