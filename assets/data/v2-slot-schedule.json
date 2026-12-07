@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-06T20:55:42.532Z",
+  "generatedAt": "2026-12-07T08:56:50.441Z",
   "capacity": 2,
   "slots": [
     "a",
@@ -9,25 +9,11 @@
   "entries": [
     {
       "slot": "a",
-      "matchId": "espn-esp.1-401882784",
-      "streamId": "3645",
-      "channelId": "iptv-3645",
-      "startAt": "2026-12-06T18:45:00.000Z",
-      "endAt": "2026-12-06T21:00:00.000Z",
-      "score": 55,
-      "reasons": [
-        "competition:laliga+40",
-        "tier2:Atlético Madrid+15"
-      ],
-      "pinned": false
-    },
-    {
-      "slot": "a",
       "matchId": "espn-esp.1-401882778",
       "streamId": "3652",
       "channelId": "iptv-3652",
-      "startAt": "2026-12-07T19:45:00.000Z",
-      "endAt": "2026-12-07T22:00:00.000Z",
+      "startAt": "2026-12-07T18:45:00.000Z",
+      "endAt": "2026-12-07T21:00:00.000Z",
       "score": 40,
       "reasons": [
         "competition:laliga+40"
@@ -90,6 +76,62 @@
         "tier1:Paris Saint-Germain+30"
       ],
       "pinned": false
+    },
+    {
+      "slot": "a",
+      "matchId": "espn-uefa.champions-401915282",
+      "streamId": "3651",
+      "channelId": "iptv-3651",
+      "startAt": "2026-12-09T17:30:00.000Z",
+      "endAt": "2026-12-09T19:45:00.000Z",
+      "score": 50,
+      "reasons": [
+        "competition:ucl+50"
+      ],
+      "pinned": false
+    },
+    {
+      "slot": "b",
+      "matchId": "espn-uefa.champions-401915283",
+      "streamId": "3652",
+      "channelId": "iptv-3652",
+      "startAt": "2026-12-09T17:30:00.000Z",
+      "endAt": "2026-12-09T19:45:00.000Z",
+      "score": 50,
+      "reasons": [
+        "competition:ucl+50"
+      ],
+      "pinned": false
+    },
+    {
+      "slot": "a",
+      "matchId": "espn-uefa.champions-401915367",
+      "streamId": "3645",
+      "channelId": "iptv-3645",
+      "startAt": "2026-12-09T19:45:00.000Z",
+      "endAt": "2026-12-09T22:00:00.000Z",
+      "score": 130,
+      "reasons": [
+        "competition:ucl+50",
+        "tier1:Arsenal+30",
+        "tier1:Real Madrid+30",
+        "big-game+20"
+      ],
+      "pinned": false
+    },
+    {
+      "slot": "b",
+      "matchId": "espn-uefa.champions-401915369",
+      "streamId": "3653",
+      "channelId": "iptv-3653",
+      "startAt": "2026-12-09T19:45:00.000Z",
+      "endAt": "2026-12-09T22:00:00.000Z",
+      "score": 80,
+      "reasons": [
+        "competition:ucl+50",
+        "tier1:Liverpool+30"
+      ],
+      "pinned": false
     }
   ],
   "unassigned": [
@@ -141,6 +183,36 @@
       "by": [
         "espn-uefa.champions-401915285",
         "espn-uefa.champions-401915286"
+      ]
+    },
+    {
+      "matchId": "espn-uefa.champions-401915281",
+      "streamId": "3649",
+      "score": 50,
+      "reason": "outranked",
+      "by": [
+        "espn-uefa.champions-401915367",
+        "espn-uefa.champions-401915369"
+      ]
+    },
+    {
+      "matchId": "espn-uefa.champions-401915365",
+      "streamId": "3650",
+      "score": 50,
+      "reason": "outranked",
+      "by": [
+        "espn-uefa.champions-401915367",
+        "espn-uefa.champions-401915369"
+      ]
+    },
+    {
+      "matchId": "espn-uefa.champions-401915366",
+      "streamId": "3651",
+      "score": 65,
+      "reason": "outranked",
+      "by": [
+        "espn-uefa.champions-401915367",
+        "espn-uefa.champions-401915369"
       ]
     }
   ]
