@@ -1126,6 +1126,34 @@
         "confidence": "network"
       },
       "locked": false
+    },
+    {
+      "key": "alhazem~alqadsiah",
+      "home": "Al Hazem",
+      "away": "Al Qadsiah",
+      "commentators": [],
+      "channel": "ثمانية",
+      "broadcast": {
+        "provider": "thmanyah",
+        "channelId": "thmanyah",
+        "source": "spl-rights-holder",
+        "confidence": "network"
+      },
+      "locked": false
+    },
+    {
+      "key": "alahli~alettifaq",
+      "home": "Al Ahli",
+      "away": "Al Ettifaq",
+      "commentators": [],
+      "channel": "ثمانية",
+      "broadcast": {
+        "provider": "thmanyah",
+        "channelId": "thmanyah",
+        "source": "spl-rights-holder",
+        "confidence": "network"
+      },
+      "locked": false
     }
   ],
   "highlightsIndex": [
@@ -9962,7 +9990,7 @@
     }
   ],
   "broadcastSource": "espn-ksa.1 + livefootballtv + thmanyah-rights",
-  "broadcastUpdatedAt": "2026-12-07T02:31:05.820Z",
+  "broadcastUpdatedAt": "2026-12-08T04:20:09.231Z",
   "broadcastIndex": [
     {
       "id": "espn-ksa.1-401900898",
@@ -10114,6 +10142,38 @@
       "home": "Al Nassr",
       "away": "Al Shabab",
       "kickoffUtc": "2026-12-12T17:30Z",
+      "leagueSlug": "ksa.1",
+      "channel": "ثمانية",
+      "broadcast": {
+        "provider": "thmanyah",
+        "channelId": "thmanyah",
+        "source": "spl-rights-holder",
+        "confidence": "network"
+      },
+      "commentators": []
+    },
+    {
+      "id": "espn-ksa.1-401900851",
+      "key": "alhazem~alqadsiah",
+      "home": "Al Hazem",
+      "away": "Al Qadsiah",
+      "kickoffUtc": "2026-12-15T14:50Z",
+      "leagueSlug": "ksa.1",
+      "channel": "ثمانية",
+      "broadcast": {
+        "provider": "thmanyah",
+        "channelId": "thmanyah",
+        "source": "spl-rights-holder",
+        "confidence": "network"
+      },
+      "commentators": []
+    },
+    {
+      "id": "espn-ksa.1-401900854",
+      "key": "alahli~alettifaq",
+      "home": "Al Ahli",
+      "away": "Al Ettifaq",
+      "kickoffUtc": "2026-12-15T17:30Z",
       "leagueSlug": "ksa.1",
       "channel": "ثمانية",
       "broadcast": {
