@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-07T08:56:50.441Z",
+  "generatedAt": "2026-12-08T02:34:26.770Z",
   "capacity": 2,
   "slots": [
     "a",
@@ -9,50 +9,11 @@
   "entries": [
     {
       "slot": "a",
-      "matchId": "espn-esp.1-401882778",
-      "streamId": "3652",
-      "channelId": "iptv-3652",
-      "startAt": "2026-12-07T18:45:00.000Z",
-      "endAt": "2026-12-07T21:00:00.000Z",
-      "score": 40,
-      "reasons": [
-        "competition:laliga+40"
-      ],
-      "pinned": false
-    },
-    {
-      "slot": "a",
-      "matchId": "espn-uefa.champions-401915290",
-      "streamId": "3651",
-      "channelId": "iptv-3651",
-      "startAt": "2026-12-08T17:30:00.000Z",
-      "endAt": "2026-12-08T19:45:00.000Z",
-      "score": 50,
-      "reasons": [
-        "competition:ucl+50"
-      ],
-      "pinned": false
-    },
-    {
-      "slot": "b",
-      "matchId": "espn-uefa.champions-401915372",
-      "streamId": "3652",
-      "channelId": "iptv-3652",
-      "startAt": "2026-12-08T17:30:00.000Z",
-      "endAt": "2026-12-08T19:45:00.000Z",
-      "score": 50,
-      "reasons": [
-        "competition:ucl+50"
-      ],
-      "pinned": false
-    },
-    {
-      "slot": "a",
       "matchId": "espn-uefa.champions-401915285",
       "streamId": "3645",
       "channelId": "iptv-3645",
-      "startAt": "2026-12-08T19:45:00.000Z",
-      "endAt": "2026-12-08T22:00:00.000Z",
+      "startAt": "2026-12-08T18:45:00.000Z",
+      "endAt": "2026-12-08T21:00:00.000Z",
       "score": 130,
       "reasons": [
         "competition:ucl+50",
@@ -67,8 +28,8 @@
       "matchId": "espn-uefa.champions-401915286",
       "streamId": "3644",
       "channelId": "iptv-3644",
-      "startAt": "2026-12-08T19:45:00.000Z",
-      "endAt": "2026-12-08T22:00:00.000Z",
+      "startAt": "2026-12-08T18:45:00.000Z",
+      "endAt": "2026-12-08T21:00:00.000Z",
       "score": 95,
       "reasons": [
         "competition:ucl+50",
@@ -82,8 +43,8 @@
       "matchId": "espn-uefa.champions-401915282",
       "streamId": "3651",
       "channelId": "iptv-3651",
-      "startAt": "2026-12-09T17:30:00.000Z",
-      "endAt": "2026-12-09T19:45:00.000Z",
+      "startAt": "2026-12-09T16:30:00.000Z",
+      "endAt": "2026-12-09T18:45:00.000Z",
       "score": 50,
       "reasons": [
         "competition:ucl+50"
@@ -95,8 +56,8 @@
       "matchId": "espn-uefa.champions-401915283",
       "streamId": "3652",
       "channelId": "iptv-3652",
-      "startAt": "2026-12-09T17:30:00.000Z",
-      "endAt": "2026-12-09T19:45:00.000Z",
+      "startAt": "2026-12-09T16:30:00.000Z",
+      "endAt": "2026-12-09T18:45:00.000Z",
       "score": 50,
       "reasons": [
         "competition:ucl+50"
@@ -108,8 +69,8 @@
       "matchId": "espn-uefa.champions-401915367",
       "streamId": "3645",
       "channelId": "iptv-3645",
-      "startAt": "2026-12-09T19:45:00.000Z",
-      "endAt": "2026-12-09T22:00:00.000Z",
+      "startAt": "2026-12-09T18:45:00.000Z",
+      "endAt": "2026-12-09T21:00:00.000Z",
       "score": 130,
       "reasons": [
         "competition:ucl+50",
@@ -124,8 +85,8 @@
       "matchId": "espn-uefa.champions-401915369",
       "streamId": "3653",
       "channelId": "iptv-3653",
-      "startAt": "2026-12-09T19:45:00.000Z",
-      "endAt": "2026-12-09T22:00:00.000Z",
+      "startAt": "2026-12-09T18:45:00.000Z",
+      "endAt": "2026-12-09T21:00:00.000Z",
       "score": 80,
       "reasons": [
         "competition:ucl+50",
@@ -136,9 +97,19 @@
   ],
   "unassigned": [
     {
-      "matchId": "espn-uefa.champions-401915284",
+      "matchId": "espn-uefa.champions-401915290",
       "streamId": "3651",
-      "score": 80,
+      "score": 50,
+      "reason": "outranked",
+      "by": [
+        "espn-uefa.champions-401915285",
+        "espn-uefa.champions-401915286"
+      ]
+    },
+    {
+      "matchId": "espn-uefa.champions-401915372",
+      "streamId": "3652",
+      "score": 50,
       "reason": "outranked",
       "by": [
         "espn-uefa.champions-401915285",
@@ -149,6 +120,16 @@
       "matchId": "espn-uefa.champions-401915287",
       "streamId": "3648",
       "score": 50,
+      "reason": "outranked",
+      "by": [
+        "espn-uefa.champions-401915285",
+        "espn-uefa.champions-401915286"
+      ]
+    },
+    {
+      "matchId": "espn-uefa.champions-401915284",
+      "streamId": "3651",
+      "score": 80,
       "reason": "outranked",
       "by": [
         "espn-uefa.champions-401915285",
@@ -186,16 +167,6 @@
       ]
     },
     {
-      "matchId": "espn-uefa.champions-401915281",
-      "streamId": "3649",
-      "score": 50,
-      "reason": "outranked",
-      "by": [
-        "espn-uefa.champions-401915367",
-        "espn-uefa.champions-401915369"
-      ]
-    },
-    {
       "matchId": "espn-uefa.champions-401915365",
       "streamId": "3650",
       "score": 50,
@@ -209,6 +180,16 @@
       "matchId": "espn-uefa.champions-401915366",
       "streamId": "3651",
       "score": 65,
+      "reason": "outranked",
+      "by": [
+        "espn-uefa.champions-401915367",
+        "espn-uefa.champions-401915369"
+      ]
+    },
+    {
+      "matchId": "espn-uefa.champions-401915281",
+      "streamId": "3649",
+      "score": 50,
       "reason": "outranked",
       "by": [
         "espn-uefa.champions-401915367",

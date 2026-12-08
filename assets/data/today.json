@@ -9557,12 +9557,8 @@
       "leagueSlug": "esp.1",
       "competition": "laliga",
       "venue": "Ramón Sánchez Pizjuán Stadium · Sevilla · Spain",
-      "channel": "beIN Sports 4",
-      "channelId": "bein-sports-4",
       "commentator": null,
-      "source": "espn",
-      "channelSource": "v2-bein-qualifiers",
-      "channelExpiresAt": "2026-12-07T21:45:00.000Z"
+      "source": "espn"
     },
     {
       "id": "espn-uefa.champions-401915290",
@@ -9687,7 +9683,7 @@
       "commentator": null,
       "source": "espn",
       "channelSource": "v2-bein-qualifiers",
-      "channelExpiresAt": "2026-12-08T22:45:00.000Z"
+      "channelExpiresAt": "2026-12-08T21:45:00.000Z"
     },
     {
       "id": "espn-uefa.champions-401915285",
@@ -9712,7 +9708,7 @@
       "commentator": null,
       "source": "espn",
       "channelSource": "v2-bein-qualifiers",
-      "channelExpiresAt": "2026-12-08T22:45:00.000Z"
+      "channelExpiresAt": "2026-12-08T21:45:00.000Z"
     },
     {
       "id": "espn-uefa.champions-401915284",
@@ -9787,7 +9783,7 @@
       "commentator": null,
       "source": "espn",
       "channelSource": "v2-bein-qualifiers",
-      "channelExpiresAt": "2026-12-08T22:45:00.000Z"
+      "channelExpiresAt": "2026-12-08T21:45:00.000Z"
     },
     {
       "id": "espn-uefa.champions-401915283",
@@ -9812,7 +9808,7 @@
       "commentator": null,
       "source": "espn",
       "channelSource": "v2-bein-qualifiers",
-      "channelExpiresAt": "2026-12-09T20:30:00.000Z"
+      "channelExpiresAt": "2026-12-09T19:30:00.000Z"
     },
     {
       "id": "espn-uefa.champions-401915282",
@@ -9837,7 +9833,7 @@
       "commentator": null,
       "source": "espn",
       "channelSource": "v2-bein-qualifiers",
-      "channelExpiresAt": "2026-12-09T19:30:00.000Z"
+      "channelExpiresAt": "2026-12-09T18:30:00.000Z"
     },
     {
       "id": "espn-uefa.champions-401915367",
@@ -9862,7 +9858,7 @@
       "commentator": null,
       "source": "espn",
       "channelSource": "v2-bein-qualifiers",
-      "channelExpiresAt": "2026-12-09T22:45:00.000Z"
+      "channelExpiresAt": "2026-12-09T21:45:00.000Z"
     },
     {
       "id": "espn-uefa.champions-401915281",
@@ -9912,7 +9908,7 @@
       "commentator": null,
       "source": "espn",
       "channelSource": "v2-bein-qualifiers",
-      "channelExpiresAt": "2026-12-09T22:45:00.000Z"
+      "channelExpiresAt": "2026-12-09T21:45:00.000Z"
     },
     {
       "id": "espn-uefa.champions-401915366",
@@ -9937,7 +9933,7 @@
       "commentator": null,
       "source": "espn",
       "channelSource": "v2-bein-qualifiers",
-      "channelExpiresAt": "2026-12-09T22:45:00.000Z"
+      "channelExpiresAt": "2026-12-09T21:45:00.000Z"
     },
     {
       "id": "espn-uefa.champions-401915365",
@@ -9962,7 +9958,7 @@
       "commentator": null,
       "source": "espn",
       "channelSource": "v2-bein-qualifiers",
-      "channelExpiresAt": "2026-12-09T22:45:00.000Z"
+      "channelExpiresAt": "2026-12-09T21:45:00.000Z"
     }
   ],
   "broadcastSource": "espn-ksa.1 + livefootballtv + thmanyah-rights",
