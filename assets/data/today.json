@@ -988,20 +988,6 @@
       "locked": true
     },
     {
-      "key": "abha~alkholood",
-      "home": "Abha",
-      "away": "Al Kholood",
-      "commentators": [],
-      "channel": "ثمانية",
-      "broadcast": {
-        "provider": "thmanyah",
-        "channelId": "thmanyah",
-        "source": "spl-rights-holder",
-        "confidence": "network"
-      },
-      "locked": false
-    },
-    {
       "key": "abha~alriyadh",
       "home": "Abha",
       "away": "Al Riyadh",
@@ -1145,6 +1131,48 @@
       "key": "alahli~alettifaq",
       "home": "Al Ahli",
       "away": "Al Ettifaq",
+      "commentators": [],
+      "channel": "ثمانية",
+      "broadcast": {
+        "provider": "thmanyah",
+        "channelId": "thmanyah",
+        "source": "spl-rights-holder",
+        "confidence": "network"
+      },
+      "locked": false
+    },
+    {
+      "key": "alfateh~alkholood",
+      "home": "Al Fateh",
+      "away": "Al Kholood",
+      "commentators": [],
+      "channel": "ثمانية",
+      "broadcast": {
+        "provider": "thmanyah",
+        "channelId": "thmanyah",
+        "source": "spl-rights-holder",
+        "confidence": "network"
+      },
+      "locked": false
+    },
+    {
+      "key": "alshabab~neomsc",
+      "home": "Al Shabab",
+      "away": "Neom SC",
+      "commentators": [],
+      "channel": "ثمانية",
+      "broadcast": {
+        "provider": "thmanyah",
+        "channelId": "thmanyah",
+        "source": "spl-rights-holder",
+        "confidence": "network"
+      },
+      "locked": false
+    },
+    {
+      "key": "alfayha~alnassr",
+      "home": "Al Fayha",
+      "away": "Al Nassr",
       "commentators": [],
       "channel": "ثمانية",
       "broadcast": {
@@ -9990,24 +10018,8 @@
     }
   ],
   "broadcastSource": "espn-ksa.1 + livefootballtv + thmanyah-rights",
-  "broadcastUpdatedAt": "2026-12-08T04:20:09.231Z",
+  "broadcastUpdatedAt": "2026-12-09T03:46:06.266Z",
   "broadcastIndex": [
-    {
-      "id": "espn-ksa.1-401900898",
-      "key": "abha~alkholood",
-      "home": "Abha",
-      "away": "Al Kholood",
-      "kickoffUtc": "2026-12-07T13:40Z",
-      "leagueSlug": "ksa.1",
-      "channel": "ثمانية",
-      "broadcast": {
-        "provider": "thmanyah",
-        "channelId": "thmanyah",
-        "source": "spl-rights-holder",
-        "confidence": "network"
-      },
-      "commentators": []
-    },
     {
       "id": "espn-ksa.1-401900862",
       "key": "abha~alriyadh",
@@ -10174,6 +10186,54 @@
       "home": "Al Ahli",
       "away": "Al Ettifaq",
       "kickoffUtc": "2026-12-15T17:30Z",
+      "leagueSlug": "ksa.1",
+      "channel": "ثمانية",
+      "broadcast": {
+        "provider": "thmanyah",
+        "channelId": "thmanyah",
+        "source": "spl-rights-holder",
+        "confidence": "network"
+      },
+      "commentators": []
+    },
+    {
+      "id": "espn-ksa.1-401900853",
+      "key": "alfateh~alkholood",
+      "home": "Al Fateh",
+      "away": "Al Kholood",
+      "kickoffUtc": "2026-12-16T14:30Z",
+      "leagueSlug": "ksa.1",
+      "channel": "ثمانية",
+      "broadcast": {
+        "provider": "thmanyah",
+        "channelId": "thmanyah",
+        "source": "spl-rights-holder",
+        "confidence": "network"
+      },
+      "commentators": []
+    },
+    {
+      "id": "espn-ksa.1-401900847",
+      "key": "alshabab~neomsc",
+      "home": "Al Shabab",
+      "away": "Neom SC",
+      "kickoffUtc": "2026-12-16T14:45Z",
+      "leagueSlug": "ksa.1",
+      "channel": "ثمانية",
+      "broadcast": {
+        "provider": "thmanyah",
+        "channelId": "thmanyah",
+        "source": "spl-rights-holder",
+        "confidence": "network"
+      },
+      "commentators": []
+    },
+    {
+      "id": "espn-ksa.1-401900852",
+      "key": "alfayha~alnassr",
+      "home": "Al Fayha",
+      "away": "Al Nassr",
+      "kickoffUtc": "2026-12-16T17:30Z",
       "leagueSlug": "ksa.1",
       "channel": "ثمانية",
       "broadcast": {
