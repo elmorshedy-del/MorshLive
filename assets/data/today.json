@@ -9634,12 +9634,8 @@
       "leagueSlug": "uefa.champions",
       "competition": "ucl",
       "venue": "Viking Stadion · Stavanger · Norway",
-      "channel": "beIN Sports 5",
-      "channelId": "bein-sports-5",
       "commentator": null,
-      "source": "espn",
-      "channelSource": "v2-bein-qualifiers",
-      "channelExpiresAt": "2026-12-08T19:30:00.000Z"
+      "source": "espn"
     },
     {
       "id": "espn-uefa.champions-401915372",
@@ -9659,12 +9655,8 @@
       "leagueSlug": "uefa.champions",
       "competition": "ucl",
       "venue": "Estadio de la Cerámica · Villarreal · Spain",
-      "channel": "beIN Sports 4",
-      "channelId": "bein-sports-4",
       "commentator": null,
-      "source": "espn",
-      "channelSource": "v2-bein-qualifiers",
-      "channelExpiresAt": "2026-12-08T19:30:00.000Z"
+      "source": "espn"
     },
     {
       "id": "espn-uefa.champions-401915289",
@@ -9684,12 +9676,8 @@
       "leagueSlug": "uefa.champions",
       "competition": "ucl",
       "venue": "OPAP Arena · Athens · Greece",
-      "channel": "beIN Sports 7",
-      "channelId": "bein-sports-7",
       "commentator": null,
-      "source": "espn",
-      "channelSource": "v2-bein-qualifiers",
-      "channelExpiresAt": "2026-12-08T22:45:00.000Z"
+      "source": "espn"
     },
     {
       "id": "espn-uefa.champions-401915288",
@@ -9709,12 +9697,8 @@
       "leagueSlug": "uefa.champions",
       "competition": "ucl",
       "venue": "Olimpico · Roma · Italy",
-      "channel": "beIN Sports 6",
-      "channelId": "bein-sports-6",
       "commentator": null,
-      "source": "espn",
-      "channelSource": "v2-bein-qualifiers",
-      "channelExpiresAt": "2026-12-08T22:45:00.000Z"
+      "source": "espn"
     },
     {
       "id": "espn-uefa.champions-401915286",
@@ -9734,12 +9718,8 @@
       "leagueSlug": "uefa.champions",
       "competition": "ucl",
       "venue": "Villa Park · Birmingham · England",
-      "channel": "beIN Sports 2",
-      "channelId": "bein-sports-2",
       "commentator": null,
-      "source": "espn",
-      "channelSource": "v2-bein-qualifiers",
-      "channelExpiresAt": "2026-12-08T21:45:00.000Z"
+      "source": "espn"
     },
     {
       "id": "espn-uefa.champions-401915285",
@@ -9759,12 +9739,8 @@
       "leagueSlug": "uefa.champions",
       "competition": "ucl",
       "venue": "Spotify Camp Nou · Barcelona · Spain",
-      "channel": "beIN Sports 1",
-      "channelId": "bein-sports-1",
       "commentator": null,
-      "source": "espn",
-      "channelSource": "v2-bein-qualifiers",
-      "channelExpiresAt": "2026-12-08T21:45:00.000Z"
+      "source": "espn"
     },
     {
       "id": "espn-uefa.champions-401915284",
@@ -9784,12 +9760,8 @@
       "leagueSlug": "uefa.champions",
       "competition": "ucl",
       "venue": "Allianz Arena · München · Germany",
-      "channel": "beIN Sports 5",
-      "channelId": "bein-sports-5",
       "commentator": null,
-      "source": "espn",
-      "channelSource": "v2-bein-qualifiers",
-      "channelExpiresAt": "2026-12-08T22:45:00.000Z"
+      "source": "espn"
     },
     {
       "id": "espn-uefa.champions-401915371",
@@ -9809,12 +9781,8 @@
       "leagueSlug": "uefa.champions",
       "competition": "ucl",
       "venue": "Old Trafford · Manchester · England",
-      "channel": "beIN Sports 4",
-      "channelId": "bein-sports-4",
       "commentator": null,
-      "source": "espn",
-      "channelSource": "v2-bein-qualifiers",
-      "channelExpiresAt": "2026-12-08T22:45:00.000Z"
+      "source": "espn"
     },
     {
       "id": "espn-uefa.champions-401915287",
@@ -9834,12 +9802,8 @@
       "leagueSlug": "uefa.champions",
       "competition": "ucl",
       "venue": "Stadio Diego Armando Maradona · Napoli · Italy",
-      "channel": "beIN Sports 8",
-      "channelId": "bein-sports-8",
       "commentator": null,
-      "source": "espn",
-      "channelSource": "v2-bein-qualifiers",
-      "channelExpiresAt": "2026-12-08T21:45:00.000Z"
+      "source": "espn"
     },
     {
       "id": "espn-uefa.champions-401915283",
