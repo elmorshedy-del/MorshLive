@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T03:39:14.866Z",
+  "updatedAt": "2026-12-10T23:32:31.192Z",
   "plans": [
     {
       "matchId": "espn-eng.1-401879298",
@@ -1445,6 +1445,29 @@
       "sources": []
     },
     {
+      "matchId": "espn-eng.1-401879205",
+      "teams": [
+        [
+          "Hull City"
+        ],
+        [
+          "Tottenham Hotspur"
+        ]
+      ],
+      "contentKey": "match:espn-eng.1-401879205",
+      "kickoffUtc": "2026-12-14T20:00Z",
+      "expiresAt": "2026-12-14T22:45:00.000Z",
+      "generatedBy": "v2-bein-qualifiers",
+      "status": "pending",
+      "policy": {
+        "sameContentOnly": true,
+        "allowAutoHeal": false,
+        "allowUnverifiedFallback": false,
+        "allowLegacy": false
+      },
+      "sources": []
+    },
+    {
       "matchId": "espn-esp.1-401882771",
       "teams": [
         [
@@ -1618,6 +1641,29 @@
       "contentKey": "match:espn-esp.1-401882769",
       "kickoffUtc": "2026-12-13T20:00Z",
       "expiresAt": "2026-12-13T22:45:00.000Z",
+      "generatedBy": "v2-bein-qualifiers",
+      "status": "pending",
+      "policy": {
+        "sameContentOnly": true,
+        "allowAutoHeal": false,
+        "allowUnverifiedFallback": false,
+        "allowLegacy": false
+      },
+      "sources": []
+    },
+    {
+      "matchId": "espn-esp.1-401882772",
+      "teams": [
+        [
+          "Espanyol"
+        ],
+        [
+          "Celta Vigo"
+        ]
+      ],
+      "contentKey": "match:espn-esp.1-401882772",
+      "kickoffUtc": "2026-12-14T20:00Z",
+      "expiresAt": "2026-12-14T22:45:00.000Z",
       "generatedBy": "v2-bein-qualifiers",
       "status": "pending",
       "policy": {
