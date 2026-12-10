@@ -9823,12 +9823,8 @@
       "leagueSlug": "uefa.champions",
       "competition": "ucl",
       "venue": "Estadio La Cartuja · Sevilla · Spain",
-      "channel": "beIN Sports 4",
-      "channelId": "bein-sports-4",
       "commentator": null,
-      "source": "espn",
-      "channelSource": "v2-bein-qualifiers",
-      "channelExpiresAt": "2026-12-09T19:30:00.000Z"
+      "source": "espn"
     },
     {
       "id": "espn-uefa.champions-401915282",
@@ -9848,12 +9844,8 @@
       "leagueSlug": "uefa.champions",
       "competition": "ucl",
       "venue": "Národny Futbalovy Stadión · Bratislava · Slovakia",
-      "channel": "beIN Sports 5",
-      "channelId": "bein-sports-5",
       "commentator": null,
-      "source": "espn",
-      "channelSource": "v2-bein-qualifiers",
-      "channelExpiresAt": "2026-12-09T18:30:00.000Z"
+      "source": "espn"
     },
     {
       "id": "espn-uefa.champions-401915367",
@@ -9873,12 +9865,8 @@
       "leagueSlug": "uefa.champions",
       "competition": "ucl",
       "venue": "Emirates Stadium · London · England",
-      "channel": "beIN Sports 1",
-      "channelId": "bein-sports-1",
       "commentator": null,
-      "source": "espn",
-      "channelSource": "v2-bein-qualifiers",
-      "channelExpiresAt": "2026-12-09T21:45:00.000Z"
+      "source": "espn"
     },
     {
       "id": "espn-uefa.champions-401915281",
@@ -9898,12 +9886,8 @@
       "leagueSlug": "uefa.champions",
       "competition": "ucl",
       "venue": "Raiffeisen Arena (Linz) · Linz · Austria",
-      "channel": "beIN Sports 7",
-      "channelId": "bein-sports-7",
       "commentator": null,
-      "source": "espn",
-      "channelSource": "v2-bein-qualifiers",
-      "channelExpiresAt": "2026-12-09T22:45:00.000Z"
+      "source": "espn"
     },
     {
       "id": "espn-uefa.champions-401915369",
@@ -9923,12 +9907,8 @@
       "leagueSlug": "uefa.champions",
       "competition": "ucl",
       "venue": "Anfield · Liverpool · England",
-      "channel": "beIN Sports 3",
-      "channelId": "bein-sports-3",
       "commentator": null,
-      "source": "espn",
-      "channelSource": "v2-bein-qualifiers",
-      "channelExpiresAt": "2026-12-09T21:45:00.000Z"
+      "source": "espn"
     },
     {
       "id": "espn-uefa.champions-401915366",
@@ -9948,12 +9928,8 @@
       "leagueSlug": "uefa.champions",
       "competition": "ucl",
       "venue": "Philips Stadion · Eindhoven · Netherlands",
-      "channel": "beIN Sports 5",
-      "channelId": "bein-sports-5",
       "commentator": null,
-      "source": "espn",
-      "channelSource": "v2-bein-qualifiers",
-      "channelExpiresAt": "2026-12-09T21:45:00.000Z"
+      "source": "espn"
     },
     {
       "id": "espn-uefa.champions-401915365",
@@ -9973,12 +9949,33 @@
       "leagueSlug": "uefa.champions",
       "competition": "ucl",
       "venue": "MHPArena · Stuttgart · Germany",
-      "channel": "beIN Sports 6",
-      "channelId": "bein-sports-6",
+      "commentator": null,
+      "source": "espn"
+    },
+    {
+      "id": "espn-esp.1-401882773",
+      "status": "upcoming",
+      "minute": "",
+      "home": "Elche",
+      "away": "Sevilla",
+      "homeAbbr": "ELC",
+      "awayAbbr": "SEV",
+      "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png",
+      "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
+      "score": "VS",
+      "time": "20:00",
+      "kickoffUtc": "2026-12-11T20:00Z",
+      "league": "Spanish LALIGA",
+      "leagueAr": "الدوري الإسباني",
+      "leagueSlug": "esp.1",
+      "competition": "laliga",
+      "venue": "Estadio Martínez Valero · Elche · Spain",
+      "channel": "beIN Sports 1",
+      "channelId": "bein-sports-1",
       "commentator": null,
       "source": "espn",
       "channelSource": "v2-bein-qualifiers",
-      "channelExpiresAt": "2026-12-09T21:45:00.000Z"
+      "channelExpiresAt": "2026-12-11T22:45:00.000Z"
     }
   ],
   "broadcastSource": "espn-ksa.1 + livefootballtv + thmanyah-rights",

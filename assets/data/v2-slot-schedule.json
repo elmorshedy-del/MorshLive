@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-09T11:58:48.486Z",
+  "generatedAt": "2026-12-10T03:39:14.877Z",
   "capacity": 2,
   "slots": [
     "a",
@@ -9,91 +9,17 @@
   "entries": [
     {
       "slot": "a",
-      "matchId": "espn-uefa.champions-401915282",
-      "streamId": "3651",
-      "channelId": "iptv-3651",
-      "startAt": "2026-12-09T16:30:00.000Z",
-      "endAt": "2026-12-09T18:45:00.000Z",
-      "score": 50,
-      "reasons": [
-        "competition:ucl+50"
-      ],
-      "pinned": false
-    },
-    {
-      "slot": "b",
-      "matchId": "espn-uefa.champions-401915283",
-      "streamId": "3652",
-      "channelId": "iptv-3652",
-      "startAt": "2026-12-09T16:30:00.000Z",
-      "endAt": "2026-12-09T18:45:00.000Z",
-      "score": 50,
-      "reasons": [
-        "competition:ucl+50"
-      ],
-      "pinned": false
-    },
-    {
-      "slot": "a",
-      "matchId": "espn-uefa.champions-401915367",
+      "matchId": "espn-esp.1-401882773",
       "streamId": "3645",
       "channelId": "iptv-3645",
-      "startAt": "2026-12-09T18:45:00.000Z",
-      "endAt": "2026-12-09T21:00:00.000Z",
-      "score": 130,
+      "startAt": "2026-12-11T19:45:00.000Z",
+      "endAt": "2026-12-11T22:00:00.000Z",
+      "score": 40,
       "reasons": [
-        "competition:ucl+50",
-        "tier1:Arsenal+30",
-        "tier1:Real Madrid+30",
-        "big-game+20"
-      ],
-      "pinned": false
-    },
-    {
-      "slot": "b",
-      "matchId": "espn-uefa.champions-401915369",
-      "streamId": "3653",
-      "channelId": "iptv-3653",
-      "startAt": "2026-12-09T18:45:00.000Z",
-      "endAt": "2026-12-09T21:00:00.000Z",
-      "score": 80,
-      "reasons": [
-        "competition:ucl+50",
-        "tier1:Liverpool+30"
+        "competition:laliga+40"
       ],
       "pinned": false
     }
   ],
-  "unassigned": [
-    {
-      "matchId": "espn-uefa.champions-401915365",
-      "streamId": "3650",
-      "score": 50,
-      "reason": "outranked",
-      "by": [
-        "espn-uefa.champions-401915367",
-        "espn-uefa.champions-401915369"
-      ]
-    },
-    {
-      "matchId": "espn-uefa.champions-401915366",
-      "streamId": "3651",
-      "score": 65,
-      "reason": "outranked",
-      "by": [
-        "espn-uefa.champions-401915367",
-        "espn-uefa.champions-401915369"
-      ]
-    },
-    {
-      "matchId": "espn-uefa.champions-401915281",
-      "streamId": "3649",
-      "score": 50,
-      "reason": "outranked",
-      "by": [
-        "espn-uefa.champions-401915367",
-        "espn-uefa.champions-401915369"
-      ]
-    }
-  ]
+  "unassigned": []
 }
