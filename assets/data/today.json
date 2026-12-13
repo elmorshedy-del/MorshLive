@@ -10138,12 +10138,8 @@
       "leagueSlug": "esp.1",
       "competition": "laliga",
       "venue": "Riyadh Air Metropolitano · Madrid · Spain",
-      "channel": "beIN Sports 2",
-      "channelId": "bein-sports-2",
       "commentator": null,
-      "source": "espn",
-      "channelSource": "v2-bein-qualifiers",
-      "channelExpiresAt": "2026-12-13T14:45:00.000Z"
+      "source": "espn"
     },
     {
       "id": "espn-eng.1-401878746",
@@ -10163,12 +10159,8 @@
       "leagueSlug": "eng.1",
       "competition": "epl",
       "venue": "Emirates Stadium · London · England",
-      "channel": "beIN Sports 1",
-      "channelId": "bein-sports-1",
       "commentator": null,
-      "source": "espn",
-      "channelSource": "v2-bein-qualifiers",
-      "channelExpiresAt": "2026-12-13T16:00:00.000Z"
+      "source": "espn"
     },
     {
       "id": "espn-eng.1-401878745",
@@ -10188,12 +10180,8 @@
       "leagueSlug": "eng.1",
       "competition": "epl",
       "venue": "American Express Stadium · Falmer · England",
-      "channel": "beIN Sports 4",
-      "channelId": "bein-sports-4",
       "commentator": null,
-      "source": "espn",
-      "channelSource": "v2-bein-qualifiers",
-      "channelExpiresAt": "2026-12-13T16:45:00.000Z"
+      "source": "espn"
     },
     {
       "id": "espn-eng.1-401878741",
@@ -10213,12 +10201,8 @@
       "leagueSlug": "eng.1",
       "competition": "epl",
       "venue": "Stadium of Light · Sunderland · England",
-      "channel": "beIN Sports 5",
-      "channelId": "bein-sports-5",
       "commentator": null,
-      "source": "espn",
-      "channelSource": "v2-bein-qualifiers",
-      "channelExpiresAt": "2026-12-13T16:45:00.000Z"
+      "source": "espn"
     },
     {
       "id": "espn-esp.1-401882774",
@@ -10238,12 +10222,8 @@
       "leagueSlug": "esp.1",
       "competition": "laliga",
       "venue": "Riazor · La Coruña · Spain",
-      "channel": "beIN Sports 2",
-      "channelId": "bein-sports-2",
       "commentator": null,
-      "source": "espn",
-      "channelSource": "v2-bein-qualifiers",
-      "channelExpiresAt": "2026-12-13T17:00:00.000Z"
+      "source": "espn"
     },
     {
       "id": "espn-eng.1-401879208",
@@ -10263,12 +10243,8 @@
       "leagueSlug": "eng.1",
       "competition": "epl",
       "venue": "Coventry Building Society Arena · Coventry · England",
-      "channel": "beIN Sports 1",
-      "channelId": "bein-sports-1",
       "commentator": null,
-      "source": "espn",
-      "channelSource": "v2-bein-qualifiers",
-      "channelExpiresAt": "2026-12-13T18:30:00.000Z"
+      "source": "espn"
     },
     {
       "id": "espn-esp.1-401882768",
@@ -10288,12 +10264,8 @@
       "leagueSlug": "esp.1",
       "competition": "laliga",
       "venue": "Reale Arena · San Sebastian · Spain",
-      "channel": "beIN Sports 2",
-      "channelId": "bein-sports-2",
       "commentator": null,
-      "source": "espn",
-      "channelSource": "v2-bein-qualifiers",
-      "channelExpiresAt": "2026-12-13T19:30:00.000Z"
+      "source": "espn"
     },
     {
       "id": "espn-eng.1-401879207",
@@ -10313,12 +10285,8 @@
       "leagueSlug": "eng.1",
       "competition": "epl",
       "venue": "Selhurst Park · London · England",
-      "channel": "beIN Sports 1",
-      "channelId": "bein-sports-1",
       "commentator": null,
-      "source": "espn",
-      "channelSource": "v2-bein-qualifiers",
-      "channelExpiresAt": "2026-12-13T21:45:00.000Z"
+      "source": "espn"
     },
     {
       "id": "espn-esp.1-401882769",
@@ -10393,7 +10361,7 @@
       "commentator": null,
       "source": "espn",
       "channelSource": "v2-bein-qualifiers",
-      "channelExpiresAt": "2026-12-14T22:45:00.000Z"
+      "channelExpiresAt": "2026-12-14T21:45:00.000Z"
     }
   ],
   "broadcastSource": "espn-ksa.1 + livefootballtv + thmanyah-rights",
