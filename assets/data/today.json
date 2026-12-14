@@ -10306,12 +10306,8 @@
       "leagueSlug": "esp.1",
       "competition": "laliga",
       "venue": "Santiago Bernabéu · Madrid · Spain",
-      "channel": "beIN Sports 2",
-      "channelId": "bein-sports-2",
       "commentator": null,
-      "source": "espn",
-      "channelSource": "v2-bein-qualifiers",
-      "channelExpiresAt": "2026-12-13T22:45:00.000Z"
+      "source": "espn"
     },
     {
       "id": "espn-eng.1-401879205",
