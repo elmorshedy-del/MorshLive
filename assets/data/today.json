@@ -10361,7 +10361,7 @@
     }
   ],
   "broadcastSource": "espn-ksa.1 + livefootballtv + thmanyah-rights",
-  "broadcastUpdatedAt": "2026-12-13T21:26:45.915Z",
+  "broadcastUpdatedAt": "2026-12-15T11:58:56.662Z",
   "broadcastIndex": [
     {
       "id": "espn-ksa.1-401900851",
@@ -10384,7 +10384,7 @@
       "key": "alahli~alettifaq",
       "home": "Al Ahli",
       "away": "Al Ettifaq",
-      "kickoffUtc": "2026-12-15T17:30Z",
+      "kickoffUtc": "2026-12-15T17:00Z",
       "leagueSlug": "ksa.1",
       "channel": "ثمانية",
       "broadcast": {
@@ -10432,7 +10432,7 @@
       "key": "alfayha~alnassr",
       "home": "Al Fayha",
       "away": "Al Nassr",
-      "kickoffUtc": "2026-12-16T17:30Z",
+      "kickoffUtc": "2026-12-16T16:00Z",
       "leagueSlug": "ksa.1",
       "channel": "ثمانية",
       "broadcast": {
@@ -10464,7 +10464,7 @@
       "key": "abha~alhilal",
       "home": "Al Hilal",
       "away": "Abha",
-      "kickoffUtc": "2026-12-17T17:30Z",
+      "kickoffUtc": "2026-12-17T16:00Z",
       "leagueSlug": "ksa.1",
       "channel": "ثمانية",
       "broadcast": {
@@ -10496,7 +10496,7 @@
       "key": "alfaisaly~altaawoun",
       "home": "Al Taawoun",
       "away": "Al Faisaly",
-      "kickoffUtc": "2026-12-18T17:30Z",
+      "kickoffUtc": "2026-12-18T14:45Z",
       "leagueSlug": "ksa.1",
       "channel": "ثمانية",
       "broadcast": {
@@ -10528,7 +10528,7 @@
       "key": "alittihad~alshabab",
       "home": "Al Ittihad",
       "away": "Al Shabab",
-      "kickoffUtc": "2026-12-21T17:30Z",
+      "kickoffUtc": "2026-12-21T17:00Z",
       "leagueSlug": "ksa.1",
       "channel": "ثمانية",
       "broadcast": {
