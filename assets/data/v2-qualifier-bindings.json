@@ -1,42 +1,11 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-13T22:15:44.984Z",
+  "generatedAt": "2026-12-15T14:25:07.038Z",
   "window": {
-    "start": "2026-12-14",
-    "end": "2026-12-17"
+    "start": "2026-12-15",
+    "end": "2026-12-18"
   },
   "source": "filgoal+goal-fallback",
   "variant": "Vega",
-  "bindings": [
-    {
-      "matchId": "espn-eng.1-401879205",
-      "home": "Hull City",
-      "away": "Tottenham Hotspur",
-      "kickoffUtc": "2026-12-14T20:00Z",
-      "competition": "epl",
-      "broadcastChannelId": "bein-sports-1",
-      "channel": "beIN Sports 1",
-      "playbackChannelId": "v2-bein-sports-1",
-      "streamId": "3645",
-      "observedLabel": "beIN SPORTS 1",
-      "sourceHref": "https://www.goal.com/ar-sa/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9/x/ANo7VgNDRuoHoqjyXXuqY",
-      "expiresAt": "2026-12-14T22:45:00.000Z"
-    },
-    {
-      "matchId": "espn-esp.1-401882772",
-      "home": "Espanyol",
-      "away": "Celta Vigo",
-      "kickoffUtc": "2026-12-14T20:00Z",
-      "competition": "laliga",
-      "broadcastChannelId": "bein-sports-2",
-      "channel": "beIN Sports 2",
-      "playbackChannelId": "v2-bein-sports-2",
-      "streamId": "3644",
-      "observedLabel": "beIN SPORTS 2 HD",
-      "sourceHref": "/matches/375535/مباراة-إسبانيول-سيلتا-فيجو-في-الدوري-الإسباني",
-      "expiresAt": "2026-12-14T21:45:00.000Z",
-      "broadcastKickoffUtc": "2026-12-14T19:00:00.000Z",
-      "kickoffDifferenceMinutes": -60
-    }
-  ]
+  "bindings": []
 }
