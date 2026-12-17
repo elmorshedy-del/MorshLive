@@ -1,11 +1,138 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-15T14:25:07.038Z",
+  "generatedAt": "2026-12-17T13:46:31.040Z",
   "window": {
-    "start": "2026-12-15",
-    "end": "2026-12-18"
+    "start": "2026-12-17",
+    "end": "2026-12-20"
   },
   "source": "filgoal+goal-fallback",
   "variant": "Vega",
-  "bindings": []
+  "bindings": [
+    {
+      "matchId": "espn-eng.1-401879203",
+      "home": "Brentford",
+      "away": "Newcastle United",
+      "kickoffUtc": "2026-12-19T12:30Z",
+      "competition": "epl",
+      "broadcastChannelId": "bein-sports-1",
+      "channel": "beIN Sports 1",
+      "playbackChannelId": "v2-bein-sports-1",
+      "streamId": "3645",
+      "observedLabel": "beIN SPORTS 1",
+      "sourceHref": "https://www.goal.com/ar-sa/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9/x/lXUFygA7gaiTTHHmmB6wC",
+      "expiresAt": "2026-12-19T14:30:00.000Z"
+    },
+    {
+      "matchId": "espn-esp.1-401882758",
+      "home": "Sevilla",
+      "away": "Racing Santander",
+      "kickoffUtc": "2026-12-19T13:00Z",
+      "competition": "laliga",
+      "broadcastChannelId": "bein-sports-2",
+      "channel": "beIN Sports 2",
+      "playbackChannelId": "v2-bein-sports-2",
+      "streamId": "3644",
+      "observedLabel": "beIN SPORTS 2",
+      "sourceHref": "https://www.goal.com/ar-sa/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9/x/fk2hJYNthlA-v2nLVd45l",
+      "expiresAt": "2026-12-19T15:45:00.000Z"
+    },
+    {
+      "matchId": "espn-eng.1-401878740",
+      "home": "AFC Bournemouth",
+      "away": "Coventry City",
+      "kickoffUtc": "2026-12-19T15:00Z",
+      "competition": "epl",
+      "broadcastChannelId": "bein-sports-4",
+      "channel": "beIN Sports 4",
+      "playbackChannelId": "v2-bein-sports-4",
+      "streamId": "3652",
+      "observedLabel": "beIN SPORTS 4",
+      "sourceHref": "https://www.goal.com/ar-sa/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9/x/l5fC1bGWewZV9XvFHfH_9",
+      "expiresAt": "2026-12-19T17:45:00.000Z"
+    },
+    {
+      "matchId": "espn-eng.1-401879201",
+      "home": "Leeds United",
+      "away": "Fulham",
+      "kickoffUtc": "2026-12-19T15:00Z",
+      "competition": "epl",
+      "broadcastChannelId": "bein-sports-3",
+      "channel": "beIN Sports 3",
+      "playbackChannelId": "v2-bein-sports-3",
+      "streamId": "3653",
+      "observedLabel": "beIN SPORTS 3",
+      "sourceHref": "https://www.goal.com/ar-sa/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9/x/yugFlQKbpvY8dhEHsvfO4",
+      "expiresAt": "2026-12-19T17:00:00.000Z"
+    },
+    {
+      "matchId": "espn-eng.1-401879199",
+      "home": "Manchester City",
+      "away": "Hull City",
+      "kickoffUtc": "2026-12-19T15:00Z",
+      "competition": "epl",
+      "broadcastChannelId": "bein-sports-1",
+      "channel": "beIN Sports 1",
+      "playbackChannelId": "v2-bein-sports-1",
+      "streamId": "3645",
+      "observedLabel": "beIN SPORTS 1",
+      "sourceHref": "https://www.goal.com/ar-sa/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9/x/4lJGwH3oQ-1qI3Wvd4LAF",
+      "expiresAt": "2026-12-19T17:00:00.000Z"
+    },
+    {
+      "matchId": "espn-esp.1-401882757",
+      "home": "Valencia",
+      "away": "Espanyol",
+      "kickoffUtc": "2026-12-19T15:15Z",
+      "competition": "laliga",
+      "broadcastChannelId": "bein-sports-9",
+      "channel": "beIN Sports 9",
+      "playbackChannelId": "v2-bein-sports-9",
+      "streamId": "3647",
+      "observedLabel": "beIN SPORTS 9",
+      "sourceHref": "https://www.goal.com/ar-sa/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9/x/8j4JppSXq6_ldN45XVm3I",
+      "expiresAt": "2026-12-19T18:00:00.000Z"
+    },
+    {
+      "matchId": "espn-eng.1-401879200",
+      "home": "Liverpool",
+      "away": "Tottenham Hotspur",
+      "kickoffUtc": "2026-12-19T17:30Z",
+      "competition": "epl",
+      "broadcastChannelId": "bein-sports-1",
+      "channel": "beIN Sports 1",
+      "playbackChannelId": "v2-bein-sports-1",
+      "streamId": "3645",
+      "observedLabel": "beIN SPORTS 1",
+      "sourceHref": "https://www.goal.com/ar-sa/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9/x/Elzvj34Li5i2H7L5p0mrH",
+      "expiresAt": "2026-12-19T19:30:00.000Z"
+    },
+    {
+      "matchId": "espn-esp.1-401882760",
+      "home": "Osasuna",
+      "away": "Villarreal",
+      "kickoffUtc": "2026-12-19T17:30Z",
+      "competition": "laliga",
+      "broadcastChannelId": "bein-sports-3",
+      "channel": "beIN Sports 3",
+      "playbackChannelId": "v2-bein-sports-3",
+      "streamId": "3653",
+      "observedLabel": "beIN SPORTS 3",
+      "sourceHref": "https://www.goal.com/ar-sa/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9/x/kwbzkk1azZESE3-o4GYoH",
+      "expiresAt": "2026-12-19T20:15:00.000Z"
+    },
+    {
+      "matchId": "espn-esp.1-401882762",
+      "home": "Barcelona",
+      "away": "Real Sociedad",
+      "kickoffUtc": "2026-12-19T20:00Z",
+      "competition": "laliga",
+      "broadcastChannelId": "bein-sports-1",
+      "channel": "beIN Sports 1",
+      "playbackChannelId": "v2-bein-sports-1",
+      "streamId": "3645",
+      "observedLabel": "beIN SPORTS 1",
+      "sourceHref": "https://www.goal.com/ar-sa/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9/x/hBXL5twnI46gRhCXgt1uu",
+      "expiresAt": "2026-12-19T22:45:00.000Z"
+    }
+  ]
 }
