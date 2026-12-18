@@ -988,34 +988,6 @@
       "locked": true
     },
     {
-      "key": "alittihad~alriyadh",
-      "home": "Al Riyadh",
-      "away": "Al Ittihad",
-      "commentators": [],
-      "channel": "ثمانية 2",
-      "broadcast": {
-        "provider": "thmanyah",
-        "channelId": "thmanyah-2",
-        "source": "livefootballtv:pinned",
-        "confidence": "exact"
-      },
-      "locked": false
-    },
-    {
-      "key": "abha~alhilal",
-      "home": "Al Hilal",
-      "away": "Abha",
-      "commentators": [],
-      "channel": "ثمانية 1",
-      "broadcast": {
-        "provider": "thmanyah",
-        "channelId": "thmanyah-1",
-        "source": "livefootballtv:pinned",
-        "confidence": "exact"
-      },
-      "locked": false
-    },
-    {
       "key": "aldiriyah~alkhaleej",
       "home": "Al Khaleej",
       "away": "Al Diriyah",
@@ -10508,40 +10480,8 @@
     }
   ],
   "broadcastSource": "espn-ksa.1 + livefootballtv + thmanyah-rights",
-  "broadcastUpdatedAt": "2026-12-18T17:41:24.254Z",
+  "broadcastUpdatedAt": "2026-12-18T21:55:42.824Z",
   "broadcastIndex": [
-    {
-      "id": "espn-ksa.1-401900848",
-      "key": "alittihad~alriyadh",
-      "home": "Al Riyadh",
-      "away": "Al Ittihad",
-      "kickoffUtc": "2026-12-17T14:45Z",
-      "leagueSlug": "ksa.1",
-      "channel": "ثمانية 2",
-      "broadcast": {
-        "provider": "thmanyah",
-        "channelId": "thmanyah-2",
-        "source": "livefootballtv:pinned",
-        "confidence": "exact"
-      },
-      "commentators": []
-    },
-    {
-      "id": "espn-ksa.1-401900850",
-      "key": "abha~alhilal",
-      "home": "Al Hilal",
-      "away": "Abha",
-      "kickoffUtc": "2026-12-17T16:00Z",
-      "leagueSlug": "ksa.1",
-      "channel": "ثمانية 1",
-      "broadcast": {
-        "provider": "thmanyah",
-        "channelId": "thmanyah-1",
-        "source": "livefootballtv:pinned",
-        "confidence": "exact"
-      },
-      "commentators": []
-    },
     {
       "id": "espn-ksa.1-401900849",
       "key": "aldiriyah~alkhaleej",
