@@ -988,34 +988,6 @@
       "locked": true
     },
     {
-      "key": "aldiriyah~alkhaleej",
-      "home": "Al Khaleej",
-      "away": "Al Diriyah",
-      "commentators": [],
-      "channel": "ثمانية 2",
-      "broadcast": {
-        "provider": "thmanyah",
-        "channelId": "thmanyah-2",
-        "source": "livefootballtv:pinned",
-        "confidence": "exact"
-      },
-      "locked": false
-    },
-    {
-      "key": "alfaisaly~altaawoun",
-      "home": "Al Taawoun",
-      "away": "Al Faisaly",
-      "commentators": [],
-      "channel": "ثمانية 1",
-      "broadcast": {
-        "provider": "thmanyah",
-        "channelId": "thmanyah-1",
-        "source": "livefootballtv:pinned",
-        "confidence": "exact"
-      },
-      "locked": false
-    },
-    {
       "key": "alhilal~alriyadh",
       "home": "Al Riyadh",
       "away": "Al Hilal",
@@ -10697,40 +10669,8 @@
     }
   ],
   "broadcastSource": "espn-ksa.1 + livefootballtv + thmanyah-rights",
-  "broadcastUpdatedAt": "2026-12-19T05:04:32.704Z",
+  "broadcastUpdatedAt": "2026-12-19T21:13:38.398Z",
   "broadcastIndex": [
-    {
-      "id": "espn-ksa.1-401900849",
-      "key": "aldiriyah~alkhaleej",
-      "home": "Al Khaleej",
-      "away": "Al Diriyah",
-      "kickoffUtc": "2026-12-18T13:00Z",
-      "leagueSlug": "ksa.1",
-      "channel": "ثمانية 2",
-      "broadcast": {
-        "provider": "thmanyah",
-        "channelId": "thmanyah-2",
-        "source": "livefootballtv:pinned",
-        "confidence": "exact"
-      },
-      "commentators": []
-    },
-    {
-      "id": "espn-ksa.1-401900846",
-      "key": "alfaisaly~altaawoun",
-      "home": "Al Taawoun",
-      "away": "Al Faisaly",
-      "kickoffUtc": "2026-12-18T14:45Z",
-      "leagueSlug": "ksa.1",
-      "channel": "ثمانية 1",
-      "broadcast": {
-        "provider": "thmanyah",
-        "channelId": "thmanyah-1",
-        "source": "livefootballtv:pinned",
-        "confidence": "exact"
-      },
-      "commentators": []
-    },
     {
       "id": "espn-ksa.1-401900900",
       "key": "alhilal~alriyadh",
