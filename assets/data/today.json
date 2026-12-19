@@ -10243,12 +10243,8 @@
       "leagueSlug": "eng.1",
       "competition": "epl",
       "venue": "Gtech Community Stadium · Brentford · England",
-      "channel": "beIN Sports 1",
-      "channelId": "bein-sports-1",
       "commentator": null,
-      "source": "espn",
-      "channelSource": "v2-bein-qualifiers",
-      "channelExpiresAt": "2026-12-19T13:30:00.000Z"
+      "source": "espn"
     },
     {
       "id": "espn-esp.1-401882758",
@@ -10268,12 +10264,8 @@
       "leagueSlug": "esp.1",
       "competition": "laliga",
       "venue": "Ramón Sánchez Pizjuán Stadium · Sevilla · Spain",
-      "channel": "beIN Sports 2",
-      "channelId": "bein-sports-2",
       "commentator": null,
-      "source": "espn",
-      "channelSource": "v2-bein-qualifiers",
-      "channelExpiresAt": "2026-12-19T15:45:00.000Z"
+      "source": "espn"
     },
     {
       "id": "espn-eng.1-401878740",
@@ -10293,12 +10285,8 @@
       "leagueSlug": "eng.1",
       "competition": "epl",
       "venue": "Vitality Stadium · Bournemouth · England",
-      "channel": "beIN Sports 4",
-      "channelId": "bein-sports-4",
       "commentator": null,
-      "source": "espn",
-      "channelSource": "v2-bein-qualifiers",
-      "channelExpiresAt": "2026-12-19T16:45:00.000Z"
+      "source": "espn"
     },
     {
       "id": "espn-eng.1-401879201",
@@ -10339,12 +10327,8 @@
       "leagueSlug": "eng.1",
       "competition": "epl",
       "venue": "Etihad Stadium · Manchester · England",
-      "channel": "beIN Sports 1",
-      "channelId": "bein-sports-1",
       "commentator": null,
-      "source": "espn",
-      "channelSource": "v2-bein-qualifiers",
-      "channelExpiresAt": "2026-12-19T16:45:00.000Z"
+      "source": "espn"
     },
     {
       "id": "espn-esp.1-401882757",
@@ -10364,12 +10348,8 @@
       "leagueSlug": "esp.1",
       "competition": "laliga",
       "venue": "Mestalla Stadium · Manises · Spain",
-      "channel": "beIN Sports 9",
-      "channelId": "bein-sports-9",
       "commentator": null,
-      "source": "espn",
-      "channelSource": "v2-bein-qualifiers",
-      "channelExpiresAt": "2026-12-19T17:00:00.000Z"
+      "source": "espn"
     },
     {
       "id": "espn-eng.1-401879200",
@@ -10410,12 +10390,8 @@
       "leagueSlug": "esp.1",
       "competition": "laliga",
       "venue": "El Sadar · Pamplona · Spain",
-      "channel": "beIN Sports 3",
-      "channelId": "bein-sports-3",
       "commentator": null,
-      "source": "espn",
-      "channelSource": "v2-bein-qualifiers",
-      "channelExpiresAt": "2026-12-19T19:15:00.000Z"
+      "source": "espn"
     },
     {
       "id": "espn-esp.1-401882762",
