@@ -10432,12 +10432,8 @@
       "leagueSlug": "esp.1",
       "competition": "laliga",
       "venue": "Estadio de Vallecas · Madrid · Spain",
-      "channel": "beIN Sports 5",
-      "channelId": "bein-sports-5",
       "commentator": null,
-      "source": "espn",
-      "channelSource": "v2-bein-qualifiers",
-      "channelExpiresAt": "2026-12-20T14:45:00.000Z"
+      "source": "espn"
     },
     {
       "id": "espn-eng.1-401878738",
@@ -10457,12 +10453,8 @@
       "leagueSlug": "eng.1",
       "competition": "epl",
       "venue": "Stadium of Light · Sunderland · England",
-      "channel": "beIN Sports 3",
-      "channelId": "bein-sports-3",
       "commentator": null,
-      "source": "espn",
-      "channelSource": "v2-bein-qualifiers",
-      "channelExpiresAt": "2026-12-20T15:45:00.000Z"
+      "source": "espn"
     },
     {
       "id": "espn-eng.1-401879198",
@@ -10482,12 +10474,8 @@
       "leagueSlug": "eng.1",
       "competition": "epl",
       "venue": "The City Ground · Nottingham · England",
-      "channel": "beIN Sports 4",
-      "channelId": "bein-sports-4",
       "commentator": null,
-      "source": "espn",
-      "channelSource": "v2-bein-qualifiers",
-      "channelExpiresAt": "2026-12-20T16:00:00.000Z"
+      "source": "espn"
     },
     {
       "id": "espn-eng.1-401879204",
@@ -10507,12 +10495,8 @@
       "leagueSlug": "eng.1",
       "competition": "epl",
       "venue": "Emirates Stadium · London · England",
-      "channel": "beIN Sports 1",
-      "channelId": "bein-sports-1",
       "commentator": null,
-      "source": "espn",
-      "channelSource": "v2-bein-qualifiers",
-      "channelExpiresAt": "2026-12-20T18:15:00.000Z"
+      "source": "espn"
     },
     {
       "id": "espn-esp.1-401882761",
@@ -10532,12 +10516,8 @@
       "leagueSlug": "esp.1",
       "competition": "laliga",
       "venue": "Estadio Coliseum · Getafe · Spain",
-      "channel": "beIN Sports 4",
-      "channelId": "bein-sports-4",
       "commentator": null,
-      "source": "espn",
-      "channelSource": "v2-bein-qualifiers",
-      "channelExpiresAt": "2026-12-20T19:15:00.000Z"
+      "source": "espn"
     },
     {
       "id": "espn-esp.1-401882766",
@@ -10557,12 +10537,8 @@
       "leagueSlug": "esp.1",
       "competition": "laliga",
       "venue": "Mendizorrotza · Vitoria-Gasteiz · Spain",
-      "channel": "beIN Sports 5",
-      "channelId": "bein-sports-5",
       "commentator": null,
-      "source": "espn",
-      "channelSource": "v2-bein-qualifiers",
-      "channelExpiresAt": "2026-12-20T19:15:00.000Z"
+      "source": "espn"
     },
     {
       "id": "espn-esp.1-401882763",
@@ -10582,12 +10558,8 @@
       "leagueSlug": "esp.1",
       "competition": "laliga",
       "venue": "Riazor · La Coruña · Spain",
-      "channel": "beIN Sports 1",
-      "channelId": "bein-sports-1",
       "commentator": null,
-      "source": "espn",
-      "channelSource": "v2-bein-qualifiers",
-      "channelExpiresAt": "2026-12-20T21:45:00.000Z"
+      "source": "espn"
     },
     {
       "id": "espn-eng.1-401879202",

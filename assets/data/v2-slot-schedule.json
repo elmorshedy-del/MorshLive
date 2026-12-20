@@ -1,81 +1,12 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-19T21:40:42.851Z",
+  "generatedAt": "2026-12-20T21:55:12.216Z",
   "capacity": 2,
   "slots": [
     "a",
     "b"
   ],
   "entries": [
-    {
-      "slot": "a",
-      "matchId": "espn-esp.1-401882759",
-      "streamId": "3651",
-      "channelId": "iptv-3651",
-      "startAt": "2026-12-20T11:45:00.000Z",
-      "endAt": "2026-12-20T14:00:00.000Z",
-      "score": 40,
-      "reasons": [
-        "competition:laliga+40"
-      ],
-      "pinned": false
-    },
-    {
-      "slot": "b",
-      "matchId": "espn-eng.1-401878738",
-      "streamId": "3653",
-      "channelId": "iptv-3653",
-      "startAt": "2026-12-20T12:45:00.000Z",
-      "endAt": "2026-12-20T15:00:00.000Z",
-      "score": 40,
-      "reasons": [
-        "competition:epl+40"
-      ],
-      "pinned": false
-    },
-    {
-      "slot": "a",
-      "matchId": "espn-eng.1-401879204",
-      "streamId": "3645",
-      "channelId": "iptv-3645",
-      "startAt": "2026-12-20T15:15:00.000Z",
-      "endAt": "2026-12-20T17:30:00.000Z",
-      "score": 120,
-      "reasons": [
-        "competition:epl+40",
-        "tier1:Arsenal+30",
-        "tier1:Manchester United+30",
-        "big-game+20"
-      ],
-      "pinned": false
-    },
-    {
-      "slot": "b",
-      "matchId": "espn-esp.1-401882761",
-      "streamId": "3652",
-      "channelId": "iptv-3652",
-      "startAt": "2026-12-20T16:15:00.000Z",
-      "endAt": "2026-12-20T18:30:00.000Z",
-      "score": 40,
-      "reasons": [
-        "competition:laliga+40"
-      ],
-      "pinned": false
-    },
-    {
-      "slot": "a",
-      "matchId": "espn-esp.1-401882763",
-      "streamId": "3645",
-      "channelId": "iptv-3645",
-      "startAt": "2026-12-20T18:45:00.000Z",
-      "endAt": "2026-12-20T21:00:00.000Z",
-      "score": 70,
-      "reasons": [
-        "competition:laliga+40",
-        "tier1:Real Madrid+30"
-      ],
-      "pinned": false
-    },
     {
       "slot": "a",
       "matchId": "espn-eng.1-401879202",
@@ -105,27 +36,5 @@
       "pinned": false
     }
   ],
-  "unassigned": [
-    {
-      "matchId": "espn-eng.1-401879198",
-      "streamId": "3652",
-      "score": 40,
-      "reason": "outranked",
-      "by": [
-        "espn-eng.1-401878738",
-        "espn-eng.1-401879204",
-        "espn-esp.1-401882759"
-      ]
-    },
-    {
-      "matchId": "espn-esp.1-401882766",
-      "streamId": "3651",
-      "score": 40,
-      "reason": "outranked",
-      "by": [
-        "espn-eng.1-401879204",
-        "espn-esp.1-401882761"
-      ]
-    }
-  ]
+  "unassigned": []
 }
