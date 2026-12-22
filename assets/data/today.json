@@ -10579,12 +10579,8 @@
       "leagueSlug": "eng.1",
       "competition": "epl",
       "venue": "Stamford Bridge · London · England",
-      "channel": "beIN Sports 1",
-      "channelId": "bein-sports-1",
       "commentator": null,
-      "source": "espn",
-      "channelSource": "v2-bein-qualifiers",
-      "channelExpiresAt": "2026-12-21T21:45:00.000Z"
+      "source": "espn"
     },
     {
       "id": "espn-esp.1-401882765",
@@ -10604,12 +10600,8 @@
       "leagueSlug": "esp.1",
       "competition": "laliga",
       "venue": "San Mamés · Bilbao · Spain",
-      "channel": "beIN Sports 2",
-      "channelId": "bein-sports-2",
       "commentator": null,
-      "source": "espn",
-      "channelSource": "v2-bein-qualifiers",
-      "channelExpiresAt": "2026-12-21T21:45:00.000Z"
+      "source": "espn"
     }
   ],
   "broadcastSource": "espn-ksa.1 + livefootballtv + thmanyah-rights",
