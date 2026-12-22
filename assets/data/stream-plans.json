@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T00:59:31.381Z",
+  "updatedAt": "2026-12-22T23:32:52.257Z",
   "plans": [
     {
       "matchId": "espn-eng.1-401879298",
@@ -1198,6 +1198,167 @@
         }
       ],
       "verifiedAt": "2026-11-13T14:32:13.578Z"
+    },
+    {
+      "matchId": "espn-eng.1-401878737",
+      "teams": [
+        [
+          "Aston Villa"
+        ],
+        [
+          "Leeds United"
+        ]
+      ],
+      "contentKey": "match:espn-eng.1-401878737",
+      "kickoffUtc": "2026-12-26T12:30Z",
+      "expiresAt": "2026-12-26T15:15:00.000Z",
+      "generatedBy": "v2-bein-qualifiers",
+      "status": "pending",
+      "policy": {
+        "sameContentOnly": true,
+        "allowAutoHeal": false,
+        "allowUnverifiedFallback": false,
+        "allowLegacy": false
+      },
+      "sources": []
+    },
+    {
+      "matchId": "espn-eng.1-401879197",
+      "teams": [
+        [
+          "Everton"
+        ],
+        [
+          "Sunderland"
+        ]
+      ],
+      "contentKey": "match:espn-eng.1-401879197",
+      "kickoffUtc": "2026-12-26T15:00Z",
+      "expiresAt": "2026-12-26T17:45:00.000Z",
+      "generatedBy": "v2-bein-qualifiers",
+      "status": "pending",
+      "policy": {
+        "sameContentOnly": true,
+        "allowAutoHeal": false,
+        "allowUnverifiedFallback": false,
+        "allowLegacy": false
+      },
+      "sources": []
+    },
+    {
+      "matchId": "espn-eng.1-401878734",
+      "teams": [
+        [
+          "Fulham"
+        ],
+        [
+          "Brighton & Hove Albion"
+        ]
+      ],
+      "contentKey": "match:espn-eng.1-401878734",
+      "kickoffUtc": "2026-12-26T15:00Z",
+      "expiresAt": "2026-12-26T17:45:00.000Z",
+      "generatedBy": "v2-bein-qualifiers",
+      "status": "pending",
+      "policy": {
+        "sameContentOnly": true,
+        "allowAutoHeal": false,
+        "allowUnverifiedFallback": false,
+        "allowLegacy": false
+      },
+      "sources": []
+    },
+    {
+      "matchId": "espn-eng.1-401879196",
+      "teams": [
+        [
+          "Ipswich Town"
+        ],
+        [
+          "Brentford"
+        ]
+      ],
+      "contentKey": "match:espn-eng.1-401879196",
+      "kickoffUtc": "2026-12-26T15:00Z",
+      "expiresAt": "2026-12-26T17:45:00.000Z",
+      "generatedBy": "v2-bein-qualifiers",
+      "status": "pending",
+      "policy": {
+        "sameContentOnly": true,
+        "allowAutoHeal": false,
+        "allowUnverifiedFallback": false,
+        "allowLegacy": false
+      },
+      "sources": []
+    },
+    {
+      "matchId": "espn-eng.1-401878731",
+      "teams": [
+        [
+          "Tottenham Hotspur"
+        ],
+        [
+          "AFC Bournemouth"
+        ]
+      ],
+      "contentKey": "match:espn-eng.1-401878731",
+      "kickoffUtc": "2026-12-26T15:00Z",
+      "expiresAt": "2026-12-26T17:45:00.000Z",
+      "generatedBy": "v2-bein-qualifiers",
+      "status": "pending",
+      "policy": {
+        "sameContentOnly": true,
+        "allowAutoHeal": false,
+        "allowUnverifiedFallback": false,
+        "allowLegacy": false
+      },
+      "sources": []
+    },
+    {
+      "matchId": "espn-eng.1-401878733",
+      "teams": [
+        [
+          "Hull City"
+        ],
+        [
+          "Liverpool"
+        ]
+      ],
+      "contentKey": "match:espn-eng.1-401878733",
+      "kickoffUtc": "2026-12-26T17:30Z",
+      "expiresAt": "2026-12-26T20:15:00.000Z",
+      "generatedBy": "v2-bein-qualifiers",
+      "status": "pending",
+      "policy": {
+        "sameContentOnly": true,
+        "allowAutoHeal": false,
+        "allowUnverifiedFallback": false,
+        "allowLegacy": false
+      },
+      "sources": []
+    },
+    {
+      "matchId": "espn-eng.1-401878732",
+      "teams": [
+        [
+          "Newcastle United"
+        ],
+        [
+          "Manchester City"
+        ]
+      ],
+      "contentKey": "match:espn-eng.1-401878732",
+      "kickoffUtc": "2026-12-26T20:00Z",
+      "expiresAt": "2026-12-26T22:45:00.000Z",
+      "generatedBy": "v2-bein-qualifiers",
+      "status": "pending",
+      "policy": {
+        "sameContentOnly": true,
+        "allowAutoHeal": false,
+        "allowUnverifiedFallback": false,
+        "allowLegacy": false
+      },
+      "sources": []
     }
   ]
 }
