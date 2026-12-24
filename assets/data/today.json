@@ -986,6 +986,48 @@
         "confidence": "exact"
       },
       "locked": true
+    },
+    {
+      "key": "alettifaq~alfayha",
+      "home": "Al Ettifaq",
+      "away": "Al Fayha",
+      "commentators": [],
+      "channel": "ثمانية",
+      "broadcast": {
+        "provider": "thmanyah",
+        "channelId": "thmanyah",
+        "source": "spl-rights-holder",
+        "confidence": "network"
+      },
+      "locked": false
+    },
+    {
+      "key": "alhazem~alkholood",
+      "home": "Al Kholood",
+      "away": "Al Hazem",
+      "commentators": [],
+      "channel": "ثمانية",
+      "broadcast": {
+        "provider": "thmanyah",
+        "channelId": "thmanyah",
+        "source": "spl-rights-holder",
+        "confidence": "network"
+      },
+      "locked": false
+    },
+    {
+      "key": "alittihad~altaawoun",
+      "home": "Al Ittihad",
+      "away": "Al Taawoun",
+      "commentators": [],
+      "channel": "ثمانية",
+      "broadcast": {
+        "provider": "thmanyah",
+        "channelId": "thmanyah",
+        "source": "spl-rights-holder",
+        "confidence": "network"
+      },
+      "locked": false
     }
   ],
   "highlightsIndex": [
@@ -10752,7 +10794,56 @@
     }
   ],
   "broadcastSource": "espn-ksa.1 + livefootballtv + thmanyah-rights",
-  "broadcastUpdatedAt": "2026-12-22T23:01:10.231Z",
-  "broadcastIndex": [],
+  "broadcastUpdatedAt": "2026-12-24T01:26:09.663Z",
+  "broadcastIndex": [
+    {
+      "id": "espn-ksa.1-401900844",
+      "key": "alettifaq~alfayha",
+      "home": "Al Ettifaq",
+      "away": "Al Fayha",
+      "kickoffUtc": "2026-12-31T13:10Z",
+      "leagueSlug": "ksa.1",
+      "channel": "ثمانية",
+      "broadcast": {
+        "provider": "thmanyah",
+        "channelId": "thmanyah",
+        "source": "spl-rights-holder",
+        "confidence": "network"
+      },
+      "commentators": []
+    },
+    {
+      "id": "espn-ksa.1-401900842",
+      "key": "alhazem~alkholood",
+      "home": "Al Kholood",
+      "away": "Al Hazem",
+      "kickoffUtc": "2026-12-31T15:10Z",
+      "leagueSlug": "ksa.1",
+      "channel": "ثمانية",
+      "broadcast": {
+        "provider": "thmanyah",
+        "channelId": "thmanyah",
+        "source": "spl-rights-holder",
+        "confidence": "network"
+      },
+      "commentators": []
+    },
+    {
+      "id": "espn-ksa.1-401900843",
+      "key": "alittihad~altaawoun",
+      "home": "Al Ittihad",
+      "away": "Al Taawoun",
+      "kickoffUtc": "2026-12-31T17:00Z",
+      "leagueSlug": "ksa.1",
+      "channel": "ثمانية",
+      "broadcast": {
+        "provider": "thmanyah",
+        "channelId": "thmanyah",
+        "source": "spl-rights-holder",
+        "confidence": "network"
+      },
+      "commentators": []
+    }
+  ],
   "commentaryUpdatedAt": "2026-10-14T21:55:54.821Z"
 }
