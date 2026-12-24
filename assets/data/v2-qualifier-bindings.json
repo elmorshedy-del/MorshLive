@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-23T23:30:52.630Z",
+  "generatedAt": "2026-12-24T23:14:49.240Z",
   "window": {
-    "start": "2026-12-24",
-    "end": "2026-12-27"
+    "start": "2026-12-25",
+    "end": "2026-12-28"
   },
   "source": "filgoal+goal-fallback",
   "variant": "Vega",
@@ -105,6 +105,48 @@
       "observedLabel": "beIN SPORTS 1",
       "sourceHref": "https://www.goal.com/ar-sa/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9/x/PAZ6ifH0GR225OE_09NO6",
       "expiresAt": "2026-12-26T22:45:00.000Z"
+    },
+    {
+      "matchId": "espn-eng.1-401878736",
+      "home": "Coventry City",
+      "away": "Chelsea",
+      "kickoffUtc": "2026-12-27T14:00Z",
+      "competition": "epl",
+      "broadcastChannelId": "bein-sports-1",
+      "channel": "beIN Sports 1",
+      "playbackChannelId": "v2-bein-sports-1",
+      "streamId": "3645",
+      "observedLabel": "beIN SPORTS 1",
+      "sourceHref": "https://www.goal.com/ar-sa/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9/x/IEbXkNluBDN7R45422alg",
+      "expiresAt": "2026-12-27T16:00:00.000Z"
+    },
+    {
+      "matchId": "espn-eng.1-401879195",
+      "home": "Manchester United",
+      "away": "Nottingham Forest",
+      "kickoffUtc": "2026-12-27T16:30Z",
+      "competition": "epl",
+      "broadcastChannelId": "bein-sports-1",
+      "channel": "beIN Sports 1",
+      "playbackChannelId": "v2-bein-sports-1",
+      "streamId": "3645",
+      "observedLabel": "beIN SPORTS 1",
+      "sourceHref": "https://www.goal.com/ar-sa/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9/x/yjR1HbWj-CJlszUCeIlmE",
+      "expiresAt": "2026-12-27T18:30:00.000Z"
+    },
+    {
+      "matchId": "espn-eng.1-401878735",
+      "home": "Crystal Palace",
+      "away": "Arsenal",
+      "kickoffUtc": "2026-12-27T19:00Z",
+      "competition": "epl",
+      "broadcastChannelId": "bein-sports-1",
+      "channel": "beIN Sports 1",
+      "playbackChannelId": "v2-bein-sports-1",
+      "streamId": "3645",
+      "observedLabel": "beIN SPORTS 1",
+      "sourceHref": "https://www.goal.com/ar-sa/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9/x/I-GDBCH-bdBYNFxfhGPng",
+      "expiresAt": "2026-12-27T21:45:00.000Z"
     }
   ]
 }

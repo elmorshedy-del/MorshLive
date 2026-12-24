@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T23:30:52.630Z",
+  "updatedAt": "2026-12-24T23:14:49.240Z",
   "plans": [
     {
       "matchId": "espn-eng.1-401879298",
@@ -1477,16 +1477,31 @@
       ],
       "contentKey": "match:espn-eng.1-401878736",
       "kickoffUtc": "2026-12-27T14:00Z",
-      "expiresAt": "2026-12-27T16:45:00.000Z",
+      "status": "operator",
+      "verifiedAt": "2026-12-24T23:14:49.240Z",
+      "expiresAt": "2026-12-27T16:00:00.000Z",
       "generatedBy": "v2-bein-qualifiers",
-      "status": "pending",
       "policy": {
         "sameContentOnly": true,
         "allowAutoHeal": false,
         "allowUnverifiedFallback": false,
         "allowLegacy": false
       },
-      "sources": []
+      "sources": [
+        {
+          "id": "v2-bein-3645",
+          "role": "primary",
+          "kind": "hls",
+          "profile": "hls-direct-v1",
+          "url": "https://mist-v2.korazero.com/hls/iptv-3645/index.m3u8",
+          "contentKey": "match:espn-eng.1-401878736",
+          "status": "operator",
+          "verifiedAt": "2026-12-24T23:14:49.240Z",
+          "expiresAt": "2026-12-27T16:00:00.000Z",
+          "label": "beIN Sports 1 · V2 Vega",
+          "note": "Published broadcaster binding: beIN SPORTS 1"
+        }
+      ]
     },
     {
       "matchId": "espn-eng.1-401879195",
@@ -1500,16 +1515,31 @@
       ],
       "contentKey": "match:espn-eng.1-401879195",
       "kickoffUtc": "2026-12-27T16:30Z",
-      "expiresAt": "2026-12-27T19:15:00.000Z",
+      "status": "operator",
+      "verifiedAt": "2026-12-24T23:14:49.240Z",
+      "expiresAt": "2026-12-27T18:30:00.000Z",
       "generatedBy": "v2-bein-qualifiers",
-      "status": "pending",
       "policy": {
         "sameContentOnly": true,
         "allowAutoHeal": false,
         "allowUnverifiedFallback": false,
         "allowLegacy": false
       },
-      "sources": []
+      "sources": [
+        {
+          "id": "v2-bein-3645",
+          "role": "primary",
+          "kind": "hls",
+          "profile": "hls-direct-v1",
+          "url": "https://mist-v2.korazero.com/hls/iptv-3645/index.m3u8",
+          "contentKey": "match:espn-eng.1-401879195",
+          "status": "operator",
+          "verifiedAt": "2026-12-24T23:14:49.240Z",
+          "expiresAt": "2026-12-27T18:30:00.000Z",
+          "label": "beIN Sports 1 · V2 Vega",
+          "note": "Published broadcaster binding: beIN SPORTS 1"
+        }
+      ]
     },
     {
       "matchId": "espn-eng.1-401878735",
@@ -1523,16 +1553,31 @@
       ],
       "contentKey": "match:espn-eng.1-401878735",
       "kickoffUtc": "2026-12-27T19:00Z",
+      "status": "operator",
+      "verifiedAt": "2026-12-24T23:14:49.240Z",
       "expiresAt": "2026-12-27T21:45:00.000Z",
       "generatedBy": "v2-bein-qualifiers",
-      "status": "pending",
       "policy": {
         "sameContentOnly": true,
         "allowAutoHeal": false,
         "allowUnverifiedFallback": false,
         "allowLegacy": false
       },
-      "sources": []
+      "sources": [
+        {
+          "id": "v2-bein-3645",
+          "role": "primary",
+          "kind": "hls",
+          "profile": "hls-direct-v1",
+          "url": "https://mist-v2.korazero.com/hls/iptv-3645/index.m3u8",
+          "contentKey": "match:espn-eng.1-401878735",
+          "status": "operator",
+          "verifiedAt": "2026-12-24T23:14:49.240Z",
+          "expiresAt": "2026-12-27T21:45:00.000Z",
+          "label": "beIN Sports 1 · V2 Vega",
+          "note": "Published broadcaster binding: beIN SPORTS 1"
+        }
+      ]
     }
   ]
 }
