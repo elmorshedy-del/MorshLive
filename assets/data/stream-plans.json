@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T22:25:17.625Z",
+  "updatedAt": "2026-12-27T22:39:15.453Z",
   "plans": [
     {
       "matchId": "espn-eng.1-401879298",
@@ -1200,82 +1200,6 @@
       "verifiedAt": "2026-11-13T14:32:13.578Z"
     },
     {
-      "matchId": "espn-eng.1-401878736",
-      "teams": [
-        [
-          "Coventry City"
-        ],
-        [
-          "Chelsea"
-        ]
-      ],
-      "contentKey": "match:espn-eng.1-401878736",
-      "kickoffUtc": "2026-12-27T13:00:00.000Z",
-      "status": "operator",
-      "verifiedAt": "2026-12-26T06:39:13.516Z",
-      "expiresAt": "2026-12-27T15:45:00.000Z",
-      "generatedBy": "v2-bein-qualifiers",
-      "policy": {
-        "sameContentOnly": true,
-        "allowAutoHeal": false,
-        "allowUnverifiedFallback": false,
-        "allowLegacy": false
-      },
-      "sources": [
-        {
-          "id": "v2-bein-3645",
-          "role": "primary",
-          "kind": "hls",
-          "profile": "hls-direct-v1",
-          "url": "https://mist-v2.korazero.com/hls/iptv-3645/index.m3u8",
-          "contentKey": "match:espn-eng.1-401878736",
-          "status": "operator",
-          "verifiedAt": "2026-12-26T06:39:13.516Z",
-          "expiresAt": "2026-12-27T15:45:00.000Z",
-          "label": "beIN Sports 1 · V2 Vega",
-          "note": "Published broadcaster binding: beIN SPORTS 1 HD"
-        }
-      ]
-    },
-    {
-      "matchId": "espn-eng.1-401878735",
-      "teams": [
-        [
-          "Crystal Palace"
-        ],
-        [
-          "Arsenal"
-        ]
-      ],
-      "contentKey": "match:espn-eng.1-401878735",
-      "kickoffUtc": "2026-12-27T18:00:00.000Z",
-      "status": "operator",
-      "verifiedAt": "2026-12-26T06:39:13.516Z",
-      "expiresAt": "2026-12-27T20:45:00.000Z",
-      "generatedBy": "v2-bein-qualifiers",
-      "policy": {
-        "sameContentOnly": true,
-        "allowAutoHeal": false,
-        "allowUnverifiedFallback": false,
-        "allowLegacy": false
-      },
-      "sources": [
-        {
-          "id": "v2-bein-3645",
-          "role": "primary",
-          "kind": "hls",
-          "profile": "hls-direct-v1",
-          "url": "https://mist-v2.korazero.com/hls/iptv-3645/index.m3u8",
-          "contentKey": "match:espn-eng.1-401878735",
-          "status": "operator",
-          "verifiedAt": "2026-12-26T06:39:13.516Z",
-          "expiresAt": "2026-12-27T20:45:00.000Z",
-          "label": "beIN Sports 1 · V2 Vega",
-          "note": "Published broadcaster binding: beIN SPORTS 1 HD"
-        }
-      ]
-    },
-    {
       "matchId": "espn-eng.1-401879190",
       "teams": [
         [
@@ -1504,6 +1428,82 @@
       ]
     },
     {
+      "matchId": "espn-eng.1-401879191",
+      "teams": [
+        [
+          "Fulham"
+        ],
+        [
+          "Arsenal"
+        ]
+      ],
+      "contentKey": "match:espn-eng.1-401879191",
+      "kickoffUtc": "2026-12-30T19:30Z",
+      "status": "operator",
+      "verifiedAt": "2026-12-27T22:39:15.453Z",
+      "expiresAt": "2026-12-30T22:15:00.000Z",
+      "generatedBy": "v2-bein-qualifiers",
+      "policy": {
+        "sameContentOnly": true,
+        "allowAutoHeal": false,
+        "allowUnverifiedFallback": false,
+        "allowLegacy": false
+      },
+      "sources": [
+        {
+          "id": "v2-bein-3645",
+          "role": "primary",
+          "kind": "hls",
+          "profile": "hls-direct-v1",
+          "url": "https://mist-v2.korazero.com/hls/iptv-3645/index.m3u8",
+          "contentKey": "match:espn-eng.1-401879191",
+          "status": "operator",
+          "verifiedAt": "2026-12-27T22:39:15.453Z",
+          "expiresAt": "2026-12-30T22:15:00.000Z",
+          "label": "beIN Sports 1 · V2 Vega",
+          "note": "Published broadcaster binding: beIN SPORTS 1"
+        }
+      ]
+    },
+    {
+      "matchId": "espn-eng.1-401879187",
+      "teams": [
+        [
+          "Newcastle United"
+        ],
+        [
+          "Nottingham Forest"
+        ]
+      ],
+      "contentKey": "match:espn-eng.1-401879187",
+      "kickoffUtc": "2026-12-30T19:30Z",
+      "status": "operator",
+      "verifiedAt": "2026-12-27T22:39:15.453Z",
+      "expiresAt": "2026-12-30T22:15:00.000Z",
+      "generatedBy": "v2-bein-qualifiers",
+      "policy": {
+        "sameContentOnly": true,
+        "allowAutoHeal": false,
+        "allowUnverifiedFallback": false,
+        "allowLegacy": false
+      },
+      "sources": [
+        {
+          "id": "v2-bein-3651",
+          "role": "primary",
+          "kind": "hls",
+          "profile": "hls-direct-v1",
+          "url": "https://mist-v2.korazero.com/hls/iptv-3651/index.m3u8",
+          "contentKey": "match:espn-eng.1-401879187",
+          "status": "operator",
+          "verifiedAt": "2026-12-27T22:39:15.453Z",
+          "expiresAt": "2026-12-30T22:15:00.000Z",
+          "label": "beIN Sports 5 · V2 Vega",
+          "note": "Published broadcaster binding: beIN SPORTS 5"
+        }
+      ]
+    },
+    {
       "matchId": "espn-eng.1-401879194",
       "teams": [
         [
@@ -1542,75 +1542,6 @@
       ]
     },
     {
-      "matchId": "espn-eng.1-401879195",
-      "teams": [
-        [
-          "Manchester United"
-        ],
-        [
-          "Nottingham Forest"
-        ]
-      ],
-      "contentKey": "match:espn-eng.1-401879195",
-      "kickoffUtc": "2026-12-27T16:30Z",
-      "expiresAt": "2026-12-27T19:15:00.000Z",
-      "generatedBy": "v2-bein-qualifiers",
-      "status": "pending",
-      "policy": {
-        "sameContentOnly": true,
-        "allowAutoHeal": false,
-        "allowUnverifiedFallback": false,
-        "allowLegacy": false
-      },
-      "sources": []
-    },
-    {
-      "matchId": "espn-eng.1-401879191",
-      "teams": [
-        [
-          "Fulham"
-        ],
-        [
-          "Arsenal"
-        ]
-      ],
-      "contentKey": "match:espn-eng.1-401879191",
-      "kickoffUtc": "2026-12-30T19:30Z",
-      "expiresAt": "2026-12-30T22:15:00.000Z",
-      "generatedBy": "v2-bein-qualifiers",
-      "status": "pending",
-      "policy": {
-        "sameContentOnly": true,
-        "allowAutoHeal": false,
-        "allowUnverifiedFallback": false,
-        "allowLegacy": false
-      },
-      "sources": []
-    },
-    {
-      "matchId": "espn-eng.1-401879187",
-      "teams": [
-        [
-          "Newcastle United"
-        ],
-        [
-          "Nottingham Forest"
-        ]
-      ],
-      "contentKey": "match:espn-eng.1-401879187",
-      "kickoffUtc": "2026-12-30T19:30Z",
-      "expiresAt": "2026-12-30T22:15:00.000Z",
-      "generatedBy": "v2-bein-qualifiers",
-      "status": "pending",
-      "policy": {
-        "sameContentOnly": true,
-        "allowAutoHeal": false,
-        "allowUnverifiedFallback": false,
-        "allowLegacy": false
-      },
-      "sources": []
-    },
-    {
       "matchId": "espn-eng.1-401879189",
       "teams": [
         [
@@ -1622,16 +1553,31 @@
       ],
       "contentKey": "match:espn-eng.1-401879189",
       "kickoffUtc": "2026-12-30T20:15Z",
+      "status": "operator",
+      "verifiedAt": "2026-12-27T22:39:15.453Z",
       "expiresAt": "2026-12-30T23:00:00.000Z",
       "generatedBy": "v2-bein-qualifiers",
-      "status": "pending",
       "policy": {
         "sameContentOnly": true,
         "allowAutoHeal": false,
         "allowUnverifiedFallback": false,
         "allowLegacy": false
       },
-      "sources": []
+      "sources": [
+        {
+          "id": "v2-bein-3653",
+          "role": "primary",
+          "kind": "hls",
+          "profile": "hls-direct-v1",
+          "url": "https://mist-v2.korazero.com/hls/iptv-3653/index.m3u8",
+          "contentKey": "match:espn-eng.1-401879189",
+          "status": "operator",
+          "verifiedAt": "2026-12-27T22:39:15.453Z",
+          "expiresAt": "2026-12-30T23:00:00.000Z",
+          "label": "beIN Sports 3 · V2 Vega",
+          "note": "Published broadcaster binding: beIN SPORTS 3"
+        }
+      ]
     }
   ]
 }

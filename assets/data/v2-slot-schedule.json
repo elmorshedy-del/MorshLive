@@ -1,40 +1,12 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-26T22:25:17.634Z",
+  "generatedAt": "2026-12-27T22:39:15.462Z",
   "capacity": 2,
   "slots": [
     "a",
     "b"
   ],
   "entries": [
-    {
-      "slot": "a",
-      "matchId": "espn-eng.1-401878736",
-      "streamId": "3645",
-      "channelId": "iptv-3645",
-      "startAt": "2026-12-27T12:45:00.000Z",
-      "endAt": "2026-12-27T15:00:00.000Z",
-      "score": 70,
-      "reasons": [
-        "competition:epl+40",
-        "tier1:Chelsea+30"
-      ],
-      "pinned": false
-    },
-    {
-      "slot": "a",
-      "matchId": "espn-eng.1-401878735",
-      "streamId": "3645",
-      "channelId": "iptv-3645",
-      "startAt": "2026-12-27T17:45:00.000Z",
-      "endAt": "2026-12-27T20:00:00.000Z",
-      "score": 70,
-      "reasons": [
-        "competition:epl+40",
-        "tier1:Arsenal+30"
-      ],
-      "pinned": false
-    },
     {
       "slot": "a",
       "matchId": "espn-eng.1-401879192",
@@ -118,6 +90,36 @@
       "matchId": "espn-eng.1-401879193",
       "streamId": "3650",
       "score": 40,
+      "reason": "outranked",
+      "by": [
+        "espn-eng.1-401879188",
+        "espn-eng.1-401879194"
+      ]
+    },
+    {
+      "matchId": "espn-eng.1-401879187",
+      "streamId": "3651",
+      "score": 55,
+      "reason": "outranked",
+      "by": [
+        "espn-eng.1-401879188",
+        "espn-eng.1-401879194"
+      ]
+    },
+    {
+      "matchId": "espn-eng.1-401879191",
+      "streamId": "3645",
+      "score": 70,
+      "reason": "outranked",
+      "by": [
+        "espn-eng.1-401879188",
+        "espn-eng.1-401879194"
+      ]
+    },
+    {
+      "matchId": "espn-eng.1-401879189",
+      "streamId": "3653",
+      "score": 70,
       "reason": "outranked",
       "by": [
         "espn-eng.1-401879188",

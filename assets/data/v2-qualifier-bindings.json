@@ -1,45 +1,13 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-26T22:25:17.625Z",
+  "generatedAt": "2026-12-27T22:39:15.453Z",
   "window": {
-    "start": "2026-12-27",
-    "end": "2026-12-30"
+    "start": "2026-12-28",
+    "end": "2026-12-31"
   },
   "source": "filgoal+goal-fallback",
   "variant": "Vega",
   "bindings": [
-    {
-      "matchId": "espn-eng.1-401878736",
-      "home": "Coventry City",
-      "away": "Chelsea",
-      "kickoffUtc": "2026-12-27T14:00Z",
-      "competition": "epl",
-      "broadcastChannelId": "bein-sports-1",
-      "channel": "beIN Sports 1",
-      "playbackChannelId": "v2-bein-sports-1",
-      "streamId": "3645",
-      "observedLabel": "beIN SPORTS 1 HD",
-      "sourceHref": "/matches/377095/مباراة-كوفنتري-سيتي-تشيلسي-في-الدوري-الإنجليزي-الممتاز",
-      "expiresAt": "2026-12-27T15:45:00.000Z",
-      "broadcastKickoffUtc": "2026-12-27T13:00:00.000Z",
-      "kickoffDifferenceMinutes": -60
-    },
-    {
-      "matchId": "espn-eng.1-401878735",
-      "home": "Crystal Palace",
-      "away": "Arsenal",
-      "kickoffUtc": "2026-12-27T19:00Z",
-      "competition": "epl",
-      "broadcastChannelId": "bein-sports-1",
-      "channel": "beIN Sports 1",
-      "playbackChannelId": "v2-bein-sports-1",
-      "streamId": "3645",
-      "observedLabel": "beIN SPORTS 1 HD",
-      "sourceHref": "/matches/377096/مباراة-كريستال-بالاس-أرسنال-في-الدوري-الإنجليزي-الممتاز",
-      "expiresAt": "2026-12-27T20:45:00.000Z",
-      "broadcastKickoffUtc": "2026-12-27T18:00:00.000Z",
-      "kickoffDifferenceMinutes": -60
-    },
     {
       "matchId": "espn-eng.1-401879190",
       "home": "Hull City",
@@ -135,6 +103,34 @@
       "kickoffDifferenceMinutes": -60
     },
     {
+      "matchId": "espn-eng.1-401879191",
+      "home": "Fulham",
+      "away": "Arsenal",
+      "kickoffUtc": "2026-12-30T19:30Z",
+      "competition": "epl",
+      "broadcastChannelId": "bein-sports-1",
+      "channel": "beIN Sports 1",
+      "playbackChannelId": "v2-bein-sports-1",
+      "streamId": "3645",
+      "observedLabel": "beIN SPORTS 1",
+      "sourceHref": "https://www.goal.com/ar-sa/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9/x/qZkV8i-5zFQYqn_NtJVme",
+      "expiresAt": "2026-12-30T22:15:00.000Z"
+    },
+    {
+      "matchId": "espn-eng.1-401879187",
+      "home": "Newcastle United",
+      "away": "Nottingham Forest",
+      "kickoffUtc": "2026-12-30T19:30Z",
+      "competition": "epl",
+      "broadcastChannelId": "bein-sports-5",
+      "channel": "beIN Sports 5",
+      "playbackChannelId": "v2-bein-sports-5",
+      "streamId": "3651",
+      "observedLabel": "beIN SPORTS 5",
+      "sourceHref": "https://www.goal.com/ar-sa/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9/x/y-09OOmv2F9bosd-kjNVC",
+      "expiresAt": "2026-12-30T22:15:00.000Z"
+    },
+    {
       "matchId": "espn-eng.1-401879194",
       "home": "Aston Villa",
       "away": "Liverpool",
@@ -149,6 +145,20 @@
       "expiresAt": "2026-12-30T22:00:00.000Z",
       "broadcastKickoffUtc": "2026-12-30T19:15:00.000Z",
       "kickoffDifferenceMinutes": -60
+    },
+    {
+      "matchId": "espn-eng.1-401879189",
+      "home": "Ipswich Town",
+      "away": "Chelsea",
+      "kickoffUtc": "2026-12-30T20:15Z",
+      "competition": "epl",
+      "broadcastChannelId": "bein-sports-3",
+      "channel": "beIN Sports 3",
+      "playbackChannelId": "v2-bein-sports-3",
+      "streamId": "3653",
+      "observedLabel": "beIN SPORTS 3",
+      "sourceHref": "https://www.goal.com/ar-sa/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9/x/7BiYLOOUGU1ohLtQdUknP",
+      "expiresAt": "2026-12-30T23:00:00.000Z"
     }
   ]
 }
