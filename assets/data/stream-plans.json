@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T22:39:15.453Z",
+  "updatedAt": "2026-12-28T22:58:43.810Z",
   "plans": [
     {
       "matchId": "espn-eng.1-401879298",
@@ -1578,6 +1578,29 @@
           "note": "Published broadcaster binding: beIN SPORTS 3"
         }
       ]
+    },
+    {
+      "matchId": "espn-eng.1-401879182",
+      "teams": [
+        [
+          "Leeds United"
+        ],
+        [
+          "Everton"
+        ]
+      ],
+      "contentKey": "match:espn-eng.1-401879182",
+      "kickoffUtc": "2027-01-01T20:00Z",
+      "expiresAt": "2027-01-01T22:45:00.000Z",
+      "generatedBy": "v2-bein-qualifiers",
+      "status": "pending",
+      "policy": {
+        "sameContentOnly": true,
+        "allowAutoHeal": false,
+        "allowUnverifiedFallback": false,
+        "allowLegacy": false
+      },
+      "sources": []
     }
   ]
 }
