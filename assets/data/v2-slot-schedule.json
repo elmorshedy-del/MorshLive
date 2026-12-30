@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-30T07:16:53.481Z",
+  "generatedAt": "2026-12-30T19:54:21.950Z",
   "capacity": 2,
   "slots": [
     "a",
@@ -46,6 +46,89 @@
       "score": 40,
       "reasons": [
         "competition:epl+40"
+      ],
+      "pinned": false
+    },
+    {
+      "slot": "a",
+      "matchId": "espn-eng.1-401878728",
+      "streamId": "3645",
+      "channelId": "iptv-3645",
+      "startAt": "2027-01-02T12:15:00.000Z",
+      "endAt": "2027-01-02T14:30:00.000Z",
+      "score": 70,
+      "reasons": [
+        "competition:epl+40",
+        "tier1:Manchester United+30"
+      ],
+      "pinned": false
+    },
+    {
+      "slot": "a",
+      "matchId": "espn-eng.1-401879181",
+      "streamId": "3644",
+      "channelId": "iptv-3644",
+      "startAt": "2027-01-02T14:45:00.000Z",
+      "endAt": "2027-01-02T17:00:00.000Z",
+      "score": 70,
+      "reasons": [
+        "competition:epl+40",
+        "tier1:Liverpool+30"
+      ],
+      "pinned": false
+    },
+    {
+      "slot": "b",
+      "matchId": "espn-eng.1-401879185",
+      "streamId": "3645",
+      "channelId": "iptv-3645",
+      "startAt": "2027-01-02T14:45:00.000Z",
+      "endAt": "2027-01-02T17:00:00.000Z",
+      "score": 70,
+      "reasons": [
+        "competition:epl+40",
+        "tier1:Arsenal+30"
+      ],
+      "pinned": false
+    },
+    {
+      "slot": "a",
+      "matchId": "espn-eng.1-401878729",
+      "streamId": "3645",
+      "channelId": "iptv-3645",
+      "startAt": "2027-01-02T17:15:00.000Z",
+      "endAt": "2027-01-02T19:30:00.000Z",
+      "score": 55,
+      "reasons": [
+        "competition:epl+40",
+        "tier2:Aston Villa+15"
+      ],
+      "pinned": false
+    },
+    {
+      "slot": "b",
+      "matchId": "espn-esp.1-401882748",
+      "streamId": "3653",
+      "channelId": "iptv-3653",
+      "startAt": "2027-01-02T17:15:00.000Z",
+      "endAt": "2027-01-02T19:30:00.000Z",
+      "score": 40,
+      "reasons": [
+        "competition:laliga+40"
+      ],
+      "pinned": false
+    },
+    {
+      "slot": "a",
+      "matchId": "espn-esp.1-401882754",
+      "streamId": "3645",
+      "channelId": "iptv-3645",
+      "startAt": "2027-01-02T19:45:00.000Z",
+      "endAt": "2027-01-02T22:00:00.000Z",
+      "score": 70,
+      "reasons": [
+        "competition:laliga+40",
+        "tier1:Barcelona+30"
       ],
       "pinned": false
     }
@@ -99,6 +182,57 @@
       "by": [
         "espn-eng.1-401879188",
         "espn-eng.1-401879194"
+      ]
+    },
+    {
+      "matchId": "espn-esp.1-401882750",
+      "streamId": "3653",
+      "score": 55,
+      "reason": "outranked",
+      "by": [
+        "espn-eng.1-401878728",
+        "espn-eng.1-401879181",
+        "espn-eng.1-401879185"
+      ]
+    },
+    {
+      "matchId": "espn-eng.1-401879178",
+      "streamId": "3651",
+      "score": 40,
+      "reason": "outranked",
+      "by": [
+        "espn-eng.1-401879181",
+        "espn-eng.1-401879185"
+      ]
+    },
+    {
+      "matchId": "espn-eng.1-401879179",
+      "streamId": "3650",
+      "score": 40,
+      "reason": "outranked",
+      "by": [
+        "espn-eng.1-401879181",
+        "espn-eng.1-401879185"
+      ]
+    },
+    {
+      "matchId": "espn-eng.1-401879184",
+      "streamId": "3652",
+      "score": 40,
+      "reason": "outranked",
+      "by": [
+        "espn-eng.1-401879181",
+        "espn-eng.1-401879185"
+      ]
+    },
+    {
+      "matchId": "espn-esp.1-401882753",
+      "streamId": "3653",
+      "score": 40,
+      "reason": "outranked",
+      "by": [
+        "espn-eng.1-401879181",
+        "espn-eng.1-401879185"
       ]
     }
   ]
