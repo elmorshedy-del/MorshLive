@@ -1112,6 +1112,48 @@
         "confidence": "network"
       },
       "locked": false
+    },
+    {
+      "key": "alfayha~neomsc",
+      "home": "Al Fayha",
+      "away": "Neom SC",
+      "commentators": [],
+      "channel": "ثمانية",
+      "broadcast": {
+        "provider": "thmanyah",
+        "channelId": "thmanyah",
+        "source": "spl-rights-holder",
+        "confidence": "network"
+      },
+      "locked": false
+    },
+    {
+      "key": "alittihad~alkholood",
+      "home": "Al Kholood",
+      "away": "Al Ittihad",
+      "commentators": [],
+      "channel": "ثمانية",
+      "broadcast": {
+        "provider": "thmanyah",
+        "channelId": "thmanyah",
+        "source": "spl-rights-holder",
+        "confidence": "network"
+      },
+      "locked": false
+    },
+    {
+      "key": "alfateh~alnassr",
+      "home": "Al Fateh",
+      "away": "Al Nassr",
+      "commentators": [],
+      "channel": "ثمانية",
+      "broadcast": {
+        "provider": "thmanyah",
+        "channelId": "thmanyah",
+        "source": "spl-rights-holder",
+        "confidence": "network"
+      },
+      "locked": false
     }
   ],
   "highlightsIndex": [
@@ -11451,7 +11493,7 @@
     }
   ],
   "broadcastSource": "espn-ksa.1 + livefootballtv + thmanyah-rights",
-  "broadcastUpdatedAt": "2026-12-26T01:08:00.714Z",
+  "broadcastUpdatedAt": "2026-12-30T21:18:43.392Z",
   "broadcastIndex": [
     {
       "id": "espn-ksa.1-401900844",
@@ -11587,6 +11629,54 @@
       "home": "Al Qadsiah",
       "away": "Al Khaleej",
       "kickoffUtc": "2027-01-02T16:30Z",
+      "leagueSlug": "ksa.1",
+      "channel": "ثمانية",
+      "broadcast": {
+        "provider": "thmanyah",
+        "channelId": "thmanyah",
+        "source": "spl-rights-holder",
+        "confidence": "network"
+      },
+      "commentators": []
+    },
+    {
+      "id": "espn-ksa.1-401900835",
+      "key": "alfayha~neomsc",
+      "home": "Al Fayha",
+      "away": "Neom SC",
+      "kickoffUtc": "2027-01-07T13:35Z",
+      "leagueSlug": "ksa.1",
+      "channel": "ثمانية",
+      "broadcast": {
+        "provider": "thmanyah",
+        "channelId": "thmanyah",
+        "source": "spl-rights-holder",
+        "confidence": "network"
+      },
+      "commentators": []
+    },
+    {
+      "id": "espn-ksa.1-401900833",
+      "key": "alittihad~alkholood",
+      "home": "Al Kholood",
+      "away": "Al Ittihad",
+      "kickoffUtc": "2027-01-07T15:10Z",
+      "leagueSlug": "ksa.1",
+      "channel": "ثمانية",
+      "broadcast": {
+        "provider": "thmanyah",
+        "channelId": "thmanyah",
+        "source": "spl-rights-holder",
+        "confidence": "network"
+      },
+      "commentators": []
+    },
+    {
+      "id": "espn-ksa.1-401900836",
+      "key": "alfateh~alnassr",
+      "home": "Al Fateh",
+      "away": "Al Nassr",
+      "kickoffUtc": "2027-01-07T16:30Z",
       "leagueSlug": "ksa.1",
       "channel": "ثمانية",
       "broadcast": {
