@@ -11034,12 +11034,8 @@
       "leagueSlug": "eng.1",
       "competition": "epl",
       "venue": "Old Trafford · Manchester · England",
-      "channel": "beIN Sports 4",
-      "channelId": "bein-sports-4",
       "commentator": null,
-      "source": "espn",
-      "channelSource": "v2-bein-qualifiers",
-      "channelExpiresAt": "2026-12-30T21:15:00.000Z"
+      "source": "espn"
     },
     {
       "id": "espn-eng.1-401878730",
@@ -11059,12 +11055,8 @@
       "leagueSlug": "eng.1",
       "competition": "epl",
       "venue": "Coventry Building Society Arena · Coventry · England",
-      "channel": "beIN Sports 7",
-      "channelId": "bein-sports-7",
       "commentator": null,
-      "source": "espn",
-      "channelSource": "v2-bein-qualifiers",
-      "channelExpiresAt": "2026-12-30T21:15:00.000Z"
+      "source": "espn"
     },
     {
       "id": "espn-eng.1-401879193",
@@ -11084,12 +11076,8 @@
       "leagueSlug": "eng.1",
       "competition": "epl",
       "venue": "Selhurst Park · London · England",
-      "channel": "beIN Sports 6",
-      "channelId": "bein-sports-6",
       "commentator": null,
-      "source": "espn",
-      "channelSource": "v2-bein-qualifiers",
-      "channelExpiresAt": "2026-12-30T21:15:00.000Z"
+      "source": "espn"
     },
     {
       "id": "espn-eng.1-401879194",
@@ -11109,12 +11097,8 @@
       "leagueSlug": "eng.1",
       "competition": "epl",
       "venue": "Villa Park · Birmingham · England",
-      "channel": "beIN Sports 2",
-      "channelId": "bein-sports-2",
       "commentator": null,
-      "source": "espn",
-      "channelSource": "v2-bein-qualifiers",
-      "channelExpiresAt": "2026-12-30T22:00:00.000Z"
+      "source": "espn"
     },
     {
       "id": "espn-eng.1-401879191",
@@ -11134,12 +11118,8 @@
       "leagueSlug": "eng.1",
       "competition": "epl",
       "venue": "Craven Cottage · London · England",
-      "channel": "beIN Sports 1",
-      "channelId": "bein-sports-1",
       "commentator": null,
-      "source": "espn",
-      "channelSource": "v2-bein-qualifiers",
-      "channelExpiresAt": "2026-12-30T22:15:00.000Z"
+      "source": "espn"
     },
     {
       "id": "espn-eng.1-401879187",
@@ -11159,12 +11139,8 @@
       "leagueSlug": "eng.1",
       "competition": "epl",
       "venue": "St. James' Park · Newcastle-upon-Tyne · England",
-      "channel": "beIN Sports 5",
-      "channelId": "bein-sports-5",
       "commentator": null,
-      "source": "espn",
-      "channelSource": "v2-bein-qualifiers",
-      "channelExpiresAt": "2026-12-30T22:15:00.000Z"
+      "source": "espn"
     },
     {
       "id": "espn-eng.1-401879189",
@@ -11184,12 +11160,8 @@
       "leagueSlug": "eng.1",
       "competition": "epl",
       "venue": "Portman Road · Ipswich · England",
-      "channel": "beIN Sports 3",
-      "channelId": "bein-sports-3",
       "commentator": null,
-      "source": "espn",
-      "channelSource": "v2-bein-qualifiers",
-      "channelExpiresAt": "2026-12-30T23:00:00.000Z"
+      "source": "espn"
     },
     {
       "id": "espn-eng.1-401879182",
