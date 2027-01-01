@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T07:21:25.107Z",
+  "updatedAt": "2027-01-01T07:38:56.683Z",
   "plans": [
     {
       "matchId": "espn-eng.1-401879298",
@@ -1656,52 +1656,6 @@
       ]
     },
     {
-      "matchId": "espn-eng.1-401879183",
-      "teams": [
-        [
-          "Chelsea"
-        ],
-        [
-          "Newcastle United"
-        ]
-      ],
-      "contentKey": "match:espn-eng.1-401879183",
-      "kickoffUtc": "2027-01-03T14:00Z",
-      "expiresAt": "2027-01-03T16:45:00.000Z",
-      "generatedBy": "v2-bein-qualifiers",
-      "status": "pending",
-      "policy": {
-        "sameContentOnly": true,
-        "allowAutoHeal": false,
-        "allowUnverifiedFallback": false,
-        "allowLegacy": false
-      },
-      "sources": []
-    },
-    {
-      "matchId": "espn-eng.1-401879180",
-      "teams": [
-        [
-          "Manchester City"
-        ],
-        [
-          "Tottenham Hotspur"
-        ]
-      ],
-      "contentKey": "match:espn-eng.1-401879180",
-      "kickoffUtc": "2027-01-03T16:30Z",
-      "expiresAt": "2027-01-03T19:15:00.000Z",
-      "generatedBy": "v2-bein-qualifiers",
-      "status": "pending",
-      "policy": {
-        "sameContentOnly": true,
-        "allowAutoHeal": false,
-        "allowUnverifiedFallback": false,
-        "allowLegacy": false
-      },
-      "sources": []
-    },
-    {
       "matchId": "espn-esp.1-401882747",
       "teams": [
         [
@@ -1713,16 +1667,69 @@
       ],
       "contentKey": "match:espn-esp.1-401882747",
       "kickoffUtc": "2027-01-03T13:00Z",
+      "status": "operator",
+      "verifiedAt": "2027-01-01T07:38:56.683Z",
       "expiresAt": "2027-01-03T15:45:00.000Z",
       "generatedBy": "v2-bein-qualifiers",
-      "status": "pending",
       "policy": {
         "sameContentOnly": true,
         "allowAutoHeal": false,
         "allowUnverifiedFallback": false,
         "allowLegacy": false
       },
-      "sources": []
+      "sources": [
+        {
+          "id": "v2-bein-3653",
+          "role": "primary",
+          "kind": "hls",
+          "profile": "hls-direct-v1",
+          "url": "https://mist-v2.korazero.com/hls/iptv-3653/index.m3u8",
+          "contentKey": "match:espn-esp.1-401882747",
+          "status": "operator",
+          "verifiedAt": "2027-01-01T07:38:56.683Z",
+          "expiresAt": "2027-01-03T15:45:00.000Z",
+          "label": "beIN Sports 3 · V2 Vega",
+          "note": "Published broadcaster binding: beIN SPORTS 3"
+        }
+      ]
+    },
+    {
+      "matchId": "espn-eng.1-401879183",
+      "teams": [
+        [
+          "Chelsea"
+        ],
+        [
+          "Newcastle United"
+        ]
+      ],
+      "contentKey": "match:espn-eng.1-401879183",
+      "kickoffUtc": "2027-01-03T14:00Z",
+      "status": "operator",
+      "verifiedAt": "2027-01-01T07:38:56.683Z",
+      "expiresAt": "2027-01-03T16:00:00.000Z",
+      "generatedBy": "v2-bein-qualifiers",
+      "policy": {
+        "sameContentOnly": true,
+        "allowAutoHeal": false,
+        "allowUnverifiedFallback": false,
+        "allowLegacy": false
+      },
+      "sources": [
+        {
+          "id": "v2-bein-3645",
+          "role": "primary",
+          "kind": "hls",
+          "profile": "hls-direct-v1",
+          "url": "https://mist-v2.korazero.com/hls/iptv-3645/index.m3u8",
+          "contentKey": "match:espn-eng.1-401879183",
+          "status": "operator",
+          "verifiedAt": "2027-01-01T07:38:56.683Z",
+          "expiresAt": "2027-01-03T16:00:00.000Z",
+          "label": "beIN Sports 1 · V2 Vega",
+          "note": "Published broadcaster binding: beIN SPORTS 1"
+        }
+      ]
     },
     {
       "matchId": "espn-esp.1-401882749",
@@ -1736,16 +1743,69 @@
       ],
       "contentKey": "match:espn-esp.1-401882749",
       "kickoffUtc": "2027-01-03T15:15Z",
+      "status": "operator",
+      "verifiedAt": "2027-01-01T07:38:56.683Z",
       "expiresAt": "2027-01-03T18:00:00.000Z",
       "generatedBy": "v2-bein-qualifiers",
-      "status": "pending",
       "policy": {
         "sameContentOnly": true,
         "allowAutoHeal": false,
         "allowUnverifiedFallback": false,
         "allowLegacy": false
       },
-      "sources": []
+      "sources": [
+        {
+          "id": "v2-bein-3644",
+          "role": "primary",
+          "kind": "hls",
+          "profile": "hls-direct-v1",
+          "url": "https://mist-v2.korazero.com/hls/iptv-3644/index.m3u8",
+          "contentKey": "match:espn-esp.1-401882749",
+          "status": "operator",
+          "verifiedAt": "2027-01-01T07:38:56.683Z",
+          "expiresAt": "2027-01-03T18:00:00.000Z",
+          "label": "beIN Sports 2 · V2 Vega",
+          "note": "Published broadcaster binding: beIN SPORTS 2"
+        }
+      ]
+    },
+    {
+      "matchId": "espn-eng.1-401879180",
+      "teams": [
+        [
+          "Manchester City"
+        ],
+        [
+          "Tottenham Hotspur"
+        ]
+      ],
+      "contentKey": "match:espn-eng.1-401879180",
+      "kickoffUtc": "2027-01-03T16:30Z",
+      "status": "operator",
+      "verifiedAt": "2027-01-01T07:38:56.683Z",
+      "expiresAt": "2027-01-03T19:15:00.000Z",
+      "generatedBy": "v2-bein-qualifiers",
+      "policy": {
+        "sameContentOnly": true,
+        "allowAutoHeal": false,
+        "allowUnverifiedFallback": false,
+        "allowLegacy": false
+      },
+      "sources": [
+        {
+          "id": "v2-bein-3645",
+          "role": "primary",
+          "kind": "hls",
+          "profile": "hls-direct-v1",
+          "url": "https://mist-v2.korazero.com/hls/iptv-3645/index.m3u8",
+          "contentKey": "match:espn-eng.1-401879180",
+          "status": "operator",
+          "verifiedAt": "2027-01-01T07:38:56.683Z",
+          "expiresAt": "2027-01-03T19:15:00.000Z",
+          "label": "beIN Sports 1 · V2 Vega",
+          "note": "Published broadcaster binding: beIN SPORTS 1"
+        }
+      ]
     },
     {
       "matchId": "espn-esp.1-401882752",
@@ -1759,16 +1819,31 @@
       ],
       "contentKey": "match:espn-esp.1-401882752",
       "kickoffUtc": "2027-01-03T17:30Z",
-      "expiresAt": "2027-01-03T20:15:00.000Z",
+      "status": "operator",
+      "verifiedAt": "2027-01-01T07:38:56.683Z",
+      "expiresAt": "2027-01-03T19:30:00.000Z",
       "generatedBy": "v2-bein-qualifiers",
-      "status": "pending",
       "policy": {
         "sameContentOnly": true,
         "allowAutoHeal": false,
         "allowUnverifiedFallback": false,
         "allowLegacy": false
       },
-      "sources": []
+      "sources": [
+        {
+          "id": "v2-bein-3653",
+          "role": "primary",
+          "kind": "hls",
+          "profile": "hls-direct-v1",
+          "url": "https://mist-v2.korazero.com/hls/iptv-3653/index.m3u8",
+          "contentKey": "match:espn-esp.1-401882752",
+          "status": "operator",
+          "verifiedAt": "2027-01-01T07:38:56.683Z",
+          "expiresAt": "2027-01-03T19:30:00.000Z",
+          "label": "beIN Sports 3 · V2 Vega",
+          "note": "Published broadcaster binding: beIN SPORTS 3"
+        }
+      ]
     },
     {
       "matchId": "espn-esp.1-401882751",
@@ -1782,39 +1857,31 @@
       ],
       "contentKey": "match:espn-esp.1-401882751",
       "kickoffUtc": "2027-01-03T17:30Z",
+      "status": "operator",
+      "verifiedAt": "2027-01-01T07:38:56.683Z",
       "expiresAt": "2027-01-03T20:15:00.000Z",
       "generatedBy": "v2-bein-qualifiers",
-      "status": "pending",
       "policy": {
         "sameContentOnly": true,
         "allowAutoHeal": false,
         "allowUnverifiedFallback": false,
         "allowLegacy": false
       },
-      "sources": []
-    },
-    {
-      "matchId": "espn-esp.1-401882755",
-      "teams": [
-        [
-          "Celta Vigo"
-        ],
-        [
-          "Deportivo"
-        ]
-      ],
-      "contentKey": "match:espn-esp.1-401882755",
-      "kickoffUtc": "2027-01-03T20:00Z",
-      "expiresAt": "2027-01-03T22:45:00.000Z",
-      "generatedBy": "v2-bein-qualifiers",
-      "status": "pending",
-      "policy": {
-        "sameContentOnly": true,
-        "allowAutoHeal": false,
-        "allowUnverifiedFallback": false,
-        "allowLegacy": false
-      },
-      "sources": []
+      "sources": [
+        {
+          "id": "v2-bein-3650",
+          "role": "primary",
+          "kind": "hls",
+          "profile": "hls-direct-v1",
+          "url": "https://mist-v2.korazero.com/hls/iptv-3650/index.m3u8",
+          "contentKey": "match:espn-esp.1-401882751",
+          "status": "operator",
+          "verifiedAt": "2027-01-01T07:38:56.683Z",
+          "expiresAt": "2027-01-03T20:15:00.000Z",
+          "label": "beIN Sports 6 · V2 Vega",
+          "note": "Published broadcaster binding: beIN SPORTS 6"
+        }
+      ]
     },
     {
       "matchId": "espn-fra.1-401876359",
@@ -1828,7 +1895,83 @@
       ],
       "contentKey": "match:espn-fra.1-401876359",
       "kickoffUtc": "2027-01-03T19:45Z",
+      "status": "operator",
+      "verifiedAt": "2027-01-01T07:38:56.683Z",
       "expiresAt": "2027-01-03T22:30:00.000Z",
+      "generatedBy": "v2-bein-qualifiers",
+      "policy": {
+        "sameContentOnly": true,
+        "allowAutoHeal": false,
+        "allowUnverifiedFallback": false,
+        "allowLegacy": false
+      },
+      "sources": [
+        {
+          "id": "v2-bein-3645",
+          "role": "primary",
+          "kind": "hls",
+          "profile": "hls-direct-v1",
+          "url": "https://mist-v2.korazero.com/hls/iptv-3645/index.m3u8",
+          "contentKey": "match:espn-fra.1-401876359",
+          "status": "operator",
+          "verifiedAt": "2027-01-01T07:38:56.683Z",
+          "expiresAt": "2027-01-03T22:30:00.000Z",
+          "label": "beIN Sports 1 · V2 Vega",
+          "note": "Published broadcaster binding: beIN SPORTS 1"
+        }
+      ]
+    },
+    {
+      "matchId": "espn-esp.1-401882755",
+      "teams": [
+        [
+          "Celta Vigo"
+        ],
+        [
+          "Deportivo"
+        ]
+      ],
+      "contentKey": "match:espn-esp.1-401882755",
+      "kickoffUtc": "2027-01-03T20:00Z",
+      "status": "operator",
+      "verifiedAt": "2027-01-01T07:38:56.683Z",
+      "expiresAt": "2027-01-03T22:45:00.000Z",
+      "generatedBy": "v2-bein-qualifiers",
+      "policy": {
+        "sameContentOnly": true,
+        "allowAutoHeal": false,
+        "allowUnverifiedFallback": false,
+        "allowLegacy": false
+      },
+      "sources": [
+        {
+          "id": "v2-bein-3653",
+          "role": "primary",
+          "kind": "hls",
+          "profile": "hls-direct-v1",
+          "url": "https://mist-v2.korazero.com/hls/iptv-3653/index.m3u8",
+          "contentKey": "match:espn-esp.1-401882755",
+          "status": "operator",
+          "verifiedAt": "2027-01-01T07:38:56.683Z",
+          "expiresAt": "2027-01-03T22:45:00.000Z",
+          "label": "beIN Sports 3 · V2 Vega",
+          "note": "Published broadcaster binding: beIN SPORTS 3"
+        }
+      ]
+    },
+    {
+      "matchId": "espn-esp.1-401882756",
+      "teams": [
+        [
+          "Real Betis"
+        ],
+        [
+          "Alavés"
+        ]
+      ],
+      "contentKey": "match:espn-esp.1-401882756",
+      "kickoffUtc": "2027-01-04T20:00Z",
+      "expiresAt": "2027-01-04T22:45:00.000Z",
       "generatedBy": "v2-bein-qualifiers",
       "status": "pending",
       "policy": {

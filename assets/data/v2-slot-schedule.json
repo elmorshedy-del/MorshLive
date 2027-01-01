@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-31T07:21:25.115Z",
+  "generatedAt": "2027-01-01T07:38:56.694Z",
   "capacity": 2,
   "slots": [
     "a",
@@ -102,6 +102,103 @@
         "tier1:Barcelona+30"
       ],
       "pinned": false
+    },
+    {
+      "slot": "b",
+      "matchId": "espn-esp.1-401882747",
+      "streamId": "3653",
+      "channelId": "iptv-3653",
+      "startAt": "2027-01-03T12:45:00.000Z",
+      "endAt": "2027-01-03T15:00:00.000Z",
+      "score": 40,
+      "reasons": [
+        "competition:laliga+40"
+      ],
+      "pinned": false
+    },
+    {
+      "slot": "a",
+      "matchId": "espn-eng.1-401879183",
+      "streamId": "3645",
+      "channelId": "iptv-3645",
+      "startAt": "2027-01-03T13:45:00.000Z",
+      "endAt": "2027-01-03T16:00:00.000Z",
+      "score": 85,
+      "reasons": [
+        "competition:epl+40",
+        "tier1:Chelsea+30",
+        "tier2:Newcastle United+15"
+      ],
+      "pinned": false
+    },
+    {
+      "slot": "b",
+      "matchId": "espn-esp.1-401882749",
+      "streamId": "3644",
+      "channelId": "iptv-3644",
+      "startAt": "2027-01-03T15:00:00.000Z",
+      "endAt": "2027-01-03T17:15:00.000Z",
+      "score": 70,
+      "reasons": [
+        "competition:laliga+40",
+        "tier1:Real Madrid+30"
+      ],
+      "pinned": false
+    },
+    {
+      "slot": "a",
+      "matchId": "espn-eng.1-401879180",
+      "streamId": "3645",
+      "channelId": "iptv-3645",
+      "startAt": "2027-01-03T16:15:00.000Z",
+      "endAt": "2027-01-03T18:30:00.000Z",
+      "score": 85,
+      "reasons": [
+        "competition:epl+40",
+        "tier1:Manchester City+30",
+        "tier2:Tottenham Hotspur+15"
+      ],
+      "pinned": false
+    },
+    {
+      "slot": "b",
+      "matchId": "espn-esp.1-401882751",
+      "streamId": "3650",
+      "channelId": "iptv-3650",
+      "startAt": "2027-01-03T17:15:00.000Z",
+      "endAt": "2027-01-03T19:30:00.000Z",
+      "score": 40,
+      "reasons": [
+        "competition:laliga+40"
+      ],
+      "pinned": false
+    },
+    {
+      "slot": "a",
+      "matchId": "espn-fra.1-401876359",
+      "streamId": "3645",
+      "channelId": "iptv-3645",
+      "startAt": "2027-01-03T19:30:00.000Z",
+      "endAt": "2027-01-03T21:45:00.000Z",
+      "score": 50,
+      "reasons": [
+        "competition:ligue1+20",
+        "tier1:Paris Saint-Germain+30"
+      ],
+      "pinned": false
+    },
+    {
+      "slot": "b",
+      "matchId": "espn-esp.1-401882755",
+      "streamId": "3653",
+      "channelId": "iptv-3653",
+      "startAt": "2027-01-03T19:45:00.000Z",
+      "endAt": "2027-01-03T22:00:00.000Z",
+      "score": 40,
+      "reasons": [
+        "competition:laliga+40"
+      ],
+      "pinned": false
     }
   ],
   "unassigned": [
@@ -154,6 +251,16 @@
       "by": [
         "espn-eng.1-401879181",
         "espn-eng.1-401879185"
+      ]
+    },
+    {
+      "matchId": "espn-esp.1-401882752",
+      "streamId": "3653",
+      "score": 40,
+      "reason": "outranked",
+      "by": [
+        "espn-eng.1-401879180",
+        "espn-esp.1-401882751"
       ]
     }
   ]
