@@ -1,25 +1,12 @@
 {
   "version": 1,
-  "generatedAt": "2027-01-01T07:38:56.694Z",
+  "generatedAt": "2027-01-02T07:08:15.814Z",
   "capacity": 2,
   "slots": [
     "a",
     "b"
   ],
   "entries": [
-    {
-      "slot": "a",
-      "matchId": "espn-eng.1-401879182",
-      "streamId": "3645",
-      "channelId": "iptv-3645",
-      "startAt": "2027-01-01T19:45:00.000Z",
-      "endAt": "2027-01-01T22:00:00.000Z",
-      "score": 40,
-      "reasons": [
-        "competition:epl+40"
-      ],
-      "pinned": false
-    },
     {
       "slot": "a",
       "matchId": "espn-eng.1-401878728",
@@ -194,6 +181,19 @@
       "channelId": "iptv-3653",
       "startAt": "2027-01-03T19:45:00.000Z",
       "endAt": "2027-01-03T22:00:00.000Z",
+      "score": 40,
+      "reasons": [
+        "competition:laliga+40"
+      ],
+      "pinned": false
+    },
+    {
+      "slot": "a",
+      "matchId": "espn-esp.1-401882756",
+      "streamId": "3645",
+      "channelId": "iptv-3645",
+      "startAt": "2027-01-04T19:45:00.000Z",
+      "endAt": "2027-01-04T22:00:00.000Z",
       "score": 40,
       "reasons": [
         "competition:laliga+40"

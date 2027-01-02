@@ -1,27 +1,13 @@
 {
   "version": 1,
-  "generatedAt": "2027-01-01T07:38:56.683Z",
+  "generatedAt": "2027-01-02T07:08:15.802Z",
   "window": {
-    "start": "2027-01-01",
-    "end": "2027-01-04"
+    "start": "2027-01-02",
+    "end": "2027-01-05"
   },
   "source": "filgoal+goal-fallback",
   "variant": "Vega",
   "bindings": [
-    {
-      "matchId": "espn-eng.1-401879182",
-      "home": "Leeds United",
-      "away": "Everton",
-      "kickoffUtc": "2027-01-01T20:00Z",
-      "competition": "epl",
-      "broadcastChannelId": "bein-sports-1",
-      "channel": "beIN Sports 1",
-      "playbackChannelId": "v2-bein-sports-1",
-      "streamId": "3645",
-      "observedLabel": "beIN SPORTS 1",
-      "sourceHref": "https://www.goal.com/ar-sa/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9/x/akqI54wZOBREmFmt_AM51",
-      "expiresAt": "2027-01-01T22:45:00.000Z"
-    },
     {
       "matchId": "espn-eng.1-401878728",
       "home": "Brighton & Hove Albion",
@@ -287,6 +273,20 @@
       "observedLabel": "beIN SPORTS 3",
       "sourceHref": "https://www.goal.com/ar-sa/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9/x/yxXmCde9pHmwtbLdMDVx7",
       "expiresAt": "2027-01-03T22:45:00.000Z"
+    },
+    {
+      "matchId": "espn-esp.1-401882756",
+      "home": "Real Betis",
+      "away": "Alavés",
+      "kickoffUtc": "2027-01-04T20:00Z",
+      "competition": "laliga",
+      "broadcastChannelId": "bein-sports-1",
+      "channel": "beIN Sports 1",
+      "playbackChannelId": "v2-bein-sports-1",
+      "streamId": "3645",
+      "observedLabel": "beIN SPORTS 1",
+      "sourceHref": "https://www.goal.com/ar-sa/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9/x/6k1FeZr8xA8PMXRwPeB8W",
+      "expiresAt": "2027-01-04T22:45:00.000Z"
     }
   ]
 }

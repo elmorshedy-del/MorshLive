@@ -11223,12 +11223,8 @@
       "leagueSlug": "eng.1",
       "competition": "epl",
       "venue": "Elland Road · Leeds · England",
-      "channel": "beIN Sports 1",
-      "channelId": "bein-sports-1",
       "commentator": null,
-      "source": "espn",
-      "channelSource": "v2-bein-qualifiers",
-      "channelExpiresAt": "2027-01-01T22:45:00.000Z"
+      "source": "espn"
     },
     {
       "id": "espn-eng.1-401878728",
@@ -11704,6 +11700,31 @@
       "source": "espn",
       "channelSource": "v2-bein-qualifiers",
       "channelExpiresAt": "2027-01-03T22:45:00.000Z"
+    },
+    {
+      "id": "espn-esp.1-401882756",
+      "status": "upcoming",
+      "minute": "",
+      "home": "Real Betis",
+      "away": "Alavés",
+      "homeAbbr": "BET",
+      "awayAbbr": "ALA",
+      "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
+      "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
+      "score": "VS",
+      "time": "20:00",
+      "kickoffUtc": "2027-01-04T20:00Z",
+      "league": "Spanish LALIGA",
+      "leagueAr": "الدوري الإسباني",
+      "leagueSlug": "esp.1",
+      "competition": "laliga",
+      "venue": "Estadio La Cartuja · Sevilla · Spain",
+      "channel": "beIN Sports 1",
+      "channelId": "bein-sports-1",
+      "commentator": null,
+      "source": "espn",
+      "channelSource": "v2-bein-qualifiers",
+      "channelExpiresAt": "2027-01-04T22:45:00.000Z"
     }
   ],
   "broadcastSource": "espn-ksa.1 + livefootballtv + thmanyah-rights",
